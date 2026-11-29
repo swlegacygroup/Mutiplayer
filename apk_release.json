@@ -1,12 +1,12 @@
 {
-    "version":  "1.5.2",
-    "version_code":  54,
+    "version":  "1.5.3",
+    "version_code":  55,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.2/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.2",
-    "apk_bytes":  33087243,
-    "apk_sha256":  "8863348c2d6cceda0322631968adf32551424b4c5031625b46bf0bd79ce48343",
-    "changelog":  "Whispering Valley v1.5.2: 8 cozy mixed-gender characters with unique playstyle buffs, polished EarthBound rolling HP, indoor roof chimney smoke \u0026 outdoor rain campfire sizzle, mobile Dash button \u0026 radial polish, open-water fishing with Glowworm Bait \u0026 Magnet Lure, reactive hostile/harmless mob AI + 10 new biome creatures, species-authentic animal care, and tightened 4.0-tile reach.",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.3/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.3",
+    "apk_bytes":  34333876,
+    "apk_sha256":  "ac2ccecb9b3c6ed2fd1b86aa6d4b1a4693dbd44fcd28d633943994b6707eca57",
+    "changelog":  "Whispering Valley v1.5.3: Tug-of-war fishing minigame with fish approach visual, physical loot drops on block break, living farm mob behaviors (egg laying, grazing, ducklings), continuous cozy petting with character-matched hands, tap-to-inspect Almanac with rich field-journal descriptions and full Flora/Crops/Fish discovery \u0026 backfill fixes, deep low-end performance overhaul with shared prop/foliage/canopy/structure atlases \u0026 adaptive dynamic render scale, ocean/chunk grid fixes, F9 trailer HUD hide, enlarged touch-friendly mobile UI, simplified indie copy, and SFX-only default audio.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
