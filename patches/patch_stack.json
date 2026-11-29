@@ -723,9 +723,29 @@
     "changelog": "Whispering Valley v1.5.2: 8 cozy mixed-gender characters with unique playstyle buffs, polished EarthBound rolling HP, indoor roof chimney smoke & outdoor rain campfire sizzle, mobile Dash button & radial polish, open-water fishing with Glowworm Bait & Magnet Lure, reactive hostile/harmless mob AI + 10 new biome creatures, species-authentic animal care, and tightened 4.0-tile reach.",
     "content_hash": "d84627f0347824396ce9fc68a10ae49c847d5b7609e8a23a41458c68a2abb542",
     "github_archive_path": "patches/WhisperingValley_v1.5.2_d7aa23de.pck",
-    "pck_bytes": 12484736,
+    "pck_bytes": 12484736.0,
     "pck_sha256": "d7aa23de7ae0194d3ce7dc3aebf15f9eed59bda7b4ae23e5569f7a7e1daabf38",
-    "timestamp_unix": 1795703066,
+    "timestamp_unix": 1795703066.0,
     "version": "1.5.2"
+  },
+  {
+    "archive_filename": "WhisperingValley_v1.5.3_a1433378.pck",
+    "changelog": "Whispering Valley v1.5.3: Tug-of-war fishing minigame with fish approach visual, physical loot drops on block break, living farm mob behaviors (egg laying, grazing, ducklings), continuous cozy petting with character-matched hands, tap-to-inspect Almanac with rich field-journal descriptions and full Flora/Crops/Fish discovery & backfill fixes, deep low-end performance overhaul with shared prop/foliage/canopy/structure atlases & adaptive dynamic render scale, ocean/chunk grid fixes, F9 trailer HUD hide, enlarged touch-friendly mobile UI, simplified indie copy, and SFX-only default audio.",
+    "content_hash": "aee8dd7ea312c3a6e4cc3b82846f8abf6c8f2d8588801697af393356cedb503c",
+    "github_archive_path": "patches/WhisperingValley_v1.5.3_a1433378.pck",
+    "pck_bytes": 17351896.0,
+    "pck_sha256": "a1433378b751db7e70e1890cdbe816872e84af31fc64e856d58e12b1dd73110c",
+    "timestamp_unix": 1795948317.0,
+    "version": "1.5.3"
+  },
+  {
+    "archive_filename": "WhisperingValley_v1.5.3_9185b85d.pck",
+    "changelog": "Whispering Valley v1.5.3: Tug-of-war fishing minigame with fish approach visual, physical loot drops on block break, living farm mob behaviors (egg laying, grazing, ducklings), continuous cozy petting with character-matched hands, tap-to-inspect Almanac with rich field-journal descriptions and full Flora/Crops/Fish discovery & backfill fixes, deep low-end performance overhaul with shared prop/foliage/canopy/structure atlases & adaptive dynamic render scale, ocean/chunk grid fixes, F9 trailer HUD hide, enlarged touch-friendly mobile UI, simplified indie copy, and SFX-only default audio.",
+    "content_hash": "9e0575745687f14bd810f25791e4a2371a8b9fd6b8009290373eeca39d7d2291",
+    "github_archive_path": "patches/WhisperingValley_v1.5.3_9185b85d.pck",
+    "pck_bytes": 17491696,
+    "pck_sha256": "9185b85dc39a8d5720abb22dfbd0de91a2b704a6f2d57e719e1673fe580ebf8e",
+    "timestamp_unix": 1795948651,
+    "version": "1.5.3"
   }
 ]
