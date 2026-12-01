@@ -1,12 +1,12 @@
 {
-    "version":  "1.5.5",
-    "version_code":  57,
+    "version":  "1.5.6",
+    "version_code":  58,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.5/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.5",
-    "apk_bytes":  34715592,
-    "apk_sha256":  "06407fd3ed9c29c1b37b514cfc798f8ad400f4dac1c9ac1aca993a537b12ad2c",
-    "changelog":  "Whispering Valley v1.5.5: Starlight Axe \u0026 Starlight Shovel (Tier 5) on Blacksmith Anvil, grindable metal/Starlight tool progression with Tier 5 harvest bonuses and deep ore vein Mystery Geode drops, balanced nocturnal wall-chipping siege AI for heavy monsters \u0026 bosses (with -2 Iron-Reinforced wall armor, 7s crack self-healing, and co-op sync), and optional Touch Mode Smart Tool auto-switching.",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.6/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.6",
+    "apk_bytes":  34797260,
+    "apk_sha256":  "fdfda7c9458c302a618a652bb91e35647086536ca8d5a62a01ec00894005cef5",
+    "changelog":  "Whispering Valley v1.5.6: Craftable Masonry Repair Hammer (3x3 wall mend \u0026 quick Iron Reinforcement), Coal-powered Geode Crusher station for passive rich mineral extraction, and fiery siege telegraph sparks with auto-sleeping screen-edge directional siege pings synced across co-op.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
