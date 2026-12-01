@@ -1,12 +1,12 @@
 {
-    "version":  "1.5.3",
-    "version_code":  55,
+    "version":  "1.5.4",
+    "version_code":  56,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.3/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.3",
-    "apk_bytes":  34333876,
-    "apk_sha256":  "ac2ccecb9b3c6ed2fd1b86aa6d4b1a4693dbd44fcd28d633943994b6707eca57",
-    "changelog":  "Whispering Valley v1.5.3: Tug-of-war fishing minigame with fish approach visual, physical loot drops on block break, living farm mob behaviors (egg laying, grazing, ducklings), continuous cozy petting with character-matched hands, tap-to-inspect Almanac with rich field-journal descriptions and full Flora/Crops/Fish discovery \u0026 backfill fixes, deep low-end performance overhaul with shared prop/foliage/canopy/structure atlases \u0026 adaptive dynamic render scale, ocean/chunk grid fixes, F9 trailer HUD hide, enlarged touch-friendly mobile UI, simplified indie copy, and SFX-only default audio.",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.4/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.4",
+    "apk_bytes":  34660125,
+    "apk_sha256":  "ceb26b4ff48a8387cbd1d9239a581e9caab125baf883e779035966c00482d87a",
+    "changelog":  "Whispering Valley v1.5.4: Terraria-style unified swing-cadence mining overhaul with 3-stack Chain Momentum, rebalanced block hardness \u0026 tool progression, escalating hit pitch, dull pickaxe clink, circular break-progress ring, heavy break debris, bounded 7s crack healing, smooth mobile Break hold, and co-op shared mining; rebalanced crafting tiers (essentials-only Pocket Craft, Craft Bench, Stone Furnace Window Glass smelting, Blacksmith Anvil), viewport-adaptive mobile submenus, automatic walk-through doors, item-based Glass Window \u0026 2x-HP Iron Reinforced wall upgrades, seamless bounded chunk unloading, persistent incremental .map caching, and multiplayer-synced held torch/lantern light.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
