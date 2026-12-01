@@ -743,9 +743,19 @@
     "changelog": "Whispering Valley v1.5.3: Tug-of-war fishing minigame with fish approach visual, physical loot drops on block break, living farm mob behaviors (egg laying, grazing, ducklings), continuous cozy petting with character-matched hands, tap-to-inspect Almanac with rich field-journal descriptions and full Flora/Crops/Fish discovery & backfill fixes, deep low-end performance overhaul with shared prop/foliage/canopy/structure atlases & adaptive dynamic render scale, ocean/chunk grid fixes, F9 trailer HUD hide, enlarged touch-friendly mobile UI, simplified indie copy, and SFX-only default audio.",
     "content_hash": "9e0575745687f14bd810f25791e4a2371a8b9fd6b8009290373eeca39d7d2291",
     "github_archive_path": "patches/WhisperingValley_v1.5.3_9185b85d.pck",
-    "pck_bytes": 17491696,
+    "pck_bytes": 17491696.0,
     "pck_sha256": "9185b85dc39a8d5720abb22dfbd0de91a2b704a6f2d57e719e1673fe580ebf8e",
-    "timestamp_unix": 1795948651,
+    "timestamp_unix": 1795948651.0,
     "version": "1.5.3"
+  },
+  {
+    "archive_filename": "WhisperingValley_v1.5.4_a6e702ce.pck",
+    "changelog": "Whispering Valley v1.5.4: Terraria-style unified swing-cadence mining overhaul with 3-stack Chain Momentum, rebalanced block hardness & tool progression, escalating hit pitch, dull pickaxe clink, circular break-progress ring, heavy break debris, bounded 7s crack healing, smooth mobile Break hold, and co-op shared mining; rebalanced crafting tiers (essentials-only Pocket Craft, Craft Bench, Stone Furnace Window Glass smelting, Blacksmith Anvil), viewport-adaptive mobile submenus, automatic walk-through doors, item-based Glass Window & 2x-HP Iron Reinforced wall upgrades, seamless bounded chunk unloading, persistent incremental .map caching, and multiplayer-synced held torch/lantern light.",
+    "content_hash": "a5be6d60e42dc971f5cdd8e8ee5ce8ed3475abc1335531df42a8427ddea81add",
+    "github_archive_path": "patches/WhisperingValley_v1.5.4_a6e702ce.pck",
+    "pck_bytes": 19371580,
+    "pck_sha256": "a6e702ce84cf3a172441ee78407b9f54b92210816ea96673e7b42f32c8365fcc",
+    "timestamp_unix": 1796133683,
+    "version": "1.5.4"
   }
 ]
