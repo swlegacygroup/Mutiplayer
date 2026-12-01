@@ -763,9 +763,19 @@
     "changelog": "Whispering Valley v1.5.5: Starlight Axe & Starlight Shovel (Tier 5) on Blacksmith Anvil, grindable metal/Starlight tool progression with Tier 5 harvest bonuses and deep ore vein Mystery Geode drops, balanced nocturnal wall-chipping siege AI for heavy monsters & bosses (with -2 Iron-Reinforced wall armor, 7s crack self-healing, and co-op sync), and optional Touch Mode Smart Tool auto-switching.",
     "content_hash": "c9e9e3329204f0591766d77d34dc56749cbe7e5a6245d129ad063e1370b9c6e9",
     "github_archive_path": "patches/WhisperingValley_v1.5.5_304b7026.pck",
-    "pck_bytes": 19648856,
+    "pck_bytes": 19648856.0,
     "pck_sha256": "304b7026bbe10fb0edb0d1ea16ce2c51bcea8c933d2858b31676a88a25f9b624",
-    "timestamp_unix": 1796164989,
+    "timestamp_unix": 1796164989.0,
     "version": "1.5.5"
+  },
+  {
+    "archive_filename": "WhisperingValley_v1.5.6_e0e2c7dd.pck",
+    "changelog": "Whispering Valley v1.5.6: Craftable Masonry Repair Hammer (3x3 wall mend & quick Iron Reinforcement), Coal-powered Geode Crusher station for passive rich mineral extraction, and fiery siege telegraph sparks with auto-sleeping screen-edge directional siege pings synced across co-op.",
+    "content_hash": "fea1ec653a7665114813b458a82d63fff0e3ebe3b8b578b67d1d4c70d2996644",
+    "github_archive_path": "patches/WhisperingValley_v1.5.6_e0e2c7dd.pck",
+    "pck_bytes": 20103248,
+    "pck_sha256": "e0e2c7ddbd0b4cda988ae5c9ed7ad5f9215bb76326646845a5412a3efa5c670b",
+    "timestamp_unix": 1796166787,
+    "version": "1.5.6"
   }
 ]
