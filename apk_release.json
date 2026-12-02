@@ -1,12 +1,12 @@
 {
-    "version":  "1.5.6",
-    "version_code":  58,
+    "version":  "1.5.7",
+    "version_code":  59,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.6/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.6",
-    "apk_bytes":  34797260,
-    "apk_sha256":  "fdfda7c9458c302a618a652bb91e35647086536ca8d5a62a01ec00894005cef5",
-    "changelog":  "Whispering Valley v1.5.6: Craftable Masonry Repair Hammer (3x3 wall mend \u0026 quick Iron Reinforcement), Coal-powered Geode Crusher station for passive rich mineral extraction, and fiery siege telegraph sparks with auto-sleeping screen-edge directional siege pings synced across co-op.",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.7/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.7",
+    "apk_bytes":  35020706,
+    "apk_sha256":  "e560e2a216a6b6ce18740b8960f270a4183db4beb836bc2ac6db3c35ba6c5ba0",
+    "changelog":  "Whispering Valley v1.5.7: Universal mobile submenu sizing with enlarged 5+5 scrollable chest, discoverable [E] Wall Upgrades \u0026 removed floor polish speed lurches, crisp 32x32 retextured tools/weapons/items, 24 unique species-accurate fish icons, curved spinning boomerang \u0026 weapon techniques, and centered wooden sign nameplates.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
