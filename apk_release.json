@@ -1,12 +1,12 @@
 {
-    "version":  "1.5.7",
-    "version_code":  59,
+    "version":  "1.5.8",
+    "version_code":  60,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.7/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.7",
-    "apk_bytes":  35020706,
-    "apk_sha256":  "e560e2a216a6b6ce18740b8960f270a4183db4beb836bc2ac6db3c35ba6c5ba0",
-    "changelog":  "Whispering Valley v1.5.7: Universal mobile submenu sizing with enlarged 5+5 scrollable chest, discoverable [E] Wall Upgrades \u0026 removed floor polish speed lurches, crisp 32x32 retextured tools/weapons/items, 24 unique species-accurate fish icons, curved spinning boomerang \u0026 weapon techniques, and centered wooden sign nameplates.",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.8/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.8",
+    "apk_bytes":  35383917,
+    "apk_sha256":  "9f04ecc344ac152e55f4b77b77331799ea2516c99a4a07a52159d5e21f7552d8",
+    "changelog":  "Whispering Valley v1.5.8: 2-Pane wooded grid \u0026 inspector submenus with no-fuel real-time Furnace/Campfire timers, enlarged 46px mobile submenu tabs, natural World Generation v3 with 3-4 medium-huge regions per rare biome \u0026 grass-only grazing, minimal in-world vertical fishing bar, pure PC vs Mobile guides/tooltips, and real-time 3-channel pooled spatial world audio.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
