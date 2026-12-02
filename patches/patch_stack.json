@@ -793,9 +793,19 @@
     "changelog": "Whispering Valley v1.5.7: Universal mobile submenu sizing with enlarged 5+5 scrollable chest, discoverable [E] Wall Upgrades & removed floor polish speed lurches, crisp 32x32 retextured tools/weapons/items, 24 unique species-accurate fish icons, curved spinning boomerang & weapon techniques, and centered wooden sign nameplates.",
     "content_hash": "a5f1f5fce91442e24ea1420929a9490d984f607278c7404205d02b3f8868d95a",
     "github_archive_path": "patches/WhisperingValley_v1.5.7_dd2359dc.pck",
-    "pck_bytes": 21331184,
+    "pck_bytes": 21331184.0,
     "pck_sha256": "dd2359dc1b3bd6ba1d90eee7358d0279416e6b1360a1b941f77582618a3d9844",
-    "timestamp_unix": 1796212501,
+    "timestamp_unix": 1796212501.0,
     "version": "1.5.7"
+  },
+  {
+    "archive_filename": "WhisperingValley_v1.5.8_ce854426.pck",
+    "changelog": "Whispering Valley v1.5.8: 2-Pane wooded grid & inspector submenus with no-fuel real-time Furnace/Campfire timers, enlarged 46px mobile submenu tabs, natural World Generation v3 with 3-4 medium-huge regions per rare biome & grass-only grazing, minimal in-world vertical fishing bar, pure PC vs Mobile guides/tooltips, and real-time 3-channel pooled spatial world audio.",
+    "content_hash": "4c31bcedb51bc19a41f9ec7a7e1dc803fa9ab806489a4d323e057c1d9a47af87",
+    "github_archive_path": "patches/WhisperingValley_v1.5.8_ce854426.pck",
+    "pck_bytes": 23131536,
+    "pck_sha256": "ce85442656c4f1a8968e73f52206427dda8becdcf1b7b0e7d70a080d2b1ad3e9",
+    "timestamp_unix": 1796224533,
+    "version": "1.5.8"
   }
 ]
