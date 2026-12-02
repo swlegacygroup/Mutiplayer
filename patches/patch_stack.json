@@ -773,9 +773,29 @@
     "changelog": "Whispering Valley v1.5.6: Craftable Masonry Repair Hammer (3x3 wall mend & quick Iron Reinforcement), Coal-powered Geode Crusher station for passive rich mineral extraction, and fiery siege telegraph sparks with auto-sleeping screen-edge directional siege pings synced across co-op.",
     "content_hash": "fea1ec653a7665114813b458a82d63fff0e3ebe3b8b578b67d1d4c70d2996644",
     "github_archive_path": "patches/WhisperingValley_v1.5.6_e0e2c7dd.pck",
-    "pck_bytes": 20103248,
+    "pck_bytes": 20103248.0,
     "pck_sha256": "e0e2c7ddbd0b4cda988ae5c9ed7ad5f9215bb76326646845a5412a3efa5c670b",
-    "timestamp_unix": 1796166787,
+    "timestamp_unix": 1796166787.0,
     "version": "1.5.6"
+  },
+  {
+    "archive_filename": "WhisperingValley_v1.5.7_8c87b1b9.pck",
+    "changelog": "Whispering Valley v1.5.7: Universal mobile submenu sizing with enlarged 5+5 scrollable chest, discoverable [E] Wall Upgrades & removed floor polish speed lurches, crisp 32x32 retextured tools/weapons/items, 24 unique species-accurate fish icons, curved spinning boomerang & weapon techniques, and centered wooden sign nameplates.",
+    "content_hash": "764487bbfa383519311b4b2bb4148f7f12c0993debef3c64cd27edab370b5972",
+    "github_archive_path": "patches/WhisperingValley_v1.5.7_8c87b1b9.pck",
+    "pck_bytes": 20853536.0,
+    "pck_sha256": "8c87b1b96fd091191f11c3d0950b5675f32bdecdd9556b58f447ff697a8ac288",
+    "timestamp_unix": 1796211528.0,
+    "version": "1.5.7"
+  },
+  {
+    "archive_filename": "WhisperingValley_v1.5.7_dd2359dc.pck",
+    "changelog": "Whispering Valley v1.5.7: Universal mobile submenu sizing with enlarged 5+5 scrollable chest, discoverable [E] Wall Upgrades & removed floor polish speed lurches, crisp 32x32 retextured tools/weapons/items, 24 unique species-accurate fish icons, curved spinning boomerang & weapon techniques, and centered wooden sign nameplates.",
+    "content_hash": "a5f1f5fce91442e24ea1420929a9490d984f607278c7404205d02b3f8868d95a",
+    "github_archive_path": "patches/WhisperingValley_v1.5.7_dd2359dc.pck",
+    "pck_bytes": 21331184,
+    "pck_sha256": "dd2359dc1b3bd6ba1d90eee7358d0279416e6b1360a1b941f77582618a3d9844",
+    "timestamp_unix": 1796212501,
+    "version": "1.5.7"
   }
 ]
