@@ -803,9 +803,19 @@
     "changelog": "Whispering Valley v1.5.8: 2-Pane wooded grid & inspector submenus with no-fuel real-time Furnace/Campfire timers, enlarged 46px mobile submenu tabs, natural World Generation v3 with 3-4 medium-huge regions per rare biome & grass-only grazing, minimal in-world vertical fishing bar, pure PC vs Mobile guides/tooltips, and real-time 3-channel pooled spatial world audio.",
     "content_hash": "4c31bcedb51bc19a41f9ec7a7e1dc803fa9ab806489a4d323e057c1d9a47af87",
     "github_archive_path": "patches/WhisperingValley_v1.5.8_ce854426.pck",
-    "pck_bytes": 23131536,
+    "pck_bytes": 23131536.0,
     "pck_sha256": "ce85442656c4f1a8968e73f52206427dda8becdcf1b7b0e7d70a080d2b1ad3e9",
-    "timestamp_unix": 1796224533,
+    "timestamp_unix": 1796224533.0,
     "version": "1.5.8"
+  },
+  {
+    "archive_filename": "WhisperingValley_v1.5.9_2b9a0533.pck",
+    "changelog": "Whispering Valley v1.5.9: Natural Archipelago World Generation v4 with 3-tier ocean depth, deep-sea Abyssal Serpents & Corsair Skiffs, craftable Swift Sailboat with 2-player co-op stern deck & bow lantern, Harbor Buoy safe zones, Sea Silk & Abyssal Scale gear (Mariner's Spyglass, Tidebreaker Charm), Washed-Up Bottles, Floating Sea Crates, and Outer Sea Vault Shrines.",
+    "content_hash": "cc8130cc5e0a03037e8f97e7b87986e2bd1478bc20790faff8bd1d404486ed58",
+    "github_archive_path": "patches/WhisperingValley_v1.5.9_2b9a0533.pck",
+    "pck_bytes": 24551516,
+    "pck_sha256": "2b9a053395e78a23851ffb21ceb5dbff3cbd169a37fb9a1669f73db1cf21c2de",
+    "timestamp_unix": 1796303233,
+    "version": "1.5.9"
   }
 ]
