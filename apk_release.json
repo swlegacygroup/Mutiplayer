@@ -1,12 +1,12 @@
 {
-    "version":  "1.5.10",
-    "version_code":  62,
+    "version":  "Beta 0.20",
+    "version_code":  63,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.10/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.10",
-    "apk_bytes":  35783492,
-    "apk_sha256":  "5cefac89b6cc9043a1b17a3bfd2d0168ccab3762066795d06cf853c67036f57b",
-    "changelog":  "Whispering Valley v1.5.10: Exact Saved Player Location Across Quits/Reloads (persistent player identity for Solo, Host \u0026 Co-op Guests), Clean Mystery-Preserving World Map (removed X markers; Castaway Bottles give supplies \u0026 directional rumors), World Gen v5 Truly Random Rare Sanctuary Distances (Very Near / Near / Far / Very Far), and Balanced Exploration \u0026 Sailing Speeds.",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.20/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.20",
+    "apk_bytes":  35835249,
+    "apk_sha256":  "e6a9297c053ea127c7a93ff06314812609748f095f931a765d3b941496d2636b",
+    "changelog":  "Whispering Valley Beta 0.20: Re-numbered to Beta 0.20 while major upcoming features are built, added the Beta Developer Notice card on the Main Menu, and hardened build-code update detection for future Beta releases.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
