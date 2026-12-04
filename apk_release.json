@@ -1,12 +1,12 @@
 {
-    "version":  "1.5.9",
-    "version_code":  61,
+    "version":  "1.5.10",
+    "version_code":  62,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.9/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.9",
-    "apk_bytes":  35671354,
-    "apk_sha256":  "87f73361a56879e8e0dba7126e4c3482343bfc760633111de1616f8608a4ad92",
-    "changelog":  "Whispering Valley v1.5.9: Natural Archipelago World Generation v4 with 3-tier ocean depth, deep-sea Abyssal Serpents \u0026 Corsair Skiffs, craftable Swift Sailboat with 2-player co-op stern deck \u0026 bow lantern, Harbor Buoy safe zones, Sea Silk \u0026 Abyssal Scale gear (Mariner\u0027s Spyglass, Tidebreaker Charm), Washed-Up Bottles, Floating Sea Crates, and Outer Sea Vault Shrines.",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/v1.5.10/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/v1.5.10",
+    "apk_bytes":  35783492,
+    "apk_sha256":  "5cefac89b6cc9043a1b17a3bfd2d0168ccab3762066795d06cf853c67036f57b",
+    "changelog":  "Whispering Valley v1.5.10: Exact Saved Player Location Across Quits/Reloads (persistent player identity for Solo, Host \u0026 Co-op Guests), Clean Mystery-Preserving World Map (removed X markers; Castaway Bottles give supplies \u0026 directional rumors), World Gen v5 Truly Random Rare Sanctuary Distances (Very Near / Near / Far / Very Far), and Balanced Exploration \u0026 Sailing Speeds.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
