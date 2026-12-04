@@ -813,9 +813,19 @@
     "changelog": "Whispering Valley v1.5.9: Natural Archipelago World Generation v4 with 3-tier ocean depth, deep-sea Abyssal Serpents & Corsair Skiffs, craftable Swift Sailboat with 2-player co-op stern deck & bow lantern, Harbor Buoy safe zones, Sea Silk & Abyssal Scale gear (Mariner's Spyglass, Tidebreaker Charm), Washed-Up Bottles, Floating Sea Crates, and Outer Sea Vault Shrines.",
     "content_hash": "cc8130cc5e0a03037e8f97e7b87986e2bd1478bc20790faff8bd1d404486ed58",
     "github_archive_path": "patches/WhisperingValley_v1.5.9_2b9a0533.pck",
-    "pck_bytes": 24551516,
+    "pck_bytes": 24551516.0,
     "pck_sha256": "2b9a053395e78a23851ffb21ceb5dbff3cbd169a37fb9a1669f73db1cf21c2de",
-    "timestamp_unix": 1796303233,
+    "timestamp_unix": 1796303233.0,
     "version": "1.5.9"
+  },
+  {
+    "archive_filename": "WhisperingValley_v1.5.10_c306acf9.pck",
+    "changelog": "Whispering Valley v1.5.10: Exact Saved Player Location Across Quits/Reloads (persistent player identity for Solo, Host & Co-op Guests), Clean Mystery-Preserving World Map (removed X markers; Castaway Bottles give supplies & directional rumors), World Gen v5 Truly Random Rare Sanctuary Distances (Very Near / Near / Far / Very Far), and Balanced Exploration & Sailing Speeds.",
+    "content_hash": "b2538d3d9043eea94fc480f915b6da28d0d88266875760f33ace11a4fd3fba04",
+    "github_archive_path": "patches/WhisperingValley_v1.5.10_c306acf9.pck",
+    "pck_bytes": 25155308,
+    "pck_sha256": "c306acf9ccf8e82577d95b4a3d754bc43ab5c0fa87f5b1053d8bb55bedef8fe5",
+    "timestamp_unix": 1796384566,
+    "version": "1.5.10"
   }
 ]
