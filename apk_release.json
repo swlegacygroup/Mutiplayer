@@ -1,12 +1,12 @@
 {
-    "version":  "Beta 0.20",
-    "version_code":  63,
+    "version":  "Beta 0.21",
+    "version_code":  64,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.20/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.20",
-    "apk_bytes":  35835249,
-    "apk_sha256":  "e6a9297c053ea127c7a93ff06314812609748f095f931a765d3b941496d2636b",
-    "changelog":  "Whispering Valley Beta 0.20: Re-numbered to Beta 0.20 while major upcoming features are built, added the Beta Developer Notice card on the Main Menu, and hardened build-code update detection for future Beta releases.",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.21/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.21",
+    "apk_bytes":  35899384,
+    "apk_sha256":  "e0b713cbf336996ce518e2619dcc99af60bed721a16df46258694dca25b4ead3",
+    "changelog":  "Whispering Valley Beta 0.21: Eliminated escalating joiner lag and chat delays with multi-channel ENet isolation and local-only client chunk streaming, fixed Godot ENet bandwidth throttling, and fixed joiner quit-and-rejoin world/inventory/position persistence.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
