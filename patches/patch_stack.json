@@ -853,9 +853,19 @@
     "changelog": "Whispering Valley Beta 0.21: Eliminated escalating joiner lag and chat delays with multi-channel ENet isolation and local-only client chunk streaming, fixed Godot ENet bandwidth throttling, and fixed joiner quit-and-rejoin world/inventory/position persistence.",
     "content_hash": "1322a96e3d6b68efd797c2586c9cdf434468235ea173d46ee29bd759b454e94e",
     "github_archive_path": "patches/WhisperingValley_Beta_0.21_93ef04f0.pck",
-    "pck_bytes": 25731112,
+    "pck_bytes": 25731112.0,
     "pck_sha256": "93ef04f0616d268c719443d6037157899fa38990afa7fc968270c22bd9344412",
-    "timestamp_unix": 1796392292,
+    "timestamp_unix": 1796392292.0,
     "version": "Beta 0.21"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.22_9b7203bd.pck",
+    "changelog": "Whispering Valley Beta 0.22: Fixed Windows export startup Not Responding freeze and bloated exports by excluding test save files, and switched PC update checking to an instant lightweight manifest check.",
+    "content_hash": "df77bab109d1c1d3ddeca3f45d09f5a67f28ce06577fe002a887307a9d8bdf73",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.22_9b7203bd.pck",
+    "pck_bytes": 3947540,
+    "pck_sha256": "9b7203bdd08c191fae946f64d43792a0ed432b4429620fda33dfc4391ac81223",
+    "timestamp_unix": 1796446793,
+    "version": "Beta 0.22"
   }
 ]
