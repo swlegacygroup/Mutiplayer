@@ -1,12 +1,15 @@
 {
-    "version":  "Beta 0.21",
-    "version_code":  64,
+    "version":  "Beta 0.22",
+    "version_code":  65,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.21/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.21",
-    "apk_bytes":  35899384,
-    "apk_sha256":  "e0b713cbf336996ce518e2619dcc99af60bed721a16df46258694dca25b4ead3",
-    "changelog":  "Whispering Valley Beta 0.21: Eliminated escalating joiner lag and chat delays with multi-channel ENet isolation and local-only client chunk streaming, fixed Godot ENet bandwidth throttling, and fixed joiner quit-and-rejoin world/inventory/position persistence.",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.22/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.22",
+    "apk_bytes":  31755447,
+    "apk_sha256":  "3ad012b919fd9eb865d6c2053adf129ec95f5bb5c78035f6427d6237af31d904",
+    "pck_url":  "https://raw.githubusercontent.com/swlegacygroup/Mutiplayer/main/LatestVersion.pck",
+    "pck_bytes":  3947540,
+    "pck_sha256":  "9b7203bdd08c191fae946f64d43792a0ed432b4429620fda33dfc4391ac81223",
+    "changelog":  "Whispering Valley Beta 0.22: Fixed Windows export startup Not Responding freeze and bloated exports by excluding test save files, and switched PC update checking to an instant lightweight manifest check.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
