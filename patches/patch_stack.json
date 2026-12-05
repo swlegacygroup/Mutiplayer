@@ -863,9 +863,19 @@
     "changelog": "Whispering Valley Beta 0.22: Fixed Windows export startup Not Responding freeze and bloated exports by excluding test save files, and switched PC update checking to an instant lightweight manifest check.",
     "content_hash": "df77bab109d1c1d3ddeca3f45d09f5a67f28ce06577fe002a887307a9d8bdf73",
     "github_archive_path": "patches/WhisperingValley_Beta_0.22_9b7203bd.pck",
-    "pck_bytes": 3947540,
+    "pck_bytes": 3947540.0,
     "pck_sha256": "9b7203bdd08c191fae946f64d43792a0ed432b4429620fda33dfc4391ac81223",
-    "timestamp_unix": 1796446793,
+    "timestamp_unix": 1796446793.0,
     "version": "Beta 0.22"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.23_9fa4145d.pck",
+    "changelog": "Whispering Valley Beta 0.23: Separated Developer Mode saves from exported consumer player save folders so test worlds never appear in exported builds.",
+    "content_hash": "f9821706da66164cacb05571b67a572a15b19df95f25f394d360eb6aa3872bf1",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.23_9fa4145d.pck",
+    "pck_bytes": 3946004,
+    "pck_sha256": "9fa4145d8d20445c790a54db9d3dba2ed1b42aafdda9fec80722603565f83e46",
+    "timestamp_unix": 1796448384,
+    "version": "Beta 0.23"
   }
 ]
