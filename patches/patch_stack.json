@@ -873,9 +873,19 @@
     "changelog": "Whispering Valley Beta 0.23: Separated Developer Mode saves from exported consumer player save folders so test worlds never appear in exported builds.",
     "content_hash": "f9821706da66164cacb05571b67a572a15b19df95f25f394d360eb6aa3872bf1",
     "github_archive_path": "patches/WhisperingValley_Beta_0.23_9fa4145d.pck",
-    "pck_bytes": 3946004,
+    "pck_bytes": 3946004.0,
     "pck_sha256": "9fa4145d8d20445c790a54db9d3dba2ed1b42aafdda9fec80722603565f83e46",
-    "timestamp_unix": 1796448384,
+    "timestamp_unix": 1796448384.0,
     "version": "Beta 0.23"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.24_aaf35bf6.pck",
+    "changelog": "Whispering Valley Beta 0.24: Living Valley checkpoint — 48-slot bag, safe crafting & Hemp Rope progression, pure Hide HUD, independent co-op mines, water/boat death effects & sea sprites, accurate clock & tooltips, persistent picky pets & food luring, upgraded low-tier water ripples, wall-safe fish shadows, breakable grass & real grazing, regrowing flora with juvenile drops, Timber Wolves, Guard Wolf taming, predator-vs-prey AI, and ranch safety.",
+    "content_hash": "e5b654bfff3317b93af081e01b8bf8281fdc230a0beba503e74f9e64c822f625",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.24_aaf35bf6.pck",
+    "pck_bytes": 4088660,
+    "pck_sha256": "aaf35bf6fc093af3c5a5623a9c0b8937587691d3deab0c518fb92437e48491bd",
+    "timestamp_unix": 1796597253,
+    "version": "Beta 0.24"
   }
 ]
