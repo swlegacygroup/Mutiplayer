@@ -883,9 +883,19 @@
     "changelog": "Whispering Valley Beta 0.24: Living Valley checkpoint — 48-slot bag, safe crafting & Hemp Rope progression, pure Hide HUD, independent co-op mines, water/boat death effects & sea sprites, accurate clock & tooltips, persistent picky pets & food luring, upgraded low-tier water ripples, wall-safe fish shadows, breakable grass & real grazing, regrowing flora with juvenile drops, Timber Wolves, Guard Wolf taming, predator-vs-prey AI, and ranch safety.",
     "content_hash": "e5b654bfff3317b93af081e01b8bf8281fdc230a0beba503e74f9e64c822f625",
     "github_archive_path": "patches/WhisperingValley_Beta_0.24_aaf35bf6.pck",
-    "pck_bytes": 4088660,
+    "pck_bytes": 4088660.0,
     "pck_sha256": "aaf35bf6fc093af3c5a5623a9c0b8937587691d3deab0c518fb92437e48491bd",
-    "timestamp_unix": 1796597253,
+    "timestamp_unix": 1796597253.0,
     "version": "Beta 0.24"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.25_9dc858a0.pck",
+    "changelog": "Whispering Valley Beta 0.25: Smooth Co-op Sailing & Host Optimization, Overboard Death Polish, Grid-Free Ocean Caustics, Natural Manual Seeding & Weather Crop Growth, Soil-Only Hoe & Tundra Soil, Default Hidden Player Nameplates, Daytime Neutral Wolves, Fixed Homestead Waystones, Out-of-Combat Mob Healing & Boss Party-Wipe Reset, Pinned Menu Scrolling, Full Controls & Survival Strip Overhaul, and Separated Frostpeak Tundra Islands with Tiered-Heat Freezing Heart Survival.",
+    "content_hash": "7466b5154874830caaa4cfd22385d13d2369aa0a9c0586bf607ad34d376d52dd",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.25_9dc858a0.pck",
+    "pck_bytes": 4169908,
+    "pck_sha256": "9dc858a0ba7d2a53de1d132bba12e4427edf47af620cecf715e6bc7b52a5e475",
+    "timestamp_unix": 1796649551,
+    "version": "Beta 0.25"
   }
 ]
