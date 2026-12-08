@@ -963,9 +963,19 @@
     "changelog": "Whispering Valley Beta 0.29 (Royal Guard Wolf Commands): Tamed Guard Wolves now follow their companion player faithfully by default and can be commanded anytime between Follow Me (azure badge) and Guard Here (gold shield badge) with full save persistence and co-op sync, alongside the smooth Living Valley Main Menu & lag-free fade transitions.",
     "content_hash": "525e5e5df32e62e36c4518157ad61bbb0ba637e7a55c52905a426083d6bb2901",
     "github_archive_path": "patches/WhisperingValley_Beta_0.29_e35bdf9a.pck",
-    "pck_bytes": 4264960,
+    "pck_bytes": 4264960.0,
     "pck_sha256": "e35bdf9ad9d32e22007177d92d43989d6b97f4e6ee33480484bbd381bf18ca5c",
-    "timestamp_unix": 1796735953,
+    "timestamp_unix": 1796735953.0,
     "version": "Beta 0.29"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.30_0e254dec.pck",
+    "changelog": "Whispering Valley Beta 0.30 (Amphibious Royal Guard Wolves): Tamed Guard Wolves can now swim alongside players and bravely dive in to attack hostile sea creatures while still honoring Follow Me & Guard Here commands across solo and co-op play.",
+    "content_hash": "cbf91925b159235bfed26b826e18893bf8da1c544b244a074447efc45567ee7a",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.30_0e254dec.pck",
+    "pck_bytes": 4264928,
+    "pck_sha256": "0e254dec908980214656e5704e07f1f384bfc9767ce75c4f5f4b4ef3e724e870",
+    "timestamp_unix": 1796737811,
+    "version": "Beta 0.30"
   }
 ]
