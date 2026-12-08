@@ -903,9 +903,39 @@
     "changelog": "Whispering Valley Beta 0.26 (Phase 1 Core Focus): Tundra Survival Goodies (Wool Cloak, Fur Boots, Prime Yak Wool, Spiced Cocoa, Hearth Broth, Glacial Ice Shrines, Cryo Blade & Cryo Spear, Hearth-Muffled Blizzard Audio), 6 Walk-In Abandoned Biome Homesteads with Weathered Fixer-Upper Layouts & Cold Hearths, 12 Quiet Vanishing Mystery Settler Field Notes with Parchment Reading Card & Almanac Archive, and Phase-Gate Governance (Bosses & Underground Caves cleanly sealed until Phases 3–4).",
     "content_hash": "55a0228cef0efc997f66b26d3a87d0488b61c57836c36be3f518342336e2f759",
     "github_archive_path": "patches/WhisperingValley_Beta_0.26_546f0fa8.pck",
-    "pck_bytes": 4226676,
+    "pck_bytes": 4226676.0,
     "pck_sha256": "546f0fa8cdbf822109e4feed3192884bb06a105f90cc28e75648e89d4f4d9e91",
-    "timestamp_unix": 1796709343,
+    "timestamp_unix": 1796709343.0,
     "version": "Beta 0.26"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.27_dbc7154d.pck",
+    "changelog": "Whispering Valley Beta 0.27 (Indie Wood Menu & Live Weather Vista): Hand-Carved Cedar Signboard Main Menu, Crisp 270p Pixel-Art Living Diorama showcasing real Phase 1 homesteads, Settler Notes, boats & wildlife across Sunlit Valley, Whispering Rain, Frostpeak Snow & Midnight Aurora Blizzard vistas, plus all Beta 0.26 Tundra Goodies, Abandoned Biome Homesteads, and Phase-Gate Governance.",
+    "content_hash": "0d0647f37429906974d9afb83701c59d2c613c8dac998ae31cdb4feeede514f4",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.27_dbc7154d.pck",
+    "pck_bytes": 4219828.0,
+    "pck_sha256": "dbc7154dd2a49ae5c1b29200a371f81d52d0a919539168dbbafe56d682ee61ca",
+    "timestamp_unix": 1796710647.0,
+    "version": "Beta 0.27"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.27_f591add0.pck",
+    "changelog": "Whispering Valley Beta 0.27 (Indie Wood Menu & Live Weather Vista): Hand-Carved Cedar Signboard Main Menu, Crisp 270p Pixel-Art Living Diorama showcasing real Phase 1 homesteads, Settler Notes, boats & wildlife across Sunlit Valley, Whispering Rain, Frostpeak Snow & Midnight Aurora Blizzard vistas, plus all Beta 0.26 Tundra Goodies, Abandoned Biome Homesteads, and Phase-Gate Governance.",
+    "content_hash": "d9821e6724e720d64cb543b9bcfee1711ea6591b4c8c2ed61186135c2c6646b8",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.27_f591add0.pck",
+    "pck_bytes": 4219732.0,
+    "pck_sha256": "f591add0c2c0ce9fa78dc0861b2c53de22f3ff9185f44e534ba0b6a1e22304a2",
+    "timestamp_unix": 1796710791.0,
+    "version": "Beta 0.27"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.27_cf35f1bb.pck",
+    "changelog": "Whispering Valley Beta 0.27 (Indie Wood Menu & Live Weather Vista): Hand-Carved Cedar Signboard Main Menu, Crisp 270p Pixel-Art Living Diorama showcasing real Phase 1 homesteads, Settler Notes, boats & wildlife across Sunlit Valley, Whispering Rain, Frostpeak Snow & Midnight Aurora Blizzard vistas, plus all Beta 0.26 Tundra Goodies, Abandoned Biome Homesteads, and Phase-Gate Governance.",
+    "content_hash": "0df749a9bca89903c16a670c811c2c09ec185f019ca4e9d3606a3483ea773d1e",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.27_cf35f1bb.pck",
+    "pck_bytes": 4220020,
+    "pck_sha256": "cf35f1bbea04d736ee170cc28d03e59af9971e0c013194839f03751b481bbf75",
+    "timestamp_unix": 1796711998,
+    "version": "Beta 0.27"
   }
 ]
