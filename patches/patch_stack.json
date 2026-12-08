@@ -893,9 +893,19 @@
     "changelog": "Whispering Valley Beta 0.25: Smooth Co-op Sailing & Host Optimization, Overboard Death Polish, Grid-Free Ocean Caustics, Natural Manual Seeding & Weather Crop Growth, Soil-Only Hoe & Tundra Soil, Default Hidden Player Nameplates, Daytime Neutral Wolves, Fixed Homestead Waystones, Out-of-Combat Mob Healing & Boss Party-Wipe Reset, Pinned Menu Scrolling, Full Controls & Survival Strip Overhaul, and Separated Frostpeak Tundra Islands with Tiered-Heat Freezing Heart Survival.",
     "content_hash": "7466b5154874830caaa4cfd22385d13d2369aa0a9c0586bf607ad34d376d52dd",
     "github_archive_path": "patches/WhisperingValley_Beta_0.25_9dc858a0.pck",
-    "pck_bytes": 4169908,
+    "pck_bytes": 4169908.0,
     "pck_sha256": "9dc858a0ba7d2a53de1d132bba12e4427edf47af620cecf715e6bc7b52a5e475",
-    "timestamp_unix": 1796649551,
+    "timestamp_unix": 1796649551.0,
     "version": "Beta 0.25"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.26_546f0fa8.pck",
+    "changelog": "Whispering Valley Beta 0.26 (Phase 1 Core Focus): Tundra Survival Goodies (Wool Cloak, Fur Boots, Prime Yak Wool, Spiced Cocoa, Hearth Broth, Glacial Ice Shrines, Cryo Blade & Cryo Spear, Hearth-Muffled Blizzard Audio), 6 Walk-In Abandoned Biome Homesteads with Weathered Fixer-Upper Layouts & Cold Hearths, 12 Quiet Vanishing Mystery Settler Field Notes with Parchment Reading Card & Almanac Archive, and Phase-Gate Governance (Bosses & Underground Caves cleanly sealed until Phases 3–4).",
+    "content_hash": "55a0228cef0efc997f66b26d3a87d0488b61c57836c36be3f518342336e2f759",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.26_546f0fa8.pck",
+    "pck_bytes": 4226676,
+    "pck_sha256": "546f0fa8cdbf822109e4feed3192884bb06a105f90cc28e75648e89d4f4d9e91",
+    "timestamp_unix": 1796709343,
+    "version": "Beta 0.26"
   }
 ]
