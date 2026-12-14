@@ -1093,9 +1093,39 @@
     "changelog": "Whispering Valley Beta 0.34 (Homestead Polish, Reliable Chests & Greenhouse Care): Fixed supply chest buttons disappearing after sorting or transferring items, stopped extra chests from spawning phantom starter bundles, saved chest edits cleanly on the spot, connected Glass Windows and Roofs across open doorways, fixed indoor lamps, fences, pressure plates, and Bee Houses inside Winter Greenhouses, protected overflowing harvests, and added crop uprooting without losing fertilized soil.",
     "content_hash": "36d507435357af2a789efd0431d5f19283913aa3c2aa41f7c987fa4f630da71a",
     "github_archive_path": "patches/WhisperingValley_Beta_0.34_d9ce1d0a.pck",
-    "pck_bytes": 4354048,
+    "pck_bytes": 4354048.0,
     "pck_sha256": "d9ce1d0a84cfc70e9b96c8e790a14db69b256c46163f1cf48e621b79009d7fb5",
-    "timestamp_unix": 1797227891,
+    "timestamp_unix": 1797227891.0,
     "version": "Beta 0.34"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.35_77336b34.pck",
+    "changelog": "Whispering Valley Beta 0.35 (Combat Precision, Vault Integrity & Equipment Polish): Keeping ranged bows and boomerangs no longer locks melee sword recipes, dropping trinkets or armor automatically frees slots, Sea Vault and Frozen Vault shrines track surviving guardians across travel and reloads, Glass Windows block melee and enemy attacks cleanly, dodge-dashing through projectiles awards stamina, boomerangs return cleanly after striking targets, armor tints stay visible in combat, bombs respect pickaxe progression, and warping from deep sea stows your boat safely.",
+    "content_hash": "2d79abdb8f3cd4861fd73258e5d8dbff1a2983a3c5f0fbfb27b2afa2777f7dd5",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.35_77336b34.pck",
+    "pck_bytes": 4365536.0,
+    "pck_sha256": "77336b349c8a239b733b25d533935d8a8ebe1690087d01c8265bb0fa39f0b979",
+    "timestamp_unix": 1797229074.0,
+    "version": "Beta 0.35"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.35_0edada78.pck",
+    "changelog": "Whispering Valley Beta 0.35 (Combat Precision, Vault Integrity & Equipment Polish): Keeping ranged bows and boomerangs no longer locks melee sword recipes, dropping trinkets or armor automatically frees slots, Sea Vault and Frozen Vault shrines track surviving guardians across travel and reloads, Glass Windows block melee and enemy attacks cleanly, dodge-dashing through projectiles awards stamina, boomerangs return cleanly after striking targets, armor tints stay visible in combat, bombs respect pickaxe progression, and warping from deep sea stows your boat safely.",
+    "content_hash": "fab4dd3b9389c54c345b6ebd59247e4c6b29d8ad33fddc1ec9a0159c44bd002c",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.35_0edada78.pck",
+    "pck_bytes": 4365536.0,
+    "pck_sha256": "0edada78f267a0065b765a9de12d7af62ee18223960b8e6cb3a16555a784c257",
+    "timestamp_unix": 1797229471.0,
+    "version": "Beta 0.35"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.35_94a9fd6b.pck",
+    "changelog": "Whispering Valley Beta 0.35 (Combat Precision, Vault Integrity & Equipment Polish): Keeping ranged bows and boomerangs no longer locks melee sword recipes, dropping trinkets or armor automatically frees slots, Sea Vault and Frozen Vault shrines track surviving guardians across travel and reloads, Glass Windows block melee and enemy attacks cleanly, dodge-dashing through projectiles awards stamina, boomerangs return cleanly after striking targets, armor tints stay visible in combat, bombs respect pickaxe progression, and warping from deep sea stows your boat safely.",
+    "content_hash": "df7a478bd16e1ed497ec07c640e653c47e3a820892d70538e6a27f40e7ebe39d",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.35_94a9fd6b.pck",
+    "pck_bytes": 4365952,
+    "pck_sha256": "94a9fd6b9b3e4ac0911e2d5c2659114e4e1e8374e5290f8e8caecb50c12fe1bf",
+    "timestamp_unix": 1797230741,
+    "version": "Beta 0.35"
   }
 ]
