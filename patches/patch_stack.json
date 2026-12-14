@@ -1043,9 +1043,49 @@
     "changelog": "Whispering Valley Beta 0.32 (Biome Waters, Controls & Quality of Life): Fixed river/coastal fishing pools unlocking all 23 fish species, added freezing Tundra water & Bog Gator spawns, multi-chip HUD buffs + Journey badge, safer /home & /tp chat commands, protected Field Notes, Iridium 5-heart pet quality, and smoother controls.",
     "content_hash": "d66fa5134cd4a8e0d99f2fdcff1711d105014b2276998fe1fc86e8c445947388",
     "github_archive_path": "patches/WhisperingValley_Beta_0.32_fe9fa97d.pck",
-    "pck_bytes": 4329888,
+    "pck_bytes": 4329888.0,
     "pck_sha256": "fe9fa97df4b1e1421d5e8020ab0e35aad2cb372d29bc16b9976fb4b33c3e1e35",
-    "timestamp_unix": 1797212113,
+    "timestamp_unix": 1797212113.0,
     "version": "Beta 0.32"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.33_2123ad49.pck",
+    "changelog": "Whispering Valley Beta 0.33 (Indoor Weather Shelter, Rare Landmarks & Smooth Performance): True indoor rain/snow blocking without outdoor furniture glitches, fierce Tundra Blizzards & Golden Savanna Dust Squalls, smooth cross-biome sky blends, 4 new Rare-Biome Field Notes (16 total), 3 new Surface Journey Milestones, clear Mail Order gold tags, sequential Fishing Rod upgrades, and faster creature & save performance.",
+    "content_hash": "708b5b788f5e83183efd593ee7cf1b8e082841d17a8e50d8061a36beb275e517",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.33_2123ad49.pck",
+    "pck_bytes": 4344512.0,
+    "pck_sha256": "2123ad49b00b5cd1b97fee81be7afcab663a2541c066013f7c45153b4b40b135",
+    "timestamp_unix": 1797212827.0,
+    "version": "Beta 0.33"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.33_dc6fc523.pck",
+    "changelog": "Whispering Valley Beta 0.33 (Indoor Weather Shelter, Rare Landmarks & Smooth Performance): True indoor rain/snow blocking without outdoor furniture glitches, fierce Tundra Blizzards & Golden Savanna Dust Squalls, smooth cross-biome sky blends, 4 new Rare-Biome Field Notes (16 total), 3 new Surface Journey Milestones, clear Mail Order gold tags, sequential Fishing Rod upgrades, and faster creature & save performance.",
+    "content_hash": "24d22e37a88cdf8abd1d7d7619ea3ed0829aa5463192a7c6c5184f7eaec9c4ff",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.33_dc6fc523.pck",
+    "pck_bytes": 4344512.0,
+    "pck_sha256": "dc6fc5237f43746f4ddc3183dd61a09ca411701490806c3fb1fb95f347ef30de",
+    "timestamp_unix": 1797212958.0,
+    "version": "Beta 0.33"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.33_134a9d18.pck",
+    "changelog": "Whispering Valley Beta 0.33 (Indoor Weather Shelter, Rare Landmarks & Smooth Performance): True indoor rain/snow blocking without outdoor furniture glitches, fierce Tundra Blizzards & Golden Savanna Dust Squalls, smooth cross-biome sky blends, 4 new Rare-Biome Field Notes (16 total), 3 new Surface Journey Milestones, clear Mail Order gold tags, sequential Fishing Rod upgrades, and faster creature & save performance.",
+    "content_hash": "2bac2f20f60f61e4d6a6d0523363895f013dfed83dfd01763a380a10630aab1c",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.33_134a9d18.pck",
+    "pck_bytes": 4344512.0,
+    "pck_sha256": "134a9d184d306cacc415c45a45011953c73b53f1cdd48d960278e4723a16a22a",
+    "timestamp_unix": 1797213124.0,
+    "version": "Beta 0.33"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.33_acb55e6c.pck",
+    "changelog": "Whispering Valley Beta 0.33 (Indoor Weather Shelter, Rare Landmarks & Smooth Performance): True indoor rain/snow blocking without outdoor furniture glitches, fierce Tundra Blizzards & Golden Savanna Dust Squalls, smooth cross-biome sky blends, 4 new Rare-Biome Field Notes (16 total), 3 new Surface Journey Milestones, clear Mail Order gold tags, sequential Fishing Rod upgrades, and faster creature & save performance.",
+    "content_hash": "02d0bb07b4c10a3d1145802695cb4965206c87388ae089e9910643aebe7b72fa",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.33_acb55e6c.pck",
+    "pck_bytes": 4344576,
+    "pck_sha256": "acb55e6cf0a2959255f8b3e131f44823b97316e74206def0eefac448f0c939fd",
+    "timestamp_unix": 1797213880,
+    "version": "Beta 0.33"
   }
 ]
