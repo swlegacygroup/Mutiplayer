@@ -973,9 +973,29 @@
     "changelog": "Whispering Valley Beta 0.30 (Amphibious Royal Guard Wolves): Tamed Guard Wolves can now swim alongside players and bravely dive in to attack hostile sea creatures while still honoring Follow Me & Guard Here commands across solo and co-op play.",
     "content_hash": "cbf91925b159235bfed26b826e18893bf8da1c544b244a074447efc45567ee7a",
     "github_archive_path": "patches/WhisperingValley_Beta_0.30_0e254dec.pck",
-    "pck_bytes": 4264928,
+    "pck_bytes": 4264928.0,
     "pck_sha256": "0e254dec908980214656e5704e07f1f384bfc9767ce75c4f5f4b4ef3e724e870",
-    "timestamp_unix": 1796737811,
+    "timestamp_unix": 1796737811.0,
     "version": "Beta 0.30"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.31_463c1275.pck",
+    "changelog": "Whispering Valley Beta 0.31 (Homestead Reclamation & Polish): Reclaim weathered abandoned biome cabins into bright restored outposts, stay Hearth-Warmed leaving Frostpeak cabins, spot your character by the title campfire, plus 60+ bug & smoothness upgrades.",
+    "content_hash": "118a7fbf5d7ba001c9290a99822d2e011cb6a21aad4fd3ac13d689916ec1c120",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.31_463c1275.pck",
+    "pck_bytes": 4315200.0,
+    "pck_sha256": "463c12750113e74961b2a825fbb0c0ba602dc0f2a568e91cd7cac736d4b8c972",
+    "timestamp_unix": 1797173202.0,
+    "version": "Beta 0.31"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.31_9db4536e.pck",
+    "changelog": "Whispering Valley Beta 0.31 (Homestead Reclamation & Polish): Reclaim weathered abandoned biome cabins into bright restored outposts, stay Hearth-Warmed leaving Frostpeak cabins, spot your character by the title campfire, plus 60+ bug & smoothness upgrades.",
+    "content_hash": "0f3774927c5eaf92ebf0d54bc4b5f5b19ebde49c304e19223d05374ddc06aae2",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.31_9db4536e.pck",
+    "pck_bytes": 4315296,
+    "pck_sha256": "9db4536e70fc19d323ac6aeed1c852743bd75ecdfc4399ce1fca28d622897d03",
+    "timestamp_unix": 1797209895,
+    "version": "Beta 0.31"
   }
 ]
