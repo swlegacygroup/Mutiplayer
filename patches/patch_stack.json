@@ -993,9 +993,59 @@
     "changelog": "Whispering Valley Beta 0.31 (Homestead Reclamation & Polish): Reclaim weathered abandoned biome cabins into bright restored outposts, stay Hearth-Warmed leaving Frostpeak cabins, spot your character by the title campfire, plus 60+ bug & smoothness upgrades.",
     "content_hash": "0f3774927c5eaf92ebf0d54bc4b5f5b19ebde49c304e19223d05374ddc06aae2",
     "github_archive_path": "patches/WhisperingValley_Beta_0.31_9db4536e.pck",
-    "pck_bytes": 4315296,
+    "pck_bytes": 4315296.0,
     "pck_sha256": "9db4536e70fc19d323ac6aeed1c852743bd75ecdfc4399ce1fca28d622897d03",
-    "timestamp_unix": 1797209895,
+    "timestamp_unix": 1797209895.0,
     "version": "Beta 0.31"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.32_350d3480.pck",
+    "changelog": "Whispering Valley Beta 0.32 (Biome Waters, Controls & Quality of Life): Fixed river/coastal fishing pools unlocking all 23 fish species, added freezing Tundra water & Bog Gator spawns, multi-chip HUD buffs + Journey badge, safer /home & /tp chat commands, protected Field Notes, Iridium 5-heart pet quality, and smoother controls.",
+    "content_hash": "0157e017f91f8b4293ef7618f7f74ea4b4e05f8b6e8631a2a5f3bfcb0e9187b2",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.32_350d3480.pck",
+    "pck_bytes": 4329632.0,
+    "pck_sha256": "350d348030016c12d2243c0c223db41dc4b7a30952baf986e63bd18cb9be44f3",
+    "timestamp_unix": 1797211060.0,
+    "version": "Beta 0.32"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.32_a2cec94a.pck",
+    "changelog": "Whispering Valley Beta 0.32 (Biome Waters, Controls & Quality of Life): Fixed river/coastal fishing pools unlocking all 23 fish species, added freezing Tundra water & Bog Gator spawns, multi-chip HUD buffs + Journey badge, safer /home & /tp chat commands, protected Field Notes, Iridium 5-heart pet quality, and smoother controls.",
+    "content_hash": "c9999a32bded76c6813313955252e49664a416e3241f33f6d76691c56e30eb4a",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.32_a2cec94a.pck",
+    "pck_bytes": 4329568.0,
+    "pck_sha256": "a2cec94a8d1c4d02184ff881f1d4102237e648575df396be05616da0a993eecb",
+    "timestamp_unix": 1797211138.0,
+    "version": "Beta 0.32"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.32_0b1f5a0d.pck",
+    "changelog": "Whispering Valley Beta 0.32 (Biome Waters, Controls & Quality of Life): Fixed river/coastal fishing pools unlocking all 23 fish species, added freezing Tundra water & Bog Gator spawns, multi-chip HUD buffs + Journey badge, safer /home & /tp chat commands, protected Field Notes, Iridium 5-heart pet quality, and smoother controls.",
+    "content_hash": "845362bd532fd6412ce2f705937729e750965fe094071e41633e46f509e08630",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.32_0b1f5a0d.pck",
+    "pck_bytes": 4329568.0,
+    "pck_sha256": "0b1f5a0dcfe49709f8c0e144a7386be4af72450b7c0af7d607231b61851a3cce",
+    "timestamp_unix": 1797211177.0,
+    "version": "Beta 0.32"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.32_a5cb8b88.pck",
+    "changelog": "Whispering Valley Beta 0.32 (Biome Waters, Controls & Quality of Life): Fixed river/coastal fishing pools unlocking all 23 fish species, added freezing Tundra water & Bog Gator spawns, multi-chip HUD buffs + Journey badge, safer /home & /tp chat commands, protected Field Notes, Iridium 5-heart pet quality, and smoother controls.",
+    "content_hash": "3d20e2dfb67f9fc231418d9c0fd3cfdd5f9ed74cc39c93a40e4a6a08975c54e8",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.32_a5cb8b88.pck",
+    "pck_bytes": 4329600.0,
+    "pck_sha256": "a5cb8b88752cb05b52f7729011b59954efdc4589d4de49b7ce9a183c2126f7fa",
+    "timestamp_unix": 1797211311.0,
+    "version": "Beta 0.32"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.32_fe9fa97d.pck",
+    "changelog": "Whispering Valley Beta 0.32 (Biome Waters, Controls & Quality of Life): Fixed river/coastal fishing pools unlocking all 23 fish species, added freezing Tundra water & Bog Gator spawns, multi-chip HUD buffs + Journey badge, safer /home & /tp chat commands, protected Field Notes, Iridium 5-heart pet quality, and smoother controls.",
+    "content_hash": "d66fa5134cd4a8e0d99f2fdcff1711d105014b2276998fe1fc86e8c445947388",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.32_fe9fa97d.pck",
+    "pck_bytes": 4329888,
+    "pck_sha256": "fe9fa97df4b1e1421d5e8020ab0e35aad2cb372d29bc16b9976fb4b33c3e1e35",
+    "timestamp_unix": 1797212113,
+    "version": "Beta 0.32"
   }
 ]
