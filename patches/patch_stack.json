@@ -1083,9 +1083,19 @@
     "changelog": "Whispering Valley Beta 0.33 (Indoor Weather Shelter, Rare Landmarks & Smooth Performance): True indoor rain/snow blocking without outdoor furniture glitches, fierce Tundra Blizzards & Golden Savanna Dust Squalls, smooth cross-biome sky blends, 4 new Rare-Biome Field Notes (16 total), 3 new Surface Journey Milestones, clear Mail Order gold tags, sequential Fishing Rod upgrades, and faster creature & save performance.",
     "content_hash": "02d0bb07b4c10a3d1145802695cb4965206c87388ae089e9910643aebe7b72fa",
     "github_archive_path": "patches/WhisperingValley_Beta_0.33_acb55e6c.pck",
-    "pck_bytes": 4344576,
+    "pck_bytes": 4344576.0,
     "pck_sha256": "acb55e6cf0a2959255f8b3e131f44823b97316e74206def0eefac448f0c939fd",
-    "timestamp_unix": 1797213880,
+    "timestamp_unix": 1797213880.0,
     "version": "Beta 0.33"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.34_d9ce1d0a.pck",
+    "changelog": "Whispering Valley Beta 0.34 (Homestead Polish, Reliable Chests & Greenhouse Care): Fixed supply chest buttons disappearing after sorting or transferring items, stopped extra chests from spawning phantom starter bundles, saved chest edits cleanly on the spot, connected Glass Windows and Roofs across open doorways, fixed indoor lamps, fences, pressure plates, and Bee Houses inside Winter Greenhouses, protected overflowing harvests, and added crop uprooting without losing fertilized soil.",
+    "content_hash": "36d507435357af2a789efd0431d5f19283913aa3c2aa41f7c987fa4f630da71a",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.34_d9ce1d0a.pck",
+    "pck_bytes": 4354048,
+    "pck_sha256": "d9ce1d0a84cfc70e9b96c8e790a14db69b256c46163f1cf48e621b79009d7fb5",
+    "timestamp_unix": 1797227891,
+    "version": "Beta 0.34"
   }
 ]
