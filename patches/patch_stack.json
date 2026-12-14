@@ -1123,9 +1123,39 @@
     "changelog": "Whispering Valley Beta 0.35 (Combat Precision, Vault Integrity & Equipment Polish): Keeping ranged bows and boomerangs no longer locks melee sword recipes, dropping trinkets or armor automatically frees slots, Sea Vault and Frozen Vault shrines track surviving guardians across travel and reloads, Glass Windows block melee and enemy attacks cleanly, dodge-dashing through projectiles awards stamina, boomerangs return cleanly after striking targets, armor tints stay visible in combat, bombs respect pickaxe progression, and warping from deep sea stows your boat safely.",
     "content_hash": "df7a478bd16e1ed497ec07c640e653c47e3a820892d70538e6a27f40e7ebe39d",
     "github_archive_path": "patches/WhisperingValley_Beta_0.35_94a9fd6b.pck",
-    "pck_bytes": 4365952,
+    "pck_bytes": 4365952.0,
     "pck_sha256": "94a9fd6b9b3e4ac0911e2d5c2659114e4e1e8374e5290f8e8caecb50c12fe1bf",
-    "timestamp_unix": 1797230741,
+    "timestamp_unix": 1797230741.0,
     "version": "Beta 0.35"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.36_4af5a8f0.pck",
+    "changelog": "Whispering Valley Beta 0.36 (Save Recovery, Co-op Map Pings, Smooth Audio & Connection Polish): Backed-up worlds stay recoverable and listed automatically even after a crash, joining co-op friends shows an active Cancel button and reliable timeout recovery, bound camp respawn beds stay locked cleanly after reloads, Co-op Squad displays upgraded max health live when teammates join or leave, World Map shows color-coded teammates, off-screen ally pointers, live pulsing ping beacons, and full scrollable Waystone travel without leaking unexplored biomes, and sound effects & looping melodies transition smoothly without pops.",
+    "content_hash": "9685351ed76039e025d1d81fb48e75c835499ddd1f3309e9b075d29da624ab27",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.36_4af5a8f0.pck",
+    "pck_bytes": 4374816.0,
+    "pck_sha256": "4af5a8f029e2ec0ccfeffc330df39aee25ca2249a82f3758f49339ad4163720e",
+    "timestamp_unix": 1797231575.0,
+    "version": "Beta 0.36"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.36_8a5477bb.pck",
+    "changelog": "Whispering Valley Beta 0.36 (Save Recovery, Co-op Map Pings, Smooth Audio & Connection Polish): Backed-up worlds stay recoverable and listed automatically even after a crash, joining co-op friends shows an active Cancel button and reliable timeout recovery, bound camp respawn beds stay locked cleanly after reloads, Co-op Squad displays upgraded max health live when teammates join or leave, World Map shows color-coded teammates, off-screen ally pointers, live pulsing ping beacons, and full scrollable Waystone travel without leaking unexplored biomes, and sound effects & looping melodies transition smoothly without pops.",
+    "content_hash": "bca975399cda03961dbb0d7e2ccf5f3320d42ca7fdc22736f4802449a3701223",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.36_8a5477bb.pck",
+    "pck_bytes": 4376192.0,
+    "pck_sha256": "8a5477bb10dc7e0873b700c88a68c13d833f282f6d7c5cd2cb1d240f214ff23b",
+    "timestamp_unix": 1797231621.0,
+    "version": "Beta 0.36"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.36_7678d4b9.pck",
+    "changelog": "Whispering Valley Beta 0.36 (Save Recovery, Co-op Map Pings, Smooth Audio & Connection Polish): Backed-up worlds stay recoverable and listed automatically even after a crash, joining co-op friends shows an active Cancel button and reliable timeout recovery, bound camp respawn beds stay locked cleanly after reloads, Co-op Squad displays upgraded max health live when teammates join or leave, World Map shows color-coded teammates, off-screen ally pointers, live pulsing ping beacons, and full scrollable Waystone travel without leaking unexplored biomes, and sound effects & looping melodies transition smoothly without pops.",
+    "content_hash": "e60a4693abc5a33e9dfe7c3f2a3bdc9bb32d892a43372d65846cb54bb5b47284",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.36_7678d4b9.pck",
+    "pck_bytes": 4376352,
+    "pck_sha256": "7678d4b98957bf8e0e9950c55e906f37b8e4069ff04032a328a9241efc8977c1",
+    "timestamp_unix": 1797233181,
+    "version": "Beta 0.36"
   }
 ]
