@@ -1153,9 +1153,29 @@
     "changelog": "Whispering Valley Beta 0.36 (Save Recovery, Co-op Map Pings, Smooth Audio & Connection Polish): Backed-up worlds stay recoverable and listed automatically even after a crash, joining co-op friends shows an active Cancel button and reliable timeout recovery, bound camp respawn beds stay locked cleanly after reloads, Co-op Squad displays upgraded max health live when teammates join or leave, World Map shows color-coded teammates, off-screen ally pointers, live pulsing ping beacons, and full scrollable Waystone travel without leaking unexplored biomes, and sound effects & looping melodies transition smoothly without pops.",
     "content_hash": "e60a4693abc5a33e9dfe7c3f2a3bdc9bb32d892a43372d65846cb54bb5b47284",
     "github_archive_path": "patches/WhisperingValley_Beta_0.36_7678d4b9.pck",
-    "pck_bytes": 4376352,
+    "pck_bytes": 4376352.0,
     "pck_sha256": "7678d4b98957bf8e0e9950c55e906f37b8e4069ff04032a328a9241efc8977c1",
-    "timestamp_unix": 1797233181,
+    "timestamp_unix": 1797233181.0,
     "version": "Beta 0.36"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.37_ca376d6d.pck",
+    "changelog": "Whispering Valley Beta 0.37 (Livelier Homesteads, Fairer Economy, Smarter Biomes & Loyal Companions): Discoverable rare biomes and ancient shrines now stay within steady overland journeys, World Map marks ruins and lanterns you uncover cleanly, cozy cabins reward warm furnishings, Hearth fires and Oak Dining Tables, Artisan crafters preserve silver/gold/iridium harvest quality, Shipping prices and market trades stay fairly balanced with new Timber Trail Lanterns, and Guard Wolves grow stronger with daily care while enemies fight back fairly.",
+    "content_hash": "d755529689a7f7e61493b3f8ac32f69a572f47d395a0ec6f8cf73397fefe74b6",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.37_ca376d6d.pck",
+    "pck_bytes": 4399200.0,
+    "pck_sha256": "ca376d6d9236ded3c279e9c2ddc18289328769ec0149cb654aabb085d72ce6a4",
+    "timestamp_unix": 1797235542.0,
+    "version": "Beta 0.37"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.37_3896b4d2.pck",
+    "changelog": "Whispering Valley Beta 0.37 (Livelier Homesteads, Fairer Economy, Smarter Biomes & Loyal Companions): Discoverable rare biomes and ancient shrines now stay within steady overland journeys, World Map marks ruins and lanterns you uncover cleanly, cozy cabins reward warm furnishings, Hearth fires and Oak Dining Tables, Artisan crafters preserve silver/gold/iridium harvest quality, Shipping prices and market trades stay fairly balanced with new Timber Trail Lanterns, and Guard Wolves grow stronger with daily care while enemies fight back fairly.",
+    "content_hash": "121b4291e0a3c800e75c85380697ab6ade22f106567d061f61ade49ee05e7c62",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.37_3896b4d2.pck",
+    "pck_bytes": 4398880,
+    "pck_sha256": "3896b4d2a7281886609cc1f98a343917dec351d9fd78e5a3515ffcfe371623c0",
+    "timestamp_unix": 1797236813,
+    "version": "Beta 0.37"
   }
 ]
