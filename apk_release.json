@@ -1,15 +1,15 @@
 {
-    "version":  "Beta 0.38",
-    "version_code":  81,
+    "version":  "Beta 0.39",
+    "version_code":  82,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.38/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.38",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.39/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.39",
     "apk_bytes":  32067296,
-    "apk_sha256":  "15d926c35e274accc8a9db99c44a4f68a2ef4f361644361676673bdf0006b91a",
+    "apk_sha256":  "43e338cdb42d8b90421173246db30c168fb8e2958e8a349c7216b766c94ea6c2",
     "pck_url":  "https://raw.githubusercontent.com/swlegacygroup/Mutiplayer/main/LatestVersion.pck",
-    "pck_bytes":  4413472,
-    "pck_sha256":  "55c3e8e4ebcfe177b5611b4f7807a60acb0110fb3c93c9a8c317464042f740c2",
-    "changelog":  "Whispering Valley Beta 0.38 (Older Android Startup Fix \u0026 Smooth Launch): Older and budget Android phones (including Android 7/8 \u0026 classic Mali chips) now open cleanly into an automatic lightweight painted valley title screen, lazy-compile heavy visual effects only when entering high-detail worlds, avoid startup stalls by deferring gameplay menus and touch styling until needed, and preserve safe screen scaling on legacy drivers.",
+    "pck_bytes":  4413216,
+    "pck_sha256":  "906ff5567cab828798485ce7568a30295a571b84926c2597429a35d2315002d2",
+    "changelog":  "Whispering Valley Beta 0.39 (Android 7 Startup Rescue \u0026 Engine 4.7.2 Upgrade): Upgraded the game engine and Android build pipeline to 4.7.2 to resolve the Android startup splash-screen freeze on older devices like the Oppo A83 (Android 7.1.1), while keeping Beta 0.38\u0027s automatic lightweight painted title screen, smarter budget-device detection, and fast low-memory launch.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
