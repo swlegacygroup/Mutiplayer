@@ -1173,9 +1173,19 @@
     "changelog": "Whispering Valley Beta 0.37 (Livelier Homesteads, Fairer Economy, Smarter Biomes & Loyal Companions): Discoverable rare biomes and ancient shrines now stay within steady overland journeys, World Map marks ruins and lanterns you uncover cleanly, cozy cabins reward warm furnishings, Hearth fires and Oak Dining Tables, Artisan crafters preserve silver/gold/iridium harvest quality, Shipping prices and market trades stay fairly balanced with new Timber Trail Lanterns, and Guard Wolves grow stronger with daily care while enemies fight back fairly.",
     "content_hash": "121b4291e0a3c800e75c85380697ab6ade22f106567d061f61ade49ee05e7c62",
     "github_archive_path": "patches/WhisperingValley_Beta_0.37_3896b4d2.pck",
-    "pck_bytes": 4398880,
+    "pck_bytes": 4398880.0,
     "pck_sha256": "3896b4d2a7281886609cc1f98a343917dec351d9fd78e5a3515ffcfe371623c0",
-    "timestamp_unix": 1797236813,
+    "timestamp_unix": 1797236813.0,
     "version": "Beta 0.37"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.38_55c3e8e4.pck",
+    "changelog": "Whispering Valley Beta 0.38 (Older Android Startup Fix & Smooth Launch): Older and budget Android phones (including Android 7/8 & classic Mali chips) now open cleanly into an automatic lightweight painted valley title screen, lazy-compile heavy visual effects only when entering high-detail worlds, avoid startup stalls by deferring gameplay menus and touch styling until needed, and preserve safe screen scaling on legacy drivers.",
+    "content_hash": "db54890a8b92cedf2fede24c556ae61cb37072b8bfef52dfb2a76a3265e8117a",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.38_55c3e8e4.pck",
+    "pck_bytes": 4413472,
+    "pck_sha256": "55c3e8e4ebcfe177b5611b4f7807a60acb0110fb3c93c9a8c317464042f740c2",
+    "timestamp_unix": 1797255078,
+    "version": "Beta 0.38"
   }
 ]
