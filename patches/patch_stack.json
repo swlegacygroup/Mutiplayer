@@ -1213,9 +1213,39 @@
     "changelog": "Whispering Valley Beta 0.40 (Living Frontier Events, Oak Curio Pedestals & Hearth Brews): Added dynamic surface Frontier Events (Starfall Night with mineable Fallen Meteors marked on the map, Blossom Breeze, Shimmering Shoals, and Harvest Moon), interactive Oak Curio Pedestals that showcase any item indoors and boost room comfort, and two Hearth Fire drinks (Sakura Blossom Tea & Coastal Kelp Tonic).",
     "content_hash": "d4027468c31685a5b1e33f3961bf2608aa3e06641265dd2777f637a5575fd346",
     "github_archive_path": "patches/WhisperingValley_Beta_0.40_f60ae675.pck",
-    "pck_bytes": 4446208,
+    "pck_bytes": 4446208.0,
     "pck_sha256": "f60ae6755b7d91cfd2638e0ef006c2ff6afda794936fead5b1070c3c8eadca7c",
-    "timestamp_unix": 1797310328,
+    "timestamp_unix": 1797310328.0,
     "version": "Beta 0.40"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.41_30818847.pck",
+    "changelog": "Whispering Valley Beta 0.41 (Chest Reopen Fix, Homestead Utility & Rare Baits): Fixed Supply Chest toolbar and footer controls missing when reopening a chest, added the Craft Bench Settler Lore Board and Brass Weathervane (tomorrow's weather & event forecast), added the night Fireside Spirit stamina recovery bonus around campfires with companions or co-op friends, and introduced biome-tuned Honey Berry Bait & Tundra Kelp Bait.",
+    "content_hash": "c66e8b10b0ca4b2ccb173b3566060c315caf2a245a3a027d252bc379c23f5d89",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.41_30818847.pck",
+    "pck_bytes": 4462752.0,
+    "pck_sha256": "30818847df37706cd2f3e26f3fa81738258207bd0fbe84f0734d603ba64267b4",
+    "timestamp_unix": 1797311458.0,
+    "version": "Beta 0.41"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.41_3dcb63d0.pck",
+    "changelog": "Whispering Valley Beta 0.41 (Chest Reopen Fix, Homestead Utility & Rare Baits): Fixed Supply Chest toolbar and footer controls missing when reopening a chest, added the Craft Bench Settler Lore Board and Brass Weathervane (tomorrow's weather & event forecast), added the night Fireside Spirit stamina recovery bonus around campfires with companions or co-op friends, and introduced biome-tuned Honey Berry Bait & Tundra Kelp Bait.",
+    "content_hash": "755acef6eac05ad1db989795f8d650adcde436b595868b10651f50e994e27dfc",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.41_3dcb63d0.pck",
+    "pck_bytes": 4462752.0,
+    "pck_sha256": "3dcb63d0e9b04198aa7f1690f4cd2b3fc9363ce2cfdca8fa2fcb7369280ecbc5",
+    "timestamp_unix": 1797311750.0,
+    "version": "Beta 0.41"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.41_30e19e25.pck",
+    "changelog": "Whispering Valley Beta 0.41 (Chest Reopen Fix, Homestead Utility & Rare Baits): Fixed Supply Chest toolbar and footer controls missing when reopening a chest, added the Craft Bench Settler Lore Board and Brass Weathervane (tomorrow's weather & event forecast), added the night Fireside Spirit stamina recovery bonus around campfires with companions or co-op friends, and introduced biome-tuned Honey Berry Bait & Tundra Kelp Bait.",
+    "content_hash": "c7d60f35609189c8f2c475b450d342201788e3a26f8c88d4c62c06a6669bdd4b",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.41_30e19e25.pck",
+    "pck_bytes": 4462816,
+    "pck_sha256": "30e19e257c9be4e1f147ae82019a101c08f7b591b4224b9d2b98e42ff8265b7a",
+    "timestamp_unix": 1797312912,
+    "version": "Beta 0.41"
   }
 ]
