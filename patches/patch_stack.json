@@ -1243,9 +1243,39 @@
     "changelog": "Whispering Valley Beta 0.41 (Chest Reopen Fix, Homestead Utility & Rare Baits): Fixed Supply Chest toolbar and footer controls missing when reopening a chest, added the Craft Bench Settler Lore Board and Brass Weathervane (tomorrow's weather & event forecast), added the night Fireside Spirit stamina recovery bonus around campfires with companions or co-op friends, and introduced biome-tuned Honey Berry Bait & Tundra Kelp Bait.",
     "content_hash": "c7d60f35609189c8f2c475b450d342201788e3a26f8c88d4c62c06a6669bdd4b",
     "github_archive_path": "patches/WhisperingValley_Beta_0.41_30e19e25.pck",
-    "pck_bytes": 4462816,
+    "pck_bytes": 4462816.0,
     "pck_sha256": "30e19e257c9be4e1f147ae82019a101c08f7b591b4224b9d2b98e42ff8265b7a",
-    "timestamp_unix": 1797312912,
+    "timestamp_unix": 1797312912.0,
     "version": "Beta 0.41"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.42_a4e13072.pck",
+    "changelog": "Whispering Valley Beta 0.42 (Wayfinder's Hearth & Artisan Craft): Added Storage Chest item icon badges for instant base sorting, the Craft Bench Cedar Fish Smoker & Trail Endurance cured foods, Pioneer Milepost wayfinder signposts charting rare biomes on your map, and the Sakura Wind Chime with soft pentatonic chimes and seasonal breeze blessings.",
+    "content_hash": "dca7a837000f04b37c256740745bf9acc10549322429e8968d2a1a50ded99b0c",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.42_a4e13072.pck",
+    "pck_bytes": 4485408.0,
+    "pck_sha256": "a4e13072e8a2f9d492f236c4ea6b89cdfe6142ea0c52ac23a826779d7b567f6d",
+    "timestamp_unix": 1797314302.0,
+    "version": "Beta 0.42"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.42_049218b7.pck",
+    "changelog": "Whispering Valley Beta 0.42 (Wayfinder's Hearth & Artisan Craft): Added Storage Chest item icon badges for instant base sorting, the Craft Bench Cedar Fish Smoker & Trail Endurance cured foods, Pioneer Milepost wayfinder signposts charting rare biomes on your map, and the Sakura Wind Chime with soft pentatonic chimes and seasonal breeze blessings.",
+    "content_hash": "8489ba79802f8338e155c3b7781fd137d1293bb881f22de1ec54de8354fbd547",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.42_049218b7.pck",
+    "pck_bytes": 4485408.0,
+    "pck_sha256": "049218b753f34d8ed0916efadc08310bd7834e6ec85e21a7251425d5a96476c4",
+    "timestamp_unix": 1797314341.0,
+    "version": "Beta 0.42"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.42_1074a2a4.pck",
+    "changelog": "Whispering Valley Beta 0.42 (Wayfinder's Hearth & Artisan Craft): Added Storage Chest item icon badges for instant base sorting, the Craft Bench Cedar Fish Smoker & Trail Endurance cured foods, Pioneer Milepost wayfinder signposts charting rare biomes on your map, and the Sakura Wind Chime with soft pentatonic chimes and seasonal breeze blessings.",
+    "content_hash": "3bc852eadba95c47e8e1b0272aaf36893bda3d2f2fd747361c61ce9bfeb9dcc9",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.42_1074a2a4.pck",
+    "pck_bytes": 4485408,
+    "pck_sha256": "1074a2a46a57335c81df1cf59c2ea1f45fa7c33ab0157c7a7b80f1a8bf6ecdf8",
+    "timestamp_unix": 1797315200,
+    "version": "Beta 0.42"
   }
 ]
