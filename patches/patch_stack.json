@@ -1273,9 +1273,19 @@
     "changelog": "Whispering Valley Beta 0.42 (Wayfinder's Hearth & Artisan Craft): Added Storage Chest item icon badges for instant base sorting, the Craft Bench Cedar Fish Smoker & Trail Endurance cured foods, Pioneer Milepost wayfinder signposts charting rare biomes on your map, and the Sakura Wind Chime with soft pentatonic chimes and seasonal breeze blessings.",
     "content_hash": "3bc852eadba95c47e8e1b0272aaf36893bda3d2f2fd747361c61ce9bfeb9dcc9",
     "github_archive_path": "patches/WhisperingValley_Beta_0.42_1074a2a4.pck",
-    "pck_bytes": 4485408,
+    "pck_bytes": 4485408.0,
     "pck_sha256": "1074a2a46a57335c81df1cf59c2ea1f45fa7c33ab0157c7a7b80f1a8bf6ecdf8",
-    "timestamp_unix": 1797315200,
+    "timestamp_unix": 1797315200.0,
     "version": "Beta 0.42"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.43_5f136e9f.pck",
+    "changelog": "Whispering Valley Beta 0.43 (Artisan Kitchen & Unique Dishes): Replaced generic Campfire and Pocket Craft meal outputs with 8 distinct, ingredient-based dishes with unique icons, stats, and buffs — Field Trail Ration, Wild Berry Pack, Hearth Crop Stew, Fire-Grilled Fish, Glazed Mango Platter, Golden Harvest Stew, Valley Explorer's Feast, and Farmhouse Cheese Omelet!",
+    "content_hash": "63b8651fb168135e857316be44892af3d903e88aa426343ca0ca6815164aa5e8",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.43_5f136e9f.pck",
+    "pck_bytes": 4491776,
+    "pck_sha256": "5f136e9f73de4e3450d70b097d065f1efc841119fb3a1c39e6166d9d1381be80",
+    "timestamp_unix": 1797316727,
+    "version": "Beta 0.43"
   }
 ]
