@@ -1193,9 +1193,29 @@
     "changelog": "Whispering Valley Beta 0.39 (Android 7 Startup Rescue & Engine 4.7.2 Upgrade): Upgraded the game engine and Android build pipeline to 4.7.2 to resolve the Android startup splash-screen freeze on older devices like the Oppo A83 (Android 7.1.1), while keeping Beta 0.38's automatic lightweight painted title screen, smarter budget-device detection, and fast low-memory launch.",
     "content_hash": "45dc5040d8926e05fd7039d9111427a2c66b2dbfbbdbbcc33d4674447d680c4b",
     "github_archive_path": "patches/WhisperingValley_Beta_0.39_906ff556.pck",
-    "pck_bytes": 4413216,
+    "pck_bytes": 4413216.0,
     "pck_sha256": "906ff5567cab828798485ce7568a30295a571b84926c2597429a35d2315002d2",
-    "timestamp_unix": 1797259150,
+    "timestamp_unix": 1797259150.0,
     "version": "Beta 0.39"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.40_0b0c5f98.pck",
+    "changelog": "Whispering Valley Beta 0.40 (Living Frontier Events, Oak Curio Pedestals & Hearth Brews): Added dynamic surface Frontier Events (Starfall Night with mineable Fallen Meteors marked on the map, Blossom Breeze, Shimmering Shoals, and Harvest Moon), interactive Oak Curio Pedestals that showcase any item indoors and boost room comfort, and two Hearth Fire drinks (Sakura Blossom Tea & Coastal Kelp Tonic).",
+    "content_hash": "d80ba87e477e870b2c90f299ffb702641a61370cae0ec9d2e829faae1af47d96",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.40_0b0c5f98.pck",
+    "pck_bytes": 4446240.0,
+    "pck_sha256": "0b0c5f984412663ef833eeaf7bacb942f671a41737d58e0b46c9a0f3567a76ce",
+    "timestamp_unix": 1797309322.0,
+    "version": "Beta 0.40"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.40_f60ae675.pck",
+    "changelog": "Whispering Valley Beta 0.40 (Living Frontier Events, Oak Curio Pedestals & Hearth Brews): Added dynamic surface Frontier Events (Starfall Night with mineable Fallen Meteors marked on the map, Blossom Breeze, Shimmering Shoals, and Harvest Moon), interactive Oak Curio Pedestals that showcase any item indoors and boost room comfort, and two Hearth Fire drinks (Sakura Blossom Tea & Coastal Kelp Tonic).",
+    "content_hash": "d4027468c31685a5b1e33f3961bf2608aa3e06641265dd2777f637a5575fd346",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.40_f60ae675.pck",
+    "pck_bytes": 4446208,
+    "pck_sha256": "f60ae6755b7d91cfd2638e0ef006c2ff6afda794936fead5b1070c3c8eadca7c",
+    "timestamp_unix": 1797310328,
+    "version": "Beta 0.40"
   }
 ]
