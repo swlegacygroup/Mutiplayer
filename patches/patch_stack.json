@@ -880,7 +880,7 @@
   },
   {
     "archive_filename": "WhisperingValley_Beta_0.24_aaf35bf6.pck",
-    "changelog": "Whispering Valley Beta 0.24: Living Valley checkpoint — 48-slot bag, safe crafting & Hemp Rope progression, pure Hide HUD, independent co-op mines, water/boat death effects & sea sprites, accurate clock & tooltips, persistent picky pets & food luring, upgraded low-tier water ripples, wall-safe fish shadows, breakable grass & real grazing, regrowing flora with juvenile drops, Timber Wolves, Guard Wolf taming, predator-vs-prey AI, and ranch safety.",
+    "changelog": "Whispering Valley Beta 0.24: Living Valley checkpoint â€” 48-slot bag, safe crafting & Hemp Rope progression, pure Hide HUD, independent co-op mines, water/boat death effects & sea sprites, accurate clock & tooltips, persistent picky pets & food luring, upgraded low-tier water ripples, wall-safe fish shadows, breakable grass & real grazing, regrowing flora with juvenile drops, Timber Wolves, Guard Wolf taming, predator-vs-prey AI, and ranch safety.",
     "content_hash": "e5b654bfff3317b93af081e01b8bf8281fdc230a0beba503e74f9e64c822f625",
     "github_archive_path": "patches/WhisperingValley_Beta_0.24_aaf35bf6.pck",
     "pck_bytes": 4088660.0,
@@ -900,7 +900,7 @@
   },
   {
     "archive_filename": "WhisperingValley_Beta_0.26_546f0fa8.pck",
-    "changelog": "Whispering Valley Beta 0.26 (Phase 1 Core Focus): Tundra Survival Goodies (Wool Cloak, Fur Boots, Prime Yak Wool, Spiced Cocoa, Hearth Broth, Glacial Ice Shrines, Cryo Blade & Cryo Spear, Hearth-Muffled Blizzard Audio), 6 Walk-In Abandoned Biome Homesteads with Weathered Fixer-Upper Layouts & Cold Hearths, 12 Quiet Vanishing Mystery Settler Field Notes with Parchment Reading Card & Almanac Archive, and Phase-Gate Governance (Bosses & Underground Caves cleanly sealed until Phases 3–4).",
+    "changelog": "Whispering Valley Beta 0.26 (Phase 1 Core Focus): Tundra Survival Goodies (Wool Cloak, Fur Boots, Prime Yak Wool, Spiced Cocoa, Hearth Broth, Glacial Ice Shrines, Cryo Blade & Cryo Spear, Hearth-Muffled Blizzard Audio), 6 Walk-In Abandoned Biome Homesteads with Weathered Fixer-Upper Layouts & Cold Hearths, 12 Quiet Vanishing Mystery Settler Field Notes with Parchment Reading Card & Almanac Archive, and Phase-Gate Governance (Bosses & Underground Caves cleanly sealed until Phases 3â€“4).",
     "content_hash": "55a0228cef0efc997f66b26d3a87d0488b61c57836c36be3f518342336e2f759",
     "github_archive_path": "patches/WhisperingValley_Beta_0.26_546f0fa8.pck",
     "pck_bytes": 4226676.0,
@@ -1280,12 +1280,22 @@
   },
   {
     "archive_filename": "WhisperingValley_Beta_0.43_5f136e9f.pck",
-    "changelog": "Whispering Valley Beta 0.43 (Artisan Kitchen & Unique Dishes): Replaced generic Campfire and Pocket Craft meal outputs with 8 distinct, ingredient-based dishes with unique icons, stats, and buffs — Field Trail Ration, Wild Berry Pack, Hearth Crop Stew, Fire-Grilled Fish, Glazed Mango Platter, Golden Harvest Stew, Valley Explorer's Feast, and Farmhouse Cheese Omelet!",
+    "changelog": "Whispering Valley Beta 0.43 (Artisan Kitchen & Unique Dishes): Replaced generic Campfire and Pocket Craft meal outputs with 8 distinct, ingredient-based dishes with unique icons, stats, and buffs â€” Field Trail Ration, Wild Berry Pack, Hearth Crop Stew, Fire-Grilled Fish, Glazed Mango Platter, Golden Harvest Stew, Valley Explorer's Feast, and Farmhouse Cheese Omelet!",
     "content_hash": "63b8651fb168135e857316be44892af3d903e88aa426343ca0ca6815164aa5e8",
     "github_archive_path": "patches/WhisperingValley_Beta_0.43_5f136e9f.pck",
-    "pck_bytes": 4491776,
+    "pck_bytes": 4491776.0,
     "pck_sha256": "5f136e9f73de4e3450d70b097d065f1efc841119fb3a1c39e6166d9d1381be80",
-    "timestamp_unix": 1797316727,
+    "timestamp_unix": 1797316727.0,
     "version": "Beta 0.43"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.44_e4de62b7.pck",
+    "changelog": "Whispering Valley Beta 0.44 (Living Soundtracks, Long Journeys & Polished Controls): Added 13 calm public-domain biome/weather/night soundtracks with smooth crossfades and a craftable Cabin Music Box; spaced abandoned lore buildings farther out for real expedition journeys with alternating Pioneer Milepost clues; upgraded weather sound fades to smooth curved sky-synced transitions; added a drag-and-drop Touch Controls Layout Editor; redesigned Singleplayer, Multiplayer, Settings (4 clean tabs), and larger right-side Touch Character Selection; and tightened default gameplay zoom +30% closer (1.3x)!",
+    "content_hash": "4f6926a0472c44118d25a6907edf76bd9c9586ca3c41ae43090e88fa98e83cea",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.44_e4de62b7.pck",
+    "pck_bytes": 19099540,
+    "pck_sha256": "e4de62b7ba0e556754401ec727944141c80428fe529a29a11071600b1a731358",
+    "timestamp_unix": 1797925789,
+    "version": "Beta 0.44"
   }
 ]
