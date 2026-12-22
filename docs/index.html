@@ -209,7 +209,14 @@
         <article class="atlas-card" id="atlas-card" data-tone="meadow">
           <div class="atlas-glow" aria-hidden="true"></div>
           <div class="atlas-body">
-            <div class="atlas-left">
+            <div class="atlas-visual">
+              <button class="postcard-frame" id="biome-postcard-btn" type="button" data-full="images/biomes/meadow.jpg" data-caption="Wildflower Meadow — sunlit plains where your homestead begins.">
+                <img id="biome-img" src="images/biomes/meadow.jpg" alt="Wildflower Meadow in-game view" loading="lazy">
+                <span class="postcard-badge" id="biome-postcard-tag">In-Game Postcard &bull; Zoom</span>
+              </button>
+            </div>
+
+            <div class="atlas-info">
               <span class="atlas-kicker" id="biome-kicker">Heartland &amp; Homestead</span>
               <h3 id="biome-title">Wildflower Meadow</h3>
               <p id="biome-desc">Sun-warmed rolling grass, wild wheat patches, berry thickets, and gentle timberland where every new journey begins. Ideal terrain for building cabins, tilling gardens, and setting out your first campfire.</p>
@@ -219,12 +226,22 @@
                 <span>Berry Bushes &amp; Seeds</span>
                 <span>Peaceful Homeland Ring</span>
               </div>
-            </div>
-            <div class="atlas-track-box">
-              <span class="track-label">Soundtrack Mood</span>
-              <div class="track-title" id="biome-track">&ldquo;Meadow Thoughts&rdquo;</div>
-              <div class="track-artist" id="biome-artist">by &Eacute;crivain &bull; Public Domain</div>
-              <div class="track-note" id="biome-note">Also shifts softly to &ldquo;Restful Meadow&rdquo; at sunrise and &ldquo;Moonlit Lullaby for the Lost&rdquo; after dark.</div>
+
+              <div class="atlas-track-box">
+                <div class="track-top">
+                  <div>
+                    <span class="track-label">Soundtrack Preview</span>
+                    <div class="track-title" id="biome-track">&ldquo;Meadow Thoughts&rdquo;</div>
+                    <div class="track-artist" id="biome-artist">by &Eacute;crivain &bull; Public Domain</div>
+                  </div>
+                  <button type="button" class="listen-btn" id="listen-btn" aria-pressed="false">
+                    <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span id="listen-label">Listen</span>
+                  </button>
+                </div>
+                <div class="track-progress" aria-hidden="true"><span id="track-progress-fill"></span></div>
+                <div class="track-note" id="biome-note">Also shifts softly to &ldquo;Restful Meadow&rdquo; at sunrise and &ldquo;Moonlit Lullaby for the Lost&rdquo; after dark.</div>
+              </div>
             </div>
           </div>
         </article>
@@ -463,6 +480,13 @@
       </div>
     </div>
   </footer>
+
+  <!-- Subtle floating mini-player shown only while listening to a soundtrack preview -->
+  <div class="mini-player" id="mini-player" hidden>
+    <span class="eq-bars playing" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="mini-track" id="mini-track-name">Meadow Thoughts</span>
+    <button type="button" class="mini-stop" id="mini-stop-btn" aria-label="Pause music preview">Pause</button>
+  </div>
 
   <!-- Full-screen Screenshot Lightbox -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>

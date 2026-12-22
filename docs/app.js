@@ -10,8 +10,12 @@
       desc: "Sun-warmed rolling grass, wild wheat patches, berry thickets, and gentle timberland where every new journey begins. Ideal terrain for building cabins, tilling gardens, and setting out your first campfire.",
       tags: ["Homestead Start", "Wildflower Grass", "Berry Bushes & Seeds", "Peaceful Homeland Ring"],
       track: "“Meadow Thoughts”",
+      rawTrack: "Meadow Thoughts",
       artist: "by Écrivain • Public Domain",
       note: "Shifts gently to “Restful Meadow” at sunrise and “Moonlit Lullaby for the Lost” after dark.",
+      img: "images/biomes/meadow.jpg",
+      audio: "audio/meadow.mp3",
+      cap: "Wildflower Meadow — sunlit plains where your homestead begins.",
     },
     woods: {
       kicker: "Deep Canopy",
@@ -19,8 +23,12 @@
       desc: "Shaded pine canopies and lush emerald clearings rich in sturdy timber, roaming wildlife, and overgrown abandoned buildings waiting far from your homestead clearing.",
       tags: ["Rich Timber", "Wild Herbs", "Abandoned Homesteads", "Wildlife Trails"],
       track: "“Forest”",
+      rawTrack: "Forest",
       artist: "by symphony • Public Domain",
       note: "Pairs with “Autumn Night” in birch groves as the leaves turn gold.",
+      img: "images/biomes/woods.jpg",
+      audio: "audio/forest.mp3",
+      cap: "Whispering Woods & Emerald Jungle — rich timberland and wild clearings.",
     },
     sakura: {
       kicker: "Rare Sanctuary",
@@ -28,8 +36,12 @@
       desc: "A serene blossom sanctuary drifting with soft petals. Harvest tea leaves and rare curio finds while resting beneath quiet pink canopies far across the valley.",
       tags: ["Blossom Canopy", "Tea Leaves & Mochi", "Lore Sanctuaries", "Calm Refuge"],
       track: "“Hot Springs Town”",
+      rawTrack: "Hot Springs Town",
       artist: "by Kistol • Public Domain",
       note: "Located beyond the central homeland so finding it feels like a genuine discovery.",
+      img: "images/biomes/sakura.jpg",
+      audio: "audio/sakura.mp3",
+      cap: "Sakura Grove — quiet pink blossom sanctuary beyond the homeland.",
     },
     highlands: {
       kicker: "Elevated Stone",
@@ -37,8 +49,12 @@
       desc: "Windswept ridges, gleaming mineral outcrops, and Stonepeak Quarry ruins. Bring sturdy tools and hearty trail rations for long hauls back to your workshop.",
       tags: ["Stonepeak Quarry", "Ore & Crystal Veins", "Pioneer Mileposts", "Distant Crates"],
       track: "“Yoiyami Core Theme”",
+      rawTrack: "Yoiyami Core Theme",
       artist: "by Yoiyami • Public Domain",
       note: "Also accompanies Misty Marsh and rocky upland expeditions.",
+      img: "images/biomes/highlands.jpg",
+      audio: "audio/highlands.mp3",
+      cap: "Crystal Highlands — rocky ridges, mineral veins, and faraway ruins.",
     },
     coast: {
       kicker: "Open Waters",
@@ -46,8 +62,12 @@
       desc: "Turquoise shallows, sandy coves, and wide sailing waters linking outer islands and faraway sea vaults. Cast a fishing line from shore or launch a wooden boat with friends.",
       tags: ["Fishing Coves", "Co-op Boating", "Coastal Ruins", "Sea Vaults"],
       track: "“Eyes of the Ocean”",
+      rawTrack: "Eyes of the Ocean",
       artist: "by Tsorthan Grove • Public Domain",
       note: "Look out for distant island landmarks charted beyond the main bay.",
+      img: "images/biomes/coast.jpg",
+      audio: "audio/coast.mp3",
+      cap: "Azure Coast & Sea — turquoise shallows and wide sailing waters.",
     },
     tundra: {
       kicker: "Northern Frost",
@@ -55,8 +75,12 @@
       desc: "Snow-dusted timber, frozen lakes, drifting blizzards, and ancient snow shrines. Icy weather chills quickly — carry warm meals and build sheltered campfires as you push north.",
       tags: ["Cold Survival", "Snow Shrines", "Hearth Warmth", "Frostpeak Wildlife"],
       track: "“First Snow”",
+      rawTrack: "First Snow",
       artist: "by Tsorthan Grove • Public Domain",
       note: "Crossfades into “A Blizzard For Two” whenever fierce winter storms roll in.",
+      img: "images/biomes/tundra.jpg",
+      audio: "audio/tundra.mp3",
+      cap: "Frostpeak Tundra — snowy forests and brisk hearth-side survival.",
     },
   };
 
@@ -95,13 +119,78 @@
   window.addEventListener("scroll", syncTopbar, { passive: true });
   syncTopbar();
 
-  // Interactive Biome Atlas
+  // On-demand calm soundtrack sampler (never auto-plays!)
+  const audio = new Audio();
+  audio.preload = "none";
+  audio.loop = true;
+  audio.volume = 0.55;
+  let activeBiomeKey = "meadow";
+  let playingBiomeKey = "";
+
+  const listenBtn = document.getElementById("listen-btn");
+  const listenLbl = document.getElementById("listen-label");
+  const progressFill = document.getElementById("track-progress-fill");
+  const miniPlayer = document.getElementById("mini-player");
+  const miniTrackName = document.getElementById("mini-track-name");
+  const miniStopBtn = document.getElementById("mini-stop-btn");
+
+  const updateAudioUI = () => {
+    const isPlayingActive = !audio.paused && playingBiomeKey === activeBiomeKey;
+    listenBtn?.classList.toggle("is-playing", isPlayingActive);
+    listenBtn?.setAttribute("aria-pressed", isPlayingActive ? "true" : "false");
+    if (listenLbl) listenLbl.textContent = isPlayingActive ? "Pause" : "Listen";
+    if (miniPlayer) miniPlayer.hidden = audio.paused || !playingBiomeKey;
+    if (miniTrackName && playingBiomeKey && BIOMES[playingBiomeKey]) {
+      miniTrackName.textContent = BIOMES[playingBiomeKey].rawTrack;
+    }
+  };
+
+  const playBiomeTrack = async (key) => {
+    const info = BIOMES[key];
+    if (!info) return;
+    if (playingBiomeKey !== key) {
+      audio.src = info.audio;
+      playingBiomeKey = key;
+    }
+    try {
+      await audio.play();
+    } catch {
+      playingBiomeKey = "";
+    }
+    updateAudioUI();
+  };
+
+  const pauseTrack = () => {
+    audio.pause();
+    updateAudioUI();
+  };
+
+  listenBtn?.addEventListener("click", () => {
+    if (!audio.paused && playingBiomeKey === activeBiomeKey) pauseTrack();
+    else playBiomeTrack(activeBiomeKey);
+  });
+  miniStopBtn?.addEventListener("click", pauseTrack);
+  audio.addEventListener("timeupdate", () => {
+    if (!progressFill) return;
+    const pct = audio.duration > 0 && playingBiomeKey === activeBiomeKey
+      ? Math.min(100, (audio.currentTime / audio.duration) * 100)
+      : 0;
+    progressFill.style.width = `${pct.toFixed(1)}%`;
+  });
+  audio.addEventListener("pause", updateAudioUI);
+  audio.addEventListener("play", updateAudioUI);
+
+  // Interactive Biome Atlas with Real In-Game Postcards
   const atlasCard = document.getElementById("atlas-card");
+  const biomeImg = document.getElementById("biome-img");
+  const postcardBtn = document.getElementById("biome-postcard-btn");
+
   document.querySelectorAll(".atlas-tab").forEach((tab) => {
     tab.addEventListener("click", () => {
       const key = tab.getAttribute("data-biome") || "meadow";
       const info = BIOMES[key];
       if (!info || !atlasCard) return;
+      activeBiomeKey = key;
       document.querySelectorAll(".atlas-tab").forEach((t) => {
         const active = t === tab;
         t.classList.toggle("active", active);
@@ -120,6 +209,23 @@
       set("biome-note", info.note);
       const tagsEl = document.getElementById("biome-tags");
       if (tagsEl) tagsEl.innerHTML = info.tags.map((tg) => `<span>${escapeHtml(tg)}</span>`).join("");
+
+      if (biomeImg) {
+        biomeImg.style.opacity = "0.25";
+        biomeImg.src = info.img;
+        biomeImg.alt = `${info.title} in-game view`;
+        biomeImg.onload = () => { biomeImg.style.opacity = "1"; };
+      }
+      if (postcardBtn) {
+        postcardBtn.setAttribute("data-full", info.img);
+        postcardBtn.setAttribute("data-caption", info.cap);
+      }
+      if (progressFill) progressFill.style.width = "0%";
+      if (!audio.paused && playingBiomeKey && playingBiomeKey !== key) {
+        playBiomeTrack(key);
+      } else {
+        updateAudioUI();
+      }
     });
   });
 
@@ -245,17 +351,35 @@
   };
   syncReleaseData();
 
-  // Screenshot Lightbox
-  const items = Array.from(document.querySelectorAll(".gallery-item"));
+  // Screenshot Lightbox (works on gallery items AND Atlas biome postcard!)
+  const galleryItems = Array.from(document.querySelectorAll(".gallery-item"));
   const lb = document.getElementById("lightbox");
   const lbImg = document.getElementById("lightbox-img");
   const lbCap = document.getElementById("lightbox-cap");
+  const lbPrev = document.getElementById("lightbox-prev");
+  const lbNext = document.getElementById("lightbox-next");
   let activeIdx = 0;
+  let singleMode = false;
+
+  const openSingleLightbox = (src, caption, altText) => {
+    if (!lb || !lbImg || !lbCap) return;
+    singleMode = true;
+    lbImg.src = src;
+    lbImg.alt = altText || "";
+    lbCap.textContent = caption || "";
+    if (lbPrev) lbPrev.style.display = "none";
+    if (lbNext) lbNext.style.display = "none";
+    lb.hidden = false;
+    document.body.style.overflow = "hidden";
+  };
 
   const showShot = (idx) => {
-    if (!items.length || !lb || !lbImg || !lbCap) return;
-    activeIdx = (idx + items.length) % items.length;
-    const el = items[activeIdx];
+    if (!galleryItems.length || !lb || !lbImg || !lbCap) return;
+    singleMode = false;
+    if (lbPrev) lbPrev.style.display = "";
+    if (lbNext) lbNext.style.display = "";
+    activeIdx = (idx + galleryItems.length) % galleryItems.length;
+    const el = galleryItems[activeIdx];
     lbImg.src = el.getAttribute("data-full") || "";
     lbImg.alt = el.querySelector("img")?.alt || "";
     lbCap.textContent = el.getAttribute("data-caption") || "";
@@ -269,17 +393,40 @@
     document.body.style.overflow = "";
   };
 
-  items.forEach((btn, i) => btn.addEventListener("click", () => showShot(i)));
+  galleryItems.forEach((btn, i) => btn.addEventListener("click", () => showShot(i)));
+  postcardBtn?.addEventListener("click", () => {
+    openSingleLightbox(
+      postcardBtn.getAttribute("data-full") || "",
+      postcardBtn.getAttribute("data-caption") || "",
+      biomeImg?.alt || ""
+    );
+  });
   document.getElementById("lightbox-close")?.addEventListener("click", closeLb);
-  document.getElementById("lightbox-prev")?.addEventListener("click", () => showShot(activeIdx - 1));
-  document.getElementById("lightbox-next")?.addEventListener("click", () => showShot(activeIdx + 1));
+  lbPrev?.addEventListener("click", () => { if (!singleMode) showShot(activeIdx - 1); });
+  lbNext?.addEventListener("click", () => { if (!singleMode) showShot(activeIdx + 1); });
   lb?.addEventListener("click", (e) => { if (e.target === lb) closeLb(); });
   window.addEventListener("keydown", (e) => {
     if (!lb || lb.hidden) return;
     if (e.key === "Escape") closeLb();
-    if (e.key === "ArrowLeft") showShot(activeIdx - 1);
-    if (e.key === "ArrowRight") showShot(activeIdx + 1);
+    if (!singleMode && e.key === "ArrowLeft") showShot(activeIdx - 1);
+    if (!singleMode && e.key === "ArrowRight") showShot(activeIdx + 1);
   });
+
+  // Subtle scroll-reveal entrance (respects reduced-motion)
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduceMotion && "IntersectionObserver" in window) {
+    const revTargets = document.querySelectorAll(".feature-card, .atlas-card, .parchment-card, .signpost-wrap, .gallery-item, .roadmap-step");
+    revTargets.forEach((el) => el.classList.add("reveal"));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revTargets.forEach((el) => io.observe(el));
+  }
 
   // Living Hero Weather Particles (Clear fireflies | Gentle rain | Soft snow)
   const canvas = document.getElementById("weather-canvas");
@@ -293,7 +440,7 @@
     });
   });
 
-  if (canvas && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if (canvas && !reduceMotion) {
     const ctx = canvas.getContext("2d");
     if (ctx) {
       let w = 0, h = 0;
