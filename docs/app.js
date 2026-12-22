@@ -3,6 +3,63 @@
   const MANIFEST_URL = `https://raw.githubusercontent.com/${REPO}/main/apk_release.json`;
   const RELEASES_URL = `https://api.github.com/repos/${REPO}/releases?per_page=6`;
 
+  const BIOMES = {
+    meadow: {
+      kicker: "Heartland & Homestead",
+      title: "Wildflower Meadow",
+      desc: "Sun-warmed rolling grass, wild wheat patches, berry thickets, and gentle timberland where every new journey begins. Ideal terrain for building cabins, tilling gardens, and setting out your first campfire.",
+      tags: ["Homestead Start", "Wildflower Grass", "Berry Bushes & Seeds", "Peaceful Homeland Ring"],
+      track: "“Meadow Thoughts”",
+      artist: "by Écrivain • Public Domain",
+      note: "Shifts gently to “Restful Meadow” at sunrise and “Moonlit Lullaby for the Lost” after dark.",
+    },
+    woods: {
+      kicker: "Deep Canopy",
+      title: "Whispering Woods & Jungle",
+      desc: "Shaded pine canopies and lush emerald clearings rich in sturdy timber, roaming wildlife, and overgrown abandoned buildings waiting far from your homestead clearing.",
+      tags: ["Rich Timber", "Wild Herbs", "Abandoned Homesteads", "Wildlife Trails"],
+      track: "“Forest”",
+      artist: "by symphony • Public Domain",
+      note: "Pairs with “Autumn Night” in birch groves as the leaves turn gold.",
+    },
+    sakura: {
+      kicker: "Rare Sanctuary",
+      title: "Sakura Grove",
+      desc: "A serene blossom sanctuary drifting with soft petals. Harvest tea leaves and rare curio finds while resting beneath quiet pink canopies far across the valley.",
+      tags: ["Blossom Canopy", "Tea Leaves & Mochi", "Lore Sanctuaries", "Calm Refuge"],
+      track: "“Hot Springs Town”",
+      artist: "by Kistol • Public Domain",
+      note: "Located beyond the central homeland so finding it feels like a genuine discovery.",
+    },
+    highlands: {
+      kicker: "Elevated Stone",
+      title: "Crystal Highlands",
+      desc: "Windswept ridges, gleaming mineral outcrops, and Stonepeak Quarry ruins. Bring sturdy tools and hearty trail rations for long hauls back to your workshop.",
+      tags: ["Stonepeak Quarry", "Ore & Crystal Veins", "Pioneer Mileposts", "Distant Crates"],
+      track: "“Yoiyami Core Theme”",
+      artist: "by Yoiyami • Public Domain",
+      note: "Also accompanies Misty Marsh and rocky upland expeditions.",
+    },
+    coast: {
+      kicker: "Open Waters",
+      title: "Azure Coast & Sea",
+      desc: "Turquoise shallows, sandy coves, and wide sailing waters linking outer islands and faraway sea vaults. Cast a fishing line from shore or launch a wooden boat with friends.",
+      tags: ["Fishing Coves", "Co-op Boating", "Coastal Ruins", "Sea Vaults"],
+      track: "“Eyes of the Ocean”",
+      artist: "by Tsorthan Grove • Public Domain",
+      note: "Look out for distant island landmarks charted beyond the main bay.",
+    },
+    tundra: {
+      kicker: "Northern Frost",
+      title: "Frostpeak Tundra",
+      desc: "Snow-dusted timber, frozen lakes, drifting blizzards, and ancient snow shrines. Icy weather chills quickly — carry warm meals and build sheltered campfires as you push north.",
+      tags: ["Cold Survival", "Snow Shrines", "Hearth Warmth", "Frostpeak Wildlife"],
+      track: "“First Snow”",
+      artist: "by Tsorthan Grove • Public Domain",
+      note: "Crossfades into “A Blizzard For Two” whenever fierce winter storms roll in.",
+    },
+  };
+
   const formatBytes = (bytes) => {
     const num = Number(bytes || 0);
     if (!Number.isFinite(num) || num <= 0) return "";
@@ -22,24 +79,65 @@
       .replace(/^Whispering Valley[^:]*:\s*/i, "")
       .replace(/\s+/g, " ")
       .trim();
-    const parts = cleaned
+    return cleaned
       .split(/;\s+|(?<=[.!])\s+/)
       .map((p) => p.replace(/^and\s+/i, "").trim())
-      .filter((p) => p.length > 8);
-    return parts.map((p) => {
-      const cap = p.charAt(0).toUpperCase() + p.slice(1);
-      return /[.!]$/.test(cap) ? cap : `${cap}.`;
-    });
+      .filter((p) => p.length > 8)
+      .map((p) => {
+        const cap = p.charAt(0).toUpperCase() + p.slice(1);
+        return /[.!]$/.test(cap) ? cap : `${cap}.`;
+      });
   };
 
   // Sticky topbar tint
   const topbar = document.getElementById("topbar");
-  const syncTopbar = () => {
-    if (!topbar) return;
-    topbar.classList.toggle("scrolled", window.scrollY > 36);
-  };
+  const syncTopbar = () => topbar?.classList.toggle("scrolled", window.scrollY > 36);
   window.addEventListener("scroll", syncTopbar, { passive: true });
   syncTopbar();
+
+  // Interactive Biome Atlas
+  const atlasCard = document.getElementById("atlas-card");
+  document.querySelectorAll(".atlas-tab").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const key = tab.getAttribute("data-biome") || "meadow";
+      const info = BIOMES[key];
+      if (!info || !atlasCard) return;
+      document.querySelectorAll(".atlas-tab").forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      atlasCard.setAttribute("data-tone", key);
+      const set = (id, val) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = val;
+      };
+      set("biome-kicker", info.kicker);
+      set("biome-title", info.title);
+      set("biome-desc", info.desc);
+      set("biome-track", info.track);
+      set("biome-artist", info.artist);
+      set("biome-note", info.note);
+      const tagsEl = document.getElementById("biome-tags");
+      if (tagsEl) tagsEl.innerHTML = info.tags.map((tg) => `<span>${escapeHtml(tg)}</span>`).join("");
+    });
+  });
+
+  // Field Guide Signpost: strict PC vs. Mobile toggle
+  document.querySelectorAll(".ctrl-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const mode = btn.getAttribute("data-ctrl") || "pc";
+      document.querySelectorAll(".ctrl-btn").forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      const pcPane = document.getElementById("pane-pc");
+      const mobPane = document.getElementById("pane-mobile");
+      if (pcPane) pcPane.hidden = mode !== "pc";
+      if (mobPane) mobPane.hidden = mode !== "mobile";
+    });
+  });
 
   // Checksum copy buttons
   document.querySelectorAll(".copy-btn").forEach((btn) => {
@@ -53,13 +151,11 @@
       } catch {
         btn.textContent = val.slice(0, 12) + "...";
       }
-      setTimeout(() => {
-        btn.textContent = prev;
-      }, 1800);
+      setTimeout(() => { btn.textContent = prev; }, 1800);
     });
   });
 
-  // Live GitHub release sync (gracefully keeps static Beta 0.44 fallback if offline)
+  // Live GitHub Release Sync
   const syncReleaseData = async () => {
     let manifest = null;
     try {
@@ -71,15 +167,11 @@
 
     if (manifest && manifest.version) {
       const ver = String(manifest.version);
-      const navPill = document.getElementById("nav-version-pill");
-      const heroVer = document.getElementById("hero-version-label");
-      const clVer = document.getElementById("changelog-version");
-      const footVer = document.getElementById("footer-version");
+      ["nav-version-pill", "hero-version-label", "changelog-version", "footer-version"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.textContent = ver;
+      });
       const codeEl = document.getElementById("build-code-text");
-      if (navPill) navPill.textContent = ver;
-      if (heroVer) heroVer.textContent = ver;
-      if (clVer) clVer.textContent = ver;
-      if (footVer) footVer.textContent = ver;
       if (codeEl && manifest.version_code) codeEl.textContent = `Code ${manifest.version_code}`;
 
       const apkBtn = document.getElementById("btn-dl-android");
@@ -108,54 +200,31 @@
         pckCopy.hidden = false;
       }
 
+      const items = splitChangelog(manifest.changelog);
       const clList = document.getElementById("changelog-list");
       const clStatus = document.getElementById("changelog-status");
-      const items = splitChangelog(manifest.changelog);
       if (clList && items.length > 0) {
         clList.innerHTML = items.map((line) => `<li>${escapeHtml(line)}</li>`).join("");
         if (clStatus) clStatus.textContent = `Live release notes for ${ver} from GitHub.`;
       }
     }
 
-    // Fetch recent releases to keep Windows full .zip URL and release archive fresh
     try {
-      const rRes = await fetch(RELEASES_URL, {
-        headers: { Accept: "application/vnd.github+json" },
-      });
+      const rRes = await fetch(RELEASES_URL, { headers: { Accept: "application/vnd.github+json" } });
       if (!rRes.ok) return;
       const releases = await rRes.json();
       if (!Array.isArray(releases) || releases.length === 0) return;
 
-      const latest = releases[0];
-      const assets = Array.isArray(latest.assets) ? latest.assets : [];
-      const winAsset = assets.find((a) => /windows.*\.zip$/i.test(String(a.name || "")));
-      const apkAsset = assets.find((a) => /\.apk$/i.test(String(a.name || "")));
-
       const winBtn = document.getElementById("btn-dl-windows");
       const winMeta = document.getElementById("win-meta-text");
-      if (winBtn && winAsset && winAsset.browser_download_url) {
-        winBtn.href = winAsset.browser_download_url;
-        const wsz = formatBytes(winAsset.size);
-        if (winMeta) winMeta.textContent = wsz ? `Full PC Package (.zip) • ${wsz}` : "Full PC Package (.zip) • Unzip & Play";
-      } else {
-        // Fallback: look for the newest release that includes a Windows .zip
-        for (const rel of releases) {
-          const wa = (rel.assets || []).find((a) => /windows.*\.zip$/i.test(String(a.name || "")));
-          if (wa && winBtn) {
-            winBtn.href = wa.browser_download_url;
-            const wsz = formatBytes(wa.size);
-            if (winMeta) winMeta.textContent = wsz ? `Full PC Package (.zip) • ${wsz} (auto-updates)` : "Full PC Package (.zip) • Auto-updates";
-            break;
-          }
+      for (const rel of releases) {
+        const wa = (rel.assets || []).find((a) => /windows.*\.zip$/i.test(String(a.name || "")));
+        if (wa && winBtn) {
+          winBtn.href = wa.browser_download_url;
+          const wsz = formatBytes(wa.size);
+          if (winMeta) winMeta.textContent = wsz ? `Full PC Package (.zip) • ${wsz}` : "Full PC Package (.zip) • Unzip & Play";
+          break;
         }
-      }
-
-      const apkBtn = document.getElementById("btn-dl-android");
-      const apkMeta = document.getElementById("apk-meta-text");
-      if (apkBtn && apkAsset && apkAsset.browser_download_url) {
-        apkBtn.href = apkAsset.browser_download_url;
-        const asz = formatBytes(apkAsset.size);
-        if (apkMeta && asz) apkMeta.textContent = `Direct Installer (.apk) • ${asz}`;
       }
 
       const histEl = document.getElementById("release-history");
@@ -171,7 +240,7 @@
           .join("");
       }
     } catch {
-      // Keep clean fallback cards
+      // Keep graceful static fallback
     }
   };
   syncReleaseData();
@@ -181,9 +250,6 @@
   const lb = document.getElementById("lightbox");
   const lbImg = document.getElementById("lightbox-img");
   const lbCap = document.getElementById("lightbox-cap");
-  const lbClose = document.getElementById("lightbox-close");
-  const lbPrev = document.getElementById("lightbox-prev");
-  const lbNext = document.getElementById("lightbox-next");
   let activeIdx = 0;
 
   const showShot = (idx) => {
@@ -204,12 +270,10 @@
   };
 
   items.forEach((btn, i) => btn.addEventListener("click", () => showShot(i)));
-  lbClose?.addEventListener("click", closeLb);
-  lbPrev?.addEventListener("click", () => showShot(activeIdx - 1));
-  lbNext?.addEventListener("click", () => showShot(activeIdx + 1));
-  lb?.addEventListener("click", (e) => {
-    if (e.target === lb) closeLb();
-  });
+  document.getElementById("lightbox-close")?.addEventListener("click", closeLb);
+  document.getElementById("lightbox-prev")?.addEventListener("click", () => showShot(activeIdx - 1));
+  document.getElementById("lightbox-next")?.addEventListener("click", () => showShot(activeIdx + 1));
+  lb?.addEventListener("click", (e) => { if (e.target === lb) closeLb(); });
   window.addEventListener("keydown", (e) => {
     if (!lb || lb.hidden) return;
     if (e.key === "Escape") closeLb();
@@ -217,47 +281,84 @@
     if (e.key === "ArrowRight") showShot(activeIdx + 1);
   });
 
-  // Gentle floating dusk fireflies (lightweight, disabled under reduced-motion)
-  const canvas = document.getElementById("firefly-canvas");
+  // Living Hero Weather Particles (Clear fireflies | Gentle rain | Soft snow)
+  const canvas = document.getElementById("weather-canvas");
+  let weather = "clear";
+
+  document.querySelectorAll(".weather-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      weather = btn.getAttribute("data-weather-pick") || "clear";
+      document.body.setAttribute("data-weather", weather);
+      document.querySelectorAll(".weather-btn").forEach((b) => b.classList.toggle("active", b === btn));
+    });
+  });
+
   if (canvas && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const ctx = canvas.getContext("2d");
     if (ctx) {
-      let w = 0;
-      let h = 0;
+      let w = 0, h = 0;
       const resize = () => {
         w = canvas.width = canvas.offsetWidth || window.innerWidth;
-        h = canvas.height = canvas.offsetHeight || 680;
+        h = canvas.height = canvas.offsetHeight || 720;
       };
       resize();
       window.addEventListener("resize", resize, { passive: true });
 
-      const count = 24;
-      const motes = Array.from({ length: count }, () => ({
-        x: Math.random() * w,
-        y: Math.random() * h,
+      const fireflies = Array.from({ length: 24 }, () => ({
+        x: Math.random() * w, y: Math.random() * h,
         r: 1.2 + Math.random() * 2.1,
-        vx: (Math.random() - 0.5) * 0.24,
-        vy: -0.08 - Math.random() * 0.2,
+        vx: (Math.random() - 0.5) * 0.24, vy: -0.08 - Math.random() * 0.2,
+        phase: Math.random() * Math.PI * 2,
+      }));
+      const raindrops = Array.from({ length: 90 }, () => ({
+        x: Math.random() * w, y: Math.random() * h,
+        len: 12 + Math.random() * 14, speed: 9 + Math.random() * 7,
+      }));
+      const flakes = Array.from({ length: 65 }, () => ({
+        x: Math.random() * w, y: Math.random() * h,
+        r: 1.4 + Math.random() * 2.6, speed: 0.7 + Math.random() * 1.1,
         phase: Math.random() * Math.PI * 2,
       }));
 
       let rafId = 0;
       const draw = (t) => {
         ctx.clearRect(0, 0, w, h);
-        for (const m of motes) {
-          m.x += m.vx + Math.sin(t * 0.0007 + m.phase) * 0.12;
-          m.y += m.vy;
-          if (m.y < -12) {
-            m.y = h + 10;
-            m.x = Math.random() * w;
+        if (weather === "clear") {
+          for (const m of fireflies) {
+            m.x += m.vx + Math.sin(t * 0.0007 + m.phase) * 0.14;
+            m.y += m.vy;
+            if (m.y < -12) { m.y = h + 10; m.x = Math.random() * w; }
+            if (m.x < -12) m.x = w + 10;
+            if (m.x > w + 12) m.x = -10;
+            const alpha = 0.24 + 0.44 * (0.5 + 0.5 * Math.sin(t * 0.0018 + m.phase));
+            ctx.beginPath();
+            ctx.fillStyle = `rgba(248, 214, 126, ${alpha.toFixed(3)})`;
+            ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+            ctx.fill();
           }
-          if (m.x < -12) m.x = w + 10;
-          if (m.x > w + 12) m.x = -10;
-          const alpha = 0.22 + 0.42 * (0.5 + 0.5 * Math.sin(t * 0.0018 + m.phase));
+        } else if (weather === "rain") {
+          ctx.strokeStyle = "rgba(182, 216, 240, 0.34)";
+          ctx.lineWidth = 1.15;
           ctx.beginPath();
-          ctx.fillStyle = `rgba(248, 214, 126, ${alpha.toFixed(3)})`;
-          ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
-          ctx.fill();
+          for (const r of raindrops) {
+            ctx.moveTo(r.x, r.y);
+            ctx.lineTo(r.x - r.len * 0.22, r.y + r.len);
+            r.x -= r.speed * 0.22;
+            r.y += r.speed;
+            if (r.y > h + 16 || r.x < -20) { r.y = -20; r.x = Math.random() * (w + 80); }
+          }
+          ctx.stroke();
+        } else {
+          for (const f of flakes) {
+            f.x += Math.sin(t * 0.0009 + f.phase) * 0.45 - 0.18;
+            f.y += f.speed;
+            if (f.y > h + 10) { f.y = -10; f.x = Math.random() * (w + 40); }
+            if (f.x < -10) f.x = w + 10;
+            ctx.beginPath();
+            ctx.fillStyle = "rgba(236, 246, 255, 0.72)";
+            ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
         }
         rafId = requestAnimationFrame(draw);
       };

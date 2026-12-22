@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Whispering Valley — Official Download & Field Overview</title>
-  <meta name="description" content="Whispering Valley is a cozy co-op survival, homestead-building, and exploration game for Windows PC and Android. Download the latest release directly from GitHub.">
+  <title>Whispering Valley — Official Game Site &amp; Downloads</title>
+  <meta name="description" content="Whispering Valley is a cozy co-op survival, homestead-building, and exploration game for Windows PC and Android. Explore biomes, cook artisan dishes, customize your traveler, and download direct from GitHub.">
   <meta property="og:title" content="Whispering Valley">
-  <meta property="og:description" content="Build a cozy homestead, weather the seasons, explore faraway ruins, and sail together on PC and Android.">
+  <meta property="og:description" content="Build a cozy homestead, weather shifting seasons, uncover faraway ruins, and play side by side in co-op.">
   <meta property="og:image" content="images/hero.jpg">
   <link rel="icon" type="image/png" href="images/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <!-- Subtle top navigation -->
+<body data-weather="clear">
+  <!-- Minimal floating header -->
   <header class="topbar" id="topbar">
     <div class="container topbar-inner">
       <a class="brand" href="#top" aria-label="Whispering Valley home">
@@ -23,57 +23,73 @@
         <span class="brand-name">Whispering Valley</span>
       </a>
       <nav class="nav-links" aria-label="Page sections">
-        <a href="#features">Features</a>
+        <a href="#features">Pillars</a>
+        <a href="#atlas">Biomes</a>
+        <a href="#field-journal">Guide &amp; Kitchen</a>
         <a href="#gallery">Gallery</a>
-        <a href="#changelog">Updates</a>
-        <a href="#roadmap">Roadmap</a>
+        <a href="#changelog">Notes</a>
         <a class="version-pill" href="#download" id="nav-version-pill">Beta 0.44</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <!-- Scenic Hero & Packed Downloads -->
+    <!-- Scenic Living Hero -->
     <section class="hero" id="download">
       <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-tint" aria-hidden="true"></div>
       <div class="hero-vignette" aria-hidden="true"></div>
-      <canvas id="firefly-canvas" class="firefly-canvas" aria-hidden="true"></canvas>
+      <canvas id="weather-canvas" class="weather-canvas" aria-hidden="true"></canvas>
+
+      <!-- Subtle interactive weather preview matching the game's living backdrop -->
+      <div class="weather-switcher" role="group" aria-label="Preview sky weather">
+        <button type="button" class="weather-btn active" data-weather-pick="clear">Clear</button>
+        <button type="button" class="weather-btn" data-weather-pick="rain">Rain</button>
+        <button type="button" class="weather-btn" data-weather-pick="snow">Snow</button>
+      </div>
 
       <div class="container hero-content">
-        <p class="hero-eyebrow">
-          <span class="dot-live" aria-hidden="true"></span>
-          <span>Phase 1 &bull; <strong id="hero-version-label">Beta 0.44</strong></span>
-          <span class="sep">&bull;</span>
-          <span id="hero-platform-tag">Windows PC &amp; Android</span>
-        </p>
-
         <h1 class="hero-title">Whispering Valley</h1>
+
+        <div class="ornament-divider" aria-label="Current version">
+          <span class="orn-line"></span>
+          <span class="orn-label">
+            <span class="dot-live" aria-hidden="true"></span>
+            Phase 1 &bull; <strong id="hero-version-label">Beta 0.44</strong>
+          </span>
+          <span class="orn-line"></span>
+        </div>
+
         <p class="hero-subtitle">
-          Build a cozy homestead, cook from the land, brave shifting seasons, uncover faraway ruins, and play side by side in co-op.
+          Build a lantern-lit cabin by the shore, cook from the harvest, wander distant ruins beneath shifting skies, and share the valley in co-op.
         </p>
 
-        <!-- Primary Download Cards -->
+        <!-- Dual Packed Downloads -->
         <div class="download-grid" role="group" aria-label="Game downloads">
-          <a class="dl-card dl-primary" id="btn-dl-windows" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.44/Whispering.Valley.Windows.zip">
+          <a class="dl-card dl-windows" id="btn-dl-windows" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.44/Whispering.Valley.Windows.zip">
             <span class="dl-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M3 5.5 10.6 4.4v7.1H3V5.5Zm8.6-1.3L21 2.8v8.7h-9.4V4.2ZM3 12.5h7.6v7.1L3 18.5v-6Zm8.6 0H21v8.7l-9.4-1.4v-7.3Z"/></svg>
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3 5.5 10.6 4.4v7.1H3V5.5Zm8.6-1.3L21 2.8v8.7h-9.4V4.2ZM3 12.5h7.6v7.1L3 18.5v-6Zm8.6 0H21v8.7l-9.4-1.4v-7.3Z"/></svg>
             </span>
             <span class="dl-meta">
               <span class="dl-title">Download for Windows</span>
               <span class="dl-sub" id="win-meta-text">Full PC Package (.zip) &bull; 46.3 MB</span>
             </span>
-            <span class="dl-arrow" aria-hidden="true">&darr;</span>
+            <span class="dl-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+            </span>
           </a>
 
           <a class="dl-card dl-android" id="btn-dl-android" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.44/Whispering.Valley.apk">
             <span class="dl-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M17.6 9.48 19.44 6.3a.5.5 0 0 0-.87-.5l-1.87 3.24a10.4 10.4 0 0 0-9.4 0L5.43 5.8a.5.5 0 0 0-.87.5l1.84 3.18A8.98 8.98 0 0 0 2 17h20a8.98 8.98 0 0 0-4.4-7.52ZM8.5 14a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.6 9.48 19.44 6.3a.5.5 0 0 0-.87-.5l-1.87 3.24a10.4 10.4 0 0 0-9.4 0L5.43 5.8a.5.5 0 0 0-.87.5l1.84 3.18A8.98 8.98 0 0 0 2 17h20a8.98 8.98 0 0 0-4.4-7.52ZM8.5 14a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
             </span>
             <span class="dl-meta">
               <span class="dl-title">Download for Android</span>
               <span class="dl-sub" id="apk-meta-text">Direct Installer (.apk) &bull; 37.5 MB</span>
             </span>
-            <span class="dl-arrow" aria-hidden="true">&darr;</span>
+            <span class="dl-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
+            </span>
           </a>
         </div>
 
@@ -84,14 +100,10 @@
         </div>
 
         <details class="install-tips">
-          <summary>First-time install &amp; checksum details</summary>
+          <summary>First-time install tips &amp; verification codes</summary>
           <div class="install-tips-body">
-            <div>
-              <strong>Windows (PC):</strong> Extract the entire <code>.zip</code> folder, then launch <em>Whispering Valley.exe</em>. If Windows SmartScreen appears because the game is indie-published, click <em>More info &rarr; Run anyway</em>. Future updates download automatically in-game.
-            </div>
-            <div>
-              <strong>Android:</strong> Tap the downloaded <code>.apk</code> to install (allow <em>Install unknown apps</em> if prompted). Updating to newer versions keeps all saved worlds and custom characters intact.
-            </div>
+            <p><strong>Windows (PC):</strong> Extract the full <code>.zip</code> folder, then open <em>Whispering Valley.exe</em>. If Windows SmartScreen appears for an independent release, choose <em>More info &rarr; Run anyway</em>. Future updates arrive automatically inside the game.</p>
+            <p><strong>Android:</strong> Tap the downloaded <code>.apk</code> to install (allow <em>Install unknown apps</em> if prompted). Installing newer releases upgrades in place and keeps all worlds and characters.</p>
             <div class="checksum-row">
               <span><strong>Android build:</strong> <span id="build-code-text">Code 87</span></span>
               <button type="button" class="copy-btn" id="copy-apk-sha" data-copy="" hidden>Copy Android SHA-256</button>
@@ -100,125 +112,250 @@
           </div>
         </details>
 
-        <!-- Quick Glance Stats -->
-        <div class="stats-strip" aria-label="Game highlights">
-          <div class="stat-item">
-            <span class="stat-num">13</span>
-            <span class="stat-lbl">Calm Soundtracks</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">8</span>
-            <span class="stat-lbl">Unique Cooked Dishes</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">Co-op</span>
-            <span class="stat-lbl">LAN &amp; Online Worlds</span>
-          </div>
-          <div class="stat-item">
-            <span class="stat-num">Free</span>
-            <span class="stat-lbl">No Ads &bull; In-Place Updates</span>
-          </div>
+        <div class="stats-strip" aria-label="At a glance">
+          <div class="stat-item"><span class="stat-num">13</span><span class="stat-lbl">Public-Domain Tracks</span></div>
+          <div class="stat-item"><span class="stat-num">8</span><span class="stat-lbl">Unique Cooked Dishes</span></div>
+          <div class="stat-item"><span class="stat-num">6+</span><span class="stat-lbl">Surface Biomes</span></div>
+          <div class="stat-item"><span class="stat-num">Co-op</span><span class="stat-lbl">LAN &amp; Online Play</span></div>
         </div>
       </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">Scroll to explore the valley &darr;</div>
     </section>
 
-    <!-- Core Features (Phase 1 Truthful Overview) -->
+    <!-- Core Pillars with Custom Storybook SVG Emblems -->
     <section class="section" id="features">
       <div class="container">
         <div class="section-head">
-          <p class="section-eyebrow">What's in the Valley</p>
-          <h2>Simple to pick up, rich to explore</h2>
+          <p class="section-eyebrow">Core Pillars</p>
+          <h2>A cozy world built with care</h2>
+          <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
           <p class="section-desc">
-            Every system in Phase 1 focuses on building a living home, traveling far across shifting biomes, and sharing the journey comfortably on both desktop and touch screens.
+            Every system in Phase 1 focuses on building a living home, crossing wide untamed lands, and sharing the journey comfortably on both desktop and touch devices.
           </p>
         </div>
 
         <div class="feature-grid">
           <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🏡</div>
-            <h3>Homestead &amp; Cooking</h3>
-            <p>Build sheltered cabins, workbenches, chests, roofs, and tilled farmland. Cook 8 distinct ingredient-based meals — from Wild Berry Packs to Farmhouse Cheese Omelets — each with its own buffs.</p>
+            <div class="emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/><path d="M16.5 6.5V4h2v4"/></svg>
+            </div>
+            <h3>Homestead &amp; Farming</h3>
+            <p>Raise warm cabins with roofs, chests, beds, and workshops. Till meadow or tundra soil, sow seasonal crops, and let steady rain help your garden grow.</p>
           </article>
 
           <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🧭</div>
-            <h3>Faraway Ruins &amp; Biomes</h3>
-            <p>Journey across meadows, woodlands, rocky highlands, coastlines, and snowy tundra. Newly generated valleys push abandoned lore ruins far beyond spawn with Pioneer Milepost clues along the way.</p>
+            <div class="emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.1 5-4.9 2 2.1-5 4.9-2Z"/><circle cx="12" cy="12" r="0.8" fill="currentColor"/></svg>
+            </div>
+            <h3>Faraway Lore Journeys</h3>
+            <p>Abandoned ruins and stone shrines sit far beyond spawn in newly generated worlds. Follow alternating Pioneer Mileposts for leads to rare biomes and uncharted sites.</p>
           </article>
 
           <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🤝</div>
-            <h3>Co-op Multiplayer</h3>
-            <p>Host a world with one tap or join friends over Wi-Fi, hotspot LAN, or online. Share building, boating, mining, campfires, weather, and synced sleep with persistent player profiles.</p>
+            <div class="emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20h8"/><path d="M12 16v4"/><path d="M9 5h6l1.5 5a4.5 4.5 0 1 1-9 0L9 5Z"/><path d="M12 10.5c1 1.2 1 2.5 0 3.2-1-.7-1-2 0-3.2Z"/></svg>
+            </div>
+            <h3>Co-op Around the Fire</h3>
+            <p>Host a saved valley in one click or join nearby rooms over Wi-Fi and hotspot LAN. Share building, boating, campfires, weather, and synced sleep with saved traveler profiles.</p>
           </article>
 
           <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🎵</div>
+            <div class="emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
+            </div>
             <h3>Soundtracks &amp; Weather</h3>
-            <p>13 calm public-domain biome, weather, and night soundtracks crossfade gently as you explore. Craft a Cabin Music Box to pick favorites while rain, wind, and shelter muffling swell naturally.</p>
+            <p>13 calm public-domain tracks follow your biome, weather, and nightfall with gentle crossfades. Craft a Cabin Music Box to pick any song while rain and wind swell smoothly.</p>
           </article>
 
           <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">🎨</div>
+            <div class="emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/><path d="M18 4l.8 2.2L21 7l-2.2.8L18 10l-.8-2.2L15 7l2.2-.8L18 4Z"/></svg>
+            </div>
             <h3>Character Studio</h3>
-            <p>Create custom traveler slots with combined hairstyles, shadowed eyes, outfits, boots, gear props, and unique animation styles. Every look is purely cosmetic with equal stats for all.</p>
+            <p>Build custom traveler slots with combined hair styles, shadowed eyes, outfits, boots, gear props, and unique animation styles — pure expression with equal stats for all.</p>
           </article>
 
           <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">📱</div>
-            <h3>Crafted for PC &amp; Mobile</h3>
-            <p>Enjoy tighter gameplay camera framing, clean tabbed menus, a spacious right-side touch character panel, and a full drag-and-drop Touch Controls Layout Editor with grid snapping.</p>
+            <div class="emblem" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="13" height="10" rx="2"/><path d="M7 18h5M9.5 14v4"/><rect x="16.5" y="9" width="4.5" height="10" rx="1.2"/><circle cx="18.75" cy="16.5" r="0.5" fill="currentColor"/></svg>
+            </div>
+            <h3>PC &amp; Touch Harmony</h3>
+            <p>Tighter default camera framing, clean tabbed windows, a larger right-side Touch Character panel, and a drag-and-drop Touch Layout Editor with snapping and instant reset.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Screenshot Gallery -->
+    <!-- Interactive Biome Atlas -->
+    <section class="section section-alt" id="atlas">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Atlas of the Valley</p>
+          <h2>Explore every horizon</h2>
+          <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+          <p class="section-desc">Select a region bookmark to preview its mood, what you'll discover, and the soundtrack that accompanies your walk.</p>
+        </div>
+
+        <div class="atlas-tabs" role="tablist" aria-label="Surface biomes">
+          <button type="button" class="atlas-tab active" role="tab" aria-selected="true" data-biome="meadow">Wildflower Meadow</button>
+          <button type="button" class="atlas-tab" role="tab" aria-selected="false" data-biome="woods">Whispering Woods</button>
+          <button type="button" class="atlas-tab" role="tab" aria-selected="false" data-biome="sakura">Sakura Grove</button>
+          <button type="button" class="atlas-tab" role="tab" aria-selected="false" data-biome="highlands">Crystal Highlands</button>
+          <button type="button" class="atlas-tab" role="tab" aria-selected="false" data-biome="coast">Azure Coast</button>
+          <button type="button" class="atlas-tab" role="tab" aria-selected="false" data-biome="tundra">Frostpeak Tundra</button>
+        </div>
+
+        <article class="atlas-card" id="atlas-card" data-tone="meadow">
+          <div class="atlas-glow" aria-hidden="true"></div>
+          <div class="atlas-body">
+            <div class="atlas-left">
+              <span class="atlas-kicker" id="biome-kicker">Heartland &amp; Homestead</span>
+              <h3 id="biome-title">Wildflower Meadow</h3>
+              <p id="biome-desc">Sun-warmed rolling grass, wild wheat patches, berry thickets, and gentle timberland where every new journey begins. Ideal terrain for building cabins, tilling gardens, and setting out your first campfire.</p>
+              <div class="atlas-tags" id="biome-tags">
+                <span>Homestead Start</span>
+                <span>Wildflower Grass</span>
+                <span>Berry Bushes &amp; Seeds</span>
+                <span>Peaceful Homeland Ring</span>
+              </div>
+            </div>
+            <div class="atlas-track-box">
+              <span class="track-label">Soundtrack Mood</span>
+              <div class="track-title" id="biome-track">&ldquo;Meadow Thoughts&rdquo;</div>
+              <div class="track-artist" id="biome-artist">by &Eacute;crivain &bull; Public Domain</div>
+              <div class="track-note" id="biome-note">Also shifts softly to &ldquo;Restful Meadow&rdquo; at sunrise and &ldquo;Moonlit Lullaby for the Lost&rdquo; after dark.</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Field Journal: Artisan Campfire Kitchen + Carved Timber Field Guide Signpost -->
+    <section class="section" id="field-journal">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Field Journal</p>
+          <h2>From the kitchen hearth &amp; signpost</h2>
+          <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+        </div>
+
+        <div class="journal-grid">
+          <!-- Parchment-Trimmed Kitchen Ledger -->
+          <div class="parchment-card">
+            <div class="parchment-head">
+              <h3>Artisan Campfire Kitchen</h3>
+              <span class="badge-gold">8 Unique Dishes</span>
+            </div>
+            <p class="parchment-sub">What you cook depends on the real ingredients you gather, fish, forage, and raise.</p>
+            <ul class="dish-list">
+              <li><span class="dish-dot" style="--c:#e6bd70"></span><div><strong>Field Trail Ration</strong><small>Light &bull; +30 HP, +34 Stamina</small></div></li>
+              <li><span class="dish-dot" style="--c:#eb578f"></span><div><strong>Wild Berry Pack</strong><small>Light &bull; +28 HP, +40 Stamina</small></div></li>
+              <li><span class="dish-dot" style="--c:#f08f47"></span><div><strong>Hearth Crop Stew</strong><small>Hearty &bull; +44 HP, +48 Stamina</small></div></li>
+              <li><span class="dish-dot" style="--c:#fab357"></span><div><strong>Fire-Grilled Fish</strong><small>Hearty &bull; +46 HP, +52 Stamina</small></div></li>
+              <li><span class="dish-dot" style="--c:#ffb842"></span><div><strong>Glazed Mango Platter</strong><small>Haste Buff (75s) &bull; +46 HP, +58 Stam</small></div></li>
+              <li><span class="dish-dot" style="--c:#f5bd47"></span><div><strong>Golden Harvest Stew</strong><small>Defense Buff (75s) &bull; +56 HP, +64 Stam</small></div></li>
+              <li><span class="dish-dot" style="--c:#ffcc5c"></span><div><strong>Valley Explorer&rsquo;s Feast</strong><small>Endurance Buff (90s) &bull; +64 HP, +72 Stam</small></div></li>
+              <li><span class="dish-dot" style="--c:#ffe057"></span><div><strong>Farmhouse Cheese Omelet</strong><small>Combat Buff (75s) &bull; +62 HP, +76 Stam</small></div></li>
+            </ul>
+          </div>
+
+          <!-- Timber Signpost Field Guide (matches in-game wooden signpost!) -->
+          <div class="signpost-wrap">
+            <div class="signpost-roof" aria-hidden="true"></div>
+            <div class="signpost-board">
+              <div class="signpost-head">
+                <h3>Field Guide</h3>
+                <div class="ctrl-toggle" role="tablist" aria-label="Control platform">
+                  <button type="button" class="ctrl-btn active" role="tab" aria-selected="true" data-ctrl="pc">PC</button>
+                  <button type="button" class="ctrl-btn" role="tab" aria-selected="false" data-ctrl="mobile">Mobile</button>
+                </div>
+              </div>
+
+              <div class="ctrl-pane active" id="pane-pc">
+                <p class="ctrl-section-title">Movement &amp; Actions</p>
+                <ul class="guide-rows">
+                  <li><span>Walk &amp; Swim</span><kbd>WASD / Arrows</kbd></li>
+                  <li><span>Sprint / Dodge Dash</span><kbd>Shift &bull; V / Alt</kbd></li>
+                  <li><span>Attack, Mine, Till &amp; Water</span><kbd>Left-Click / Space</kbd></li>
+                  <li><span>Place Block &amp; Line-Build</span><kbd>Right-Click + Shift</kbd></li>
+                  <li><span>Interact &amp; Fish Cast</span><kbd>E</kbd></li>
+                  <li><span>Quick-Eat Best Food</span><kbd>F</kbd></li>
+                  <li><span>Craft / Bag / Map / Almanac</span><kbd>C &bull; B &bull; M &bull; J</kbd></li>
+                  <li><span>Cycle Camera Zoom / Hide HUD</span><kbd>Z &bull; F9</kbd></li>
+                </ul>
+              </div>
+
+              <div class="ctrl-pane" id="pane-mobile" hidden>
+                <p class="ctrl-section-title">Touch Controls</p>
+                <ul class="guide-rows">
+                  <li><span>Move &amp; Swim</span><kbd>Left Thumbstick</kbd></li>
+                  <li><span>Attack, Mine, Use &amp; Place</span><kbd>Curved Action Buttons</kbd></li>
+                  <li><span>Switch Tap Interaction</span><kbd>Touch Mode Button</kbd></li>
+                  <li><span>Sprint &amp; Dodge Dash</span><kbd>Run / Dash Buttons</kbd></li>
+                  <li><span>Open Quick Tools &amp; Layout</span><kbd>+ Drawer Menu</kbd></li>
+                  <li><span>Move &amp; Resize Any Button</span><kbd>Layout Editor</kbd></li>
+                  <li><span>Quick-Eat / Craft / Map</span><kbd>Top Corner Buttons</kbd></li>
+                  <li><span>Choose Character Look</span><kbd>Right-Side Touch Panel</kbd></li>
+                </ul>
+              </div>
+
+              <p class="signpost-tip">
+                <strong>Surviving Frostpeak:</strong> Snow, blizzards, and icy waters chill you fast &mdash; keep a campfire, furnace, lantern, or cozy sheltered room nearby to stay warm.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Balanced 3x3 Screenshot Gallery -->
     <section class="section section-alt" id="gallery">
       <div class="container">
         <div class="section-head">
-          <p class="section-eyebrow">Screenshots</p>
-          <h2>A closer look inside Whispering Valley</h2>
-          <p class="section-desc">Click or tap any scene to view it full-size.</p>
+          <p class="section-eyebrow">Gallery</p>
+          <h2>Captured straight from the game</h2>
+          <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+          <p class="section-desc">Click or tap any scene to open it full-screen.</p>
         </div>
 
         <div class="gallery-grid">
-          <button class="gallery-item gallery-wide" type="button" data-full="images/hero.jpg" data-caption="Living lakeside cabin backdrop with dynamic sky lighting and reflections.">
-            <img src="images/hero.jpg" alt="Whispering Valley lakeside cabin at dusk" loading="lazy">
+          <button class="gallery-item gallery-wide" type="button" data-full="images/hero.jpg" data-caption="Clean lakeside cabin backdrop with glowing windows, campfire, dock lantern, rowboat, and shimmering reflections.">
+            <img src="images/hero.jpg" alt="Whispering Valley lakeside cabin backdrop" loading="lazy">
             <span class="gallery-cap">Lakeside Homestead</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/gameplay.jpg" data-caption="Tighter Beta 0.44 camera framing across Wildflower Meadow with crisp HUD pods.">
+          <button class="gallery-item" type="button" data-full="images/gameplay.jpg" data-caption="Tighter Beta 0.44 camera framing across Wildflower Meadow with crisp translucent HUD pods.">
             <img src="images/gameplay.jpg" alt="Wildflower Meadow gameplay view" loading="lazy">
             <span class="gallery-cap">Wildflower Meadow</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/studio.jpg" data-caption="Character Studio against snowy reflections — customize hair, outfits, boots, and gear.">
+          <button class="gallery-item" type="button" data-full="images/studio.jpg" data-caption="Character Studio beside snowy reflections — customize hair, outfits, boots, colors, and back gear.">
             <img src="images/studio.jpg" alt="Character Studio during snowfall" loading="lazy">
             <span class="gallery-cap">Character Studio</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/touch-chars.jpg" data-caption="Larger right-side Touch Character Selection keeps the campfire hero visible on the left.">
+          <button class="gallery-item" type="button" data-full="images/touch-chars.jpg" data-caption="Larger right-side Touch Character Selection keeps the campfire hero clearly visible on the left.">
             <img src="images/touch-chars.jpg" alt="Touch mode right-side character selection" loading="lazy">
             <span class="gallery-cap">Touch Character Select</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/touch-layout.jpg" data-caption="Drag-and-drop Touch Controls Layout Editor with snap grid, resize, reset, cancel, and save.">
+          <button class="gallery-item" type="button" data-full="images/touch-layout.jpg" data-caption="Drag-and-drop Touch Controls Layout Editor with optional snap grid, resize, reset, cancel, and save.">
             <img src="images/touch-layout.jpg" alt="Touch Controls Layout Editor" loading="lazy">
             <span class="gallery-cap">Touch Layout Editor</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/singleplayer.jpg" data-caption="Redesigned Singleplayer Worlds browser with valley name shuffle and live search.">
+          <button class="gallery-item" type="button" data-full="images/singleplayer.jpg" data-caption="Redesigned Singleplayer Worlds window with valley name shuffle, optional seed, and live world search.">
             <img src="images/singleplayer.jpg" alt="Singleplayer Worlds browser" loading="lazy">
             <span class="gallery-cap">Singleplayer Worlds</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/multiplayer.jpg" data-caption="Tab-organized Multiplayer observatory for joining, hosting, and nearby LAN rooms.">
+          <button class="gallery-item" type="button" data-full="images/multiplayer.jpg" data-caption="Tab-organized Multiplayer observatory for joining, hosting, and discovering nearby Wi-Fi/LAN rooms.">
             <img src="images/multiplayer.jpg" alt="Multiplayer observatory menu" loading="lazy">
             <span class="gallery-cap">Multiplayer Observatory</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/title.jpg" data-caption="The living Beta 0.44 title screen with shifting weather, sunbeams, and campfire glow.">
+          <button class="gallery-item" type="button" data-full="images/title.jpg" data-caption="The living Beta 0.44 title screen with shifting weather moods, drifting sunbeams, and campfire glow.">
             <img src="images/title.jpg" alt="Whispering Valley Beta 0.44 title screen" loading="lazy">
             <span class="gallery-cap">Living Title Screen</span>
           </button>
@@ -226,13 +363,13 @@
       </div>
     </section>
 
-    <!-- Live Changelog Section -->
+    <!-- Live Changelog & Recent Releases -->
     <section class="section" id="changelog">
       <div class="container changelog-layout">
-        <div class="changelog-main">
+        <div>
           <div class="section-head left">
-            <p class="section-eyebrow">Latest Release Notes</p>
-            <h2>What's new in <span id="changelog-version">Beta 0.44</span></h2>
+            <p class="section-eyebrow">Release Notes</p>
+            <h2>What&rsquo;s new in <span id="changelog-version">Beta 0.44</span></h2>
             <p class="section-desc" id="changelog-status">Synced automatically with GitHub releases.</p>
           </div>
           <ul class="changelog-list" id="changelog-list">
@@ -275,37 +412,36 @@
       <div class="container">
         <div class="section-head">
           <p class="section-eyebrow">Development Roadmap</p>
-          <h2>Built carefully, one phase at a time</h2>
-          <p class="section-desc">
-            Instead of rushing unfinished systems, each major pillar opens only when the current phase feels warm, complete, and rock-solid.
-          </p>
+          <h2>Crafted one phase at a time</h2>
+          <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+          <p class="section-desc">Future milestones stay sealed until the active phase feels warm, coherent, and rock-solid.</p>
         </div>
 
         <div class="roadmap-list">
           <div class="roadmap-step active">
             <span class="phase-badge">Phase 1 &bull; Active</span>
-            <h3>Core Homestead, Biomes &amp; Exploration</h3>
-            <p>Houses, multi-floor planning, farming, cooking, soundtracks, wildlife, seasonal weather, faraway ruins, and lore notes.</p>
+            <h3>Homestead, Biomes &amp; Exploration</h3>
+            <p>Houses, future multi-floor plans, farming, artisan cooking, soundtracks, wildlife, seasonal weather, and faraway lore ruins.</p>
           </div>
           <div class="roadmap-step">
             <span class="phase-badge">Phase 2 &bull; Up Next</span>
             <h3>Sea Structures &amp; Deep Ocean</h3>
-            <p>Richer ocean visuals, sea life, treasure islands, shipwrecks, pirate threats, and co-op voyages.</p>
+            <p>Fluid ocean visuals, sea creatures, uncharted treasure islands, shipwrecks, pirate threats, and co-op voyages.</p>
           </div>
           <div class="roadmap-step">
             <span class="phase-badge">Phase 3 &bull; Planned</span>
-            <h3>Combat Overhaul &amp; Boss Encounters</h3>
-            <p>Sharper combat feel and handcrafted multi-phase boss battles.</p>
+            <h3>Combat Overhaul &amp; Bosses</h3>
+            <p>Sharper combat feel and handcrafted multi-phase boss encounters.</p>
           </div>
           <div class="roadmap-step">
             <span class="phase-badge">Phase 4 &bull; Planned</span>
-            <h3>Underground Caves &amp; Deep Earth</h3>
-            <p>Rebuilt atmospheric underground strata, deep ores, hazards, and co-op mining runs.</p>
+            <h3>Underground Caves &amp; Mines</h3>
+            <p>Atmospheric strata, deep ores, hazards, and co-op subterranean expeditions.</p>
           </div>
           <div class="roadmap-step">
             <span class="phase-badge">Phase 5 &bull; Planned</span>
-            <h3>Living Villages &amp; Town Life</h3>
-            <p>Cozy towns, merchants, quests, and community housing.</p>
+            <h3>Living Villages &amp; NPCs</h3>
+            <p>Cozy town housing, merchants, quests, and community settlement life.</p>
           </div>
         </div>
       </div>
@@ -319,7 +455,7 @@
         <span><strong>Whispering Valley</strong> &bull; <span id="footer-version">Beta 0.44</span></span>
       </div>
       <div class="footer-meta">
-        <span>13 calm soundtrack pieces credited in-game (public domain)</span>
+        <span>Soundtracks: CC0 public domain (full credits inside the Field Guide)</span>
         <span class="sep">&bull;</span>
         <a href="https://github.com/swlegacygroup/Mutiplayer/releases" target="_blank" rel="noopener">GitHub Releases</a>
         <span class="sep">&bull;</span>
