@@ -229,7 +229,22 @@
     });
   });
 
-  // Field Guide Signpost: strict PC vs. Mobile toggle
+  // Field Guide Signpost: Controls vs Cozy Tips tabs + strict PC vs Mobile toggle
+  document.querySelectorAll(".guide-tab").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const target = tab.getAttribute("data-guide-tab") || "controls";
+      document.querySelectorAll(".guide-tab").forEach((t) => {
+        const active = t === tab;
+        t.classList.toggle("active", active);
+        t.setAttribute("aria-selected", active ? "true" : "false");
+      });
+      const ctrlPane = document.getElementById("guide-pane-controls");
+      const tipsPane = document.getElementById("guide-pane-tips");
+      if (ctrlPane) ctrlPane.hidden = target !== "controls";
+      if (tipsPane) tipsPane.hidden = target !== "tips";
+    });
+  });
+
   document.querySelectorAll(".ctrl-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const mode = btn.getAttribute("data-ctrl") || "pc";
@@ -415,7 +430,7 @@
   // Subtle scroll-reveal entrance (respects reduced-motion)
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reduceMotion && "IntersectionObserver" in window) {
-    const revTargets = document.querySelectorAll(".feature-card, .atlas-card, .parchment-card, .signpost-wrap, .gallery-item, .roadmap-step");
+    const revTargets = document.querySelectorAll(".feature-card, .step-card, .atlas-card, .parchment-card, .signpost-wrap, .faq-item, .gallery-item, .roadmap-step");
     revTargets.forEach((el) => el.classList.add("reveal"));
     const io = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
