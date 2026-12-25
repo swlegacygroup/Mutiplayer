@@ -1461,9 +1461,19 @@
     "changelog": "Whispering Valley Beta 0.54 (Fishing Bait Glows, Surge Alert, Natural Touch Prompts & Smooth Character Pan): All 5 fishing baits now show distinct bobber shimmer colors on the water (mint Glowworm, coral Magnet Hook, amber Honey-Berry, glacial Tundra Kelp & soft pearl Bait); fish surges now pulse a clear coral diamond above the tug gauge; furniture inspect hints read cleanly as 'Tap Use' on touch screens instead of awkward 'Inspect Use'; and opening Character Select dismisses the floating update banner immediately before the campfire pan!",
     "content_hash": "a5577f76e2fc964ff80dab53e9140b8d7be2d9add5b7c864ceb12f98ed730ee3",
     "github_archive_path": "patches/WhisperingValley_Beta_0.54_b6ec73b1.pck",
-    "pck_bytes": 19958212,
+    "pck_bytes": 19958212.0,
     "pck_sha256": "b6ec73b1a1de22130084c31e317a223ae82581a42dc8f5e567a13aba2d24c0a8",
-    "timestamp_unix": 1798218663,
+    "timestamp_unix": 1798218663.0,
     "version": "Beta 0.54"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.55_28d66b0d.pck",
+    "changelog": "Whispering Valley Beta 0.55 (Critical Pause & Back Button Hotfix + Full 59-Suite Verification): Fixed a critical Beta 0.54 regression where pressing Esc on PC or Back on Android returned early instead of opening Pause or closing active menus during gameplay; updated campfire lighting and buildable/brew tests to match our cozy amber firelight and Beta 0.49–0.54 improvements; verified across 59 automated suites and live two-player co-op!",
+    "content_hash": "2c16d255f929faa277c53ab0c499455a0dc46e1f0f5b3c774179dbe1fb0d86ee",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.55_28d66b0d.pck",
+    "pck_bytes": 19958148,
+    "pck_sha256": "28d66b0d5400185938f09a39d30a845f33804fab8783de6166daca5ee7cc3c6e",
+    "timestamp_unix": 1798219781,
+    "version": "Beta 0.55"
   }
 ]
