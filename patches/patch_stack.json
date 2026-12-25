@@ -1361,9 +1361,19 @@
     "changelog": "Whispering Valley Beta 0.47 (Android Comfort UI & Smart Input): Fixed fresh Android installs starting in tiny desktop mode; added Android-only phone/tablet comfort magnification and real notch/gesture-bar safe margins plus an Auto/Large/Extra Large UI Size selector; auto-switched narrow-phone hotbars to 2 wide rows of 5 slots; enlarged touch targets across Character Studio (including 34px color dots), World Map, Worlds, Multiplayer, Field Guide, Crafting, and Touch Layout Editor; and added automatic Android keyboard/mouse switching without shrinking menus — while keeping PC completely unchanged!",
     "content_hash": "9a2aa304b4b62f615ad1a042c4d6902178c90ef4f07c47b2f8413518c541ed65",
     "github_archive_path": "patches/WhisperingValley_Beta_0.47_114f04db.pck",
-    "pck_bytes": 19141108,
+    "pck_bytes": 19141108.0,
     "pck_sha256": "114f04dbbd32174dfc27e9d6cf2d4e6cfcea71a23250231e248d950dd3966cec",
-    "timestamp_unix": 1798168118,
+    "timestamp_unix": 1798168118.0,
     "version": "Beta 0.47"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.48_2b5c4d63.pck",
+    "changelog": "Whispering Valley Beta 0.48 (Calm Autumn Piano, Animal & World Sounds, Soft Shadows & Optional Extras): Replaced Autumn's heavy rock track with 'Snowfall' (calm CC0 solo piano by Kistol); added 50+ cozy animal and living-world sounds including 25 real public-domain recordings (cow, hen, lamb, duck, frog, crow, songbirds, leaves, footsteps, page turn) plus owl, yak, wolf, deer, fox, oar, beehive, simmering pot, milking, and shearing — default ON with a separate Settings toggle and smart anti-spam cooldowns; upgraded soft feathered sun-synced shadows and seamless ground textures; and added 3 optional Settings toggles (default OFF): Now Playing Whisper, Quick Preset Swap in the + drawer, and World Pin & Sort!",
+    "content_hash": "b96aba3825bdfcc9558f229c3dcbcc52e1bdffac3e02ec6ae0d61deea3a69be3",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.48_2b5c4d63.pck",
+    "pck_bytes": 19894852,
+    "pck_sha256": "2b5c4d63e80331c842a759d957cbd4eb506b1077409c8c792cc27f6d61af9f9c",
+    "timestamp_unix": 1798171387,
+    "version": "Beta 0.48"
   }
 ]
