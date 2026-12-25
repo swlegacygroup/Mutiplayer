@@ -35,7 +35,7 @@
       track: "“Forest”",
       rawTrack: "Forest",
       artist: "by symphony • Public Domain",
-      note: "Pairs with “Autumn Night” in birch groves as the leaves turn gold.",
+      note: "Pairs with “Snowfall” by Kistol in birch groves as the leaves turn gold.",
       img: "images/biomes/woods.jpg",
       audio: "audio/forest.mp3",
       cap: "Whispering Woods & Emerald Jungle — rich timberland and wild clearings.",
