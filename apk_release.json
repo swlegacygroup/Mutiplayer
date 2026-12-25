@@ -1,15 +1,15 @@
 {
-    "version":  "Beta 0.53",
-    "version_code":  96,
+    "version":  "Beta 0.54",
+    "version_code":  97,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.53/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.53",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.54/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.54",
     "apk_bytes":  39706990,
-    "apk_sha256":  "3289faaf8181d1317cd6922f544f65da8c60803fa3b21ba3fb8c869b1ad60c33",
+    "apk_sha256":  "c5434bb7eb34fdc410eeb415f848324cec473afc6f962b31250e0c20e9623324",
     "pck_url":  "https://raw.githubusercontent.com/swlegacygroup/Mutiplayer/main/LatestVersion.pck",
-    "pck_bytes":  19957604,
-    "pck_sha256":  "763a40f09693163d41ec27d9b37b0f0d5b6e2747d7b35ccdac994544ab9b92c2",
-    "changelog":  "Whispering Valley Beta 0.53 (Compact Landscape Menus, Studio Backdrop \u0026 Hat Polish, Save Safety, Seamless Shore \u0026 Perf): Fixed short-landscape phone clipping across the World Browser (scrollable New Valley form \u0026 compact world list), two-pane crafting/inventory panels \u0026 Character Studio turntable (plus taller touch Name input); gave Character Studio a clean opaque obsidian backdrop with sharper tab labels and suppressed background update banners while open; kept the Wizard Hat spire unclipped on bounce frames and let rigid worn gear peek cleanly past long hair while capes stay behind; protected background autosaves with revision tracking so failed or mid-save changes are never dropped; smoothed shoreline ripple seams across water mask edges; throttled night siege wall scans per mob; and trimmed over 200 lines of unused legacy UI styling!",
+    "pck_bytes":  19958212,
+    "pck_sha256":  "b6ec73b1a1de22130084c31e317a223ae82581a42dc8f5e567a13aba2d24c0a8",
+    "changelog":  "Whispering Valley Beta 0.54 (Fishing Bait Glows, Surge Alert, Natural Touch Prompts \u0026 Smooth Character Pan): All 5 fishing baits now show distinct bobber shimmer colors on the water (mint Glowworm, coral Magnet Hook, amber Honey-Berry, glacial Tundra Kelp \u0026 soft pearl Bait); fish surges now pulse a clear coral diamond above the tug gauge; furniture inspect hints read cleanly as \u0027Tap Use\u0027 on touch screens instead of awkward \u0027Inspect Use\u0027; and opening Character Select dismisses the floating update banner immediately before the campfire pan!",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
