@@ -1,15 +1,15 @@
 {
-    "version":  "Beta 0.51",
-    "version_code":  94,
+    "version":  "Beta 0.52",
+    "version_code":  95,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.51/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.51",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.52/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.52",
     "apk_bytes":  39702894,
-    "apk_sha256":  "debb122d73d9d4a1f3b54479169a1d30a9487b42dacc5cc1925fd2cf021e2990",
+    "apk_sha256":  "24c68c6f58029110ab26adcb90c5aea4132bf1c6a5c9c61bbcfeacc79a9c15cc",
     "pck_url":  "https://raw.githubusercontent.com/swlegacygroup/Mutiplayer/main/LatestVersion.pck",
-    "pck_bytes":  19959044,
-    "pck_sha256":  "fdaaa1cbed892c4df5b0199328a1b01d08da9bb91e97b6229e5bfb9d518a4a47",
-    "changelog":  "Whispering Valley Beta 0.51 (Warm Night Firelight, Window \u0026 Prop Fixes, Mobile Touch Safety \u0026 Character Polish): Softened harsh campfire/lantern glare into cozy golden amber light and enabled nighttime firelight spill along shorelines; fixed wall-mounted lantern brackets \u0026 pillar trims being hidden (now aligned with their glow!), removed the stray yellow triangle blocking 4-pane glass windows, hid ghost soft shadows under roofs \u0026 recycled props, upgraded ground lore notes to crisp 32x32 parchment art, gave Golden Corn its own yellow-cob ripe sprite, added live comfort refresh for Oak Chair/Bookshelf/Potted Blossom/Stone Bench \u0026 blocked duplicate co-op outpost claims; fixed Quick Touch Preset Swap resetting joystick \u0026 button sizes to 100%, prevented Android keyboard/mouse auto-swap from hiding an open Touch Layout Editor, kept mobile arc buttons clamped to viewport-safe scale during combat/sprinting, reset Character Studio Pose/Zoom squash, layered Shadowed forehead underneath eyewear \u0026 bangs, and fixed asymmetric eyelashes!",
+    "pck_bytes":  19962180,
+    "pck_sha256":  "abb1898ac88e70d838c9c6d42b556cfc3fd3838ef59c61b5570f574f96915085",
+    "changelog":  "Whispering Valley Beta 0.52 (Patch Safety, Co-op Validation, Touch Safe Areas, Studio \u0026 Furniture Polish): Protected PC staged updates so pending patches never overwrite the working pack hash (plus friendlier update messages and accurate Android release-page copy); Host \u0026 Join now validate address \u0026 port before launching the space-flight transition, LAN discovery clears stale notices without erasing real errors, wraps long names \u0026 enlarges phone Join buttons; Touch Layout Editor unifies safe-area drag clamping \u0026 scrolls its bottom bar on narrow phones; Character Studio scales pedestal shadows, enlarges portrait/compact phone buttons \u0026 seals Dash/Skip side-view hip gaps; standalone glass windows use horizontal/vertical sprites, co-op outpost reclamation waits for host confirmation, roof scans prune solid wall centers, duplicate dark shadow strips were removed under 4 furniture pieces, and Inventory refreshes Quick-Move hints instantly!",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
