@@ -1411,9 +1411,19 @@
     "changelog": "Whispering Valley Beta 0.50 (Economy, Co-op Safety, Save Shield, Wildlife, World Map & Perf): Fixed inverted cooking & jam profits (Pumpkin Soup 62G, Sakura Tea 56G, Harvest Stew 32G, Artisan Jam 30G with 1 Parsnip -> 1 Jam, Starlight Melon 40G) and unified 15 dishes into the shipping-value inspector; added Mossy Stone Bench (4 Stone courtyard decor), seasonal arrival whispers, 12 missing Almanac entries, crisp outpost/lore SFX fanfares, consistent snow/sand footsteps & clearer seed/drink/relic tooltips; upgraded World Map with biome counts, Treasure/Diviner/Ping legend, distinct seafoam Harbor markers, spacious N/S/W/E compass & readable phone/disabled controls; fixed co-op Chest Rename race (label-only update!), warm reload & rejoining boat captain sync, live artisan updates, Pause/HUD/Back/tap-outside safety, fishing pause freeze, Guard Wolf leash & guest badges, wild wolf ground-feeding, sleeping pet breathing, mobile picky-diet hint, corrupt-save .bak protection & map backups; plus brighter night water, world-space Low-tier sway, no rain ripples in blizzards/dust squalls, earlier subtle frost warning, weather throttling & cleaner cloning!",
     "content_hash": "8d24637a52924fda8423f6ebde504e9cded817de777a751ee17174e61542bd9c",
     "github_archive_path": "patches/WhisperingValley_Beta_0.50_f60b37e8.pck",
-    "pck_bytes": 19958436,
+    "pck_bytes": 19958436.0,
     "pck_sha256": "f60b37e81e85783ff185e996a4c51184230584d511573ecb1538529797a969b5",
-    "timestamp_unix": 1798214980,
+    "timestamp_unix": 1798214980.0,
     "version": "Beta 0.50"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.51_fdaaa1cb.pck",
+    "changelog": "Whispering Valley Beta 0.51 (Warm Night Firelight, Window & Prop Fixes, Mobile Touch Safety & Character Polish): Softened harsh campfire/lantern glare into cozy golden amber light and enabled nighttime firelight spill along shorelines; fixed wall-mounted lantern brackets & pillar trims being hidden (now aligned with their glow!), removed the stray yellow triangle blocking 4-pane glass windows, hid ghost soft shadows under roofs & recycled props, upgraded ground lore notes to crisp 32x32 parchment art, gave Golden Corn its own yellow-cob ripe sprite, added live comfort refresh for Oak Chair/Bookshelf/Potted Blossom/Stone Bench & blocked duplicate co-op outpost claims; fixed Quick Touch Preset Swap resetting joystick & button sizes to 100%, prevented Android keyboard/mouse auto-swap from hiding an open Touch Layout Editor, kept mobile arc buttons clamped to viewport-safe scale during combat/sprinting, reset Character Studio Pose/Zoom squash, layered Shadowed forehead underneath eyewear & bangs, and fixed asymmetric eyelashes!",
+    "content_hash": "98e598b5e2184a765d0dbe2d5a2118b1dbe86f6ee3437b4ca059fbbb4640dda7",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.51_fdaaa1cb.pck",
+    "pck_bytes": 19959044,
+    "pck_sha256": "fdaaa1cbed892c4df5b0199328a1b01d08da9bb91e97b6229e5bfb9d518a4a47",
+    "timestamp_unix": 1798215776,
+    "version": "Beta 0.51"
   }
 ]
