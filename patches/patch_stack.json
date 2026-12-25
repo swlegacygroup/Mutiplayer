@@ -1431,9 +1431,29 @@
     "changelog": "Whispering Valley Beta 0.52 (Patch Safety, Co-op Validation, Touch Safe Areas, Studio & Furniture Polish): Protected PC staged updates so pending patches never overwrite the working pack hash (plus friendlier update messages and accurate Android release-page copy); Host & Join now validate address & port before launching the space-flight transition, LAN discovery clears stale notices without erasing real errors, wraps long names & enlarges phone Join buttons; Touch Layout Editor unifies safe-area drag clamping & scrolls its bottom bar on narrow phones; Character Studio scales pedestal shadows, enlarges portrait/compact phone buttons & seals Dash/Skip side-view hip gaps; standalone glass windows use horizontal/vertical sprites, co-op outpost reclamation waits for host confirmation, roof scans prune solid wall centers, duplicate dark shadow strips were removed under 4 furniture pieces, and Inventory refreshes Quick-Move hints instantly!",
     "content_hash": "a6bc4a63a25dfdfef5089f82300bd4b72ec9f78793ce34dda6952386335c450e",
     "github_archive_path": "patches/WhisperingValley_Beta_0.52_abb1898a.pck",
-    "pck_bytes": 19962180,
+    "pck_bytes": 19962180.0,
     "pck_sha256": "abb1898ac88e70d838c9c6d42b556cfc3fd3838ef59c61b5570f574f96915085",
-    "timestamp_unix": 1798216492,
+    "timestamp_unix": 1798216492.0,
     "version": "Beta 0.52"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.53_eddb4b9b.pck",
+    "changelog": "Whispering Valley Beta 0.53 (Compact Landscape Menus, Studio & Hat Polish, Save Safety, Seamless Shore & Perf): Fixed short-landscape phone clipping across the World Browser (scrollable New Valley form & compact world list), two-pane crafting/inventory panels & Character Studio turntable (plus taller touch Name input); kept the Wizard Hat spire unclipped on bounce frames and let worn gear peek cleanly past long hair; protected background autosaves with revision tracking so failed or mid-save changes are never dropped; smoothed shoreline ripple seams across water mask edges; throttled night siege wall scans per mob; and trimmed over 200 lines of unused legacy UI styling!",
+    "content_hash": "7c44734bfc1843c38c421e8c0737c6642024311c25fa07f7cac6f2450fb17b26",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.53_eddb4b9b.pck",
+    "pck_bytes": 19957476.0,
+    "pck_sha256": "eddb4b9b6f1c5b54e157ab38479d5f642514b119f24f12248f73c99267cc02f3",
+    "timestamp_unix": 1798217238.0,
+    "version": "Beta 0.53"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.53_763a40f0.pck",
+    "changelog": "Whispering Valley Beta 0.53 (Compact Landscape Menus, Studio & Hat Polish, Save Safety, Seamless Shore & Perf): Fixed short-landscape phone clipping across the World Browser (scrollable New Valley form & compact world list), two-pane crafting/inventory panels & Character Studio turntable (plus taller touch Name input); kept the Wizard Hat spire unclipped on bounce frames and let worn gear peek cleanly past long hair; protected background autosaves with revision tracking so failed or mid-save changes are never dropped; smoothed shoreline ripple seams across water mask edges; throttled night siege wall scans per mob; and trimmed over 200 lines of unused legacy UI styling!",
+    "content_hash": "f36bc732d18fbf43bef372531389b1b4dffa55b251033ae4f27493b5bb8a1244",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.53_763a40f0.pck",
+    "pck_bytes": 19957604,
+    "pck_sha256": "763a40f09693163d41ec27d9b37b0f0d5b6e2747d7b35ccdac994544ab9b92c2",
+    "timestamp_unix": 1798218133,
+    "version": "Beta 0.53"
   }
 ]
