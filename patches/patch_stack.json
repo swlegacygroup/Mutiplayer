@@ -1371,9 +1371,29 @@
     "changelog": "Whispering Valley Beta 0.48 (Calm Autumn Piano, Animal & World Sounds, Soft Shadows & Optional Extras): Replaced Autumn's heavy rock track with 'Snowfall' (calm CC0 solo piano by Kistol); added 50+ cozy animal and living-world sounds including 25 real public-domain recordings (cow, hen, lamb, duck, frog, crow, songbirds, leaves, footsteps, page turn) plus owl, yak, wolf, deer, fox, oar, beehive, simmering pot, milking, and shearing — default ON with a separate Settings toggle and smart anti-spam cooldowns; upgraded soft feathered sun-synced shadows and seamless ground textures; and added 3 optional Settings toggles (default OFF): Now Playing Whisper, Quick Preset Swap in the + drawer, and World Pin & Sort!",
     "content_hash": "b96aba3825bdfcc9558f229c3dcbcc52e1bdffac3e02ec6ae0d61deea3a69be3",
     "github_archive_path": "patches/WhisperingValley_Beta_0.48_2b5c4d63.pck",
-    "pck_bytes": 19894852,
+    "pck_bytes": 19894852.0,
     "pck_sha256": "2b5c4d63e80331c842a759d957cbd4eb506b1077409c8c792cc27f6d61af9f9c",
-    "timestamp_unix": 1798171387,
+    "timestamp_unix": 1798171387.0,
     "version": "Beta 0.48"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.49_b27b16c6.pck",
+    "changelog": "Whispering Valley Beta 0.49 (Homestead Living, Seasonal Kitchen, Preserves & Co-op Polish): Added Ranch Bell (calls calm animals home while leaving Guard Wolves at posts, with golden echo waves synced in co-op), Oak Chair, Bookshelf, and Potted Blossom furniture (all boosting cozy room comfort & curio bonuses) plus 4 fair mid-game Mail Order items; added 3 new Campfire dishes (Hearth Bread, Tomato Flatbread, Pumpkin Soup), 6 charcoal crafting variants, and 3 new Preserves Jar recipes (Parsnip, Tomato & Mango jams); upgraded seamless meadows, organic pond glints, crisp parchment produce bubbles, smoothed low-graphics mountains/clouds & flickering campfire glow, stronger floating text outlines, and spacious phone Chest Rename layout; fixed co-op siege alerts, ruin-reclaim broadcasts, honest ranch fence protection, Recent world sorting, livestock adoption tracking, and safe-area mobile HUD margins!",
+    "content_hash": "312cd3fef2d3fd45107a17fee0ef41460deecc9998e513f08c25886cd29623a7",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.49_b27b16c6.pck",
+    "pck_bytes": 19941348.0,
+    "pck_sha256": "b27b16c6fd9462187bb3fccfbf4bdd38e0a7810f4d7a68c0001ae5fba8ba7e21",
+    "timestamp_unix": 1798212850.0,
+    "version": "Beta 0.49"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.49_439e708d.pck",
+    "changelog": "Whispering Valley Beta 0.49 (Homestead Living, Seasonal Kitchen, Preserves & Co-op Polish): Added Ranch Bell (calls calm animals home while leaving Guard Wolves at posts, with golden echo waves synced in co-op), Oak Chair, Bookshelf, and Potted Blossom furniture (all boosting cozy room comfort & curio bonuses) plus 4 fair mid-game Mail Order items; added 3 new Campfire dishes (Hearth Bread, Tomato Flatbread, Pumpkin Soup), 6 charcoal crafting variants, and 3 new Preserves Jar recipes (Parsnip, Tomato & Mango jams); upgraded seamless meadows, organic pond glints, crisp parchment produce bubbles, smoothed low-graphics mountains/clouds & flickering campfire glow, stronger floating text outlines, and spacious phone Chest Rename layout; fixed co-op siege alerts, ruin-reclaim broadcasts, honest ranch fence protection, Recent world sorting, livestock adoption tracking, and safe-area mobile HUD margins!",
+    "content_hash": "9f7fe292a54ccb81717d348b632b8efc501c90142988ccbbf11b4cb72dc3925a",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.49_439e708d.pck",
+    "pck_bytes": 19941540,
+    "pck_sha256": "439e708dbdf05daf8b1a635bb6040443d0b4747cc5dbe6fe49fedfb9153da249",
+    "timestamp_unix": 1798213211,
+    "version": "Beta 0.49"
   }
 ]
