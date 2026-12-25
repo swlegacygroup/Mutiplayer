@@ -1451,9 +1451,19 @@
     "changelog": "Whispering Valley Beta 0.53 (Compact Landscape Menus, Studio & Hat Polish, Save Safety, Seamless Shore & Perf): Fixed short-landscape phone clipping across the World Browser (scrollable New Valley form & compact world list), two-pane crafting/inventory panels & Character Studio turntable (plus taller touch Name input); kept the Wizard Hat spire unclipped on bounce frames and let worn gear peek cleanly past long hair; protected background autosaves with revision tracking so failed or mid-save changes are never dropped; smoothed shoreline ripple seams across water mask edges; throttled night siege wall scans per mob; and trimmed over 200 lines of unused legacy UI styling!",
     "content_hash": "f36bc732d18fbf43bef372531389b1b4dffa55b251033ae4f27493b5bb8a1244",
     "github_archive_path": "patches/WhisperingValley_Beta_0.53_763a40f0.pck",
-    "pck_bytes": 19957604,
+    "pck_bytes": 19957604.0,
     "pck_sha256": "763a40f09693163d41ec27d9b37b0f0d5b6e2747d7b35ccdac994544ab9b92c2",
-    "timestamp_unix": 1798218133,
+    "timestamp_unix": 1798218133.0,
     "version": "Beta 0.53"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.54_b6ec73b1.pck",
+    "changelog": "Whispering Valley Beta 0.54 (Fishing Bait Glows, Surge Alert, Natural Touch Prompts & Smooth Character Pan): All 5 fishing baits now show distinct bobber shimmer colors on the water (mint Glowworm, coral Magnet Hook, amber Honey-Berry, glacial Tundra Kelp & soft pearl Bait); fish surges now pulse a clear coral diamond above the tug gauge; furniture inspect hints read cleanly as 'Tap Use' on touch screens instead of awkward 'Inspect Use'; and opening Character Select dismisses the floating update banner immediately before the campfire pan!",
+    "content_hash": "a5577f76e2fc964ff80dab53e9140b8d7be2d9add5b7c864ceb12f98ed730ee3",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.54_b6ec73b1.pck",
+    "pck_bytes": 19958212,
+    "pck_sha256": "b6ec73b1a1de22130084c31e317a223ae82581a42dc8f5e567a13aba2d24c0a8",
+    "timestamp_unix": 1798218663,
+    "version": "Beta 0.54"
   }
 ]
