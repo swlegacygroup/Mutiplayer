@@ -1321,9 +1321,29 @@
     "changelog": "Whispering Valley Beta 0.45 (Responsive Mobile UI, GPU Boost & Auto-Tuning): Rebuilt responsive mobile & multi-size HUD scaling across phones, phablets, tablets, and narrow windows with automatic collision-free reflow; significantly optimized mid-range mobile GPU shaders (menu backdrop, water ripples/wakes/caustics, rain dimples, dynamic light cap & 85% Medium auto render scale); added a silent first-launch graphics auto-benchmark per version; and ensured calm music defaults ON cleanly for new and upgraded APK installs!",
     "content_hash": "30c64b07284adf7ef42de9e57149e6129c723ee189ed0622922c1b85249a2546",
     "github_archive_path": "patches/WhisperingValley_Beta_0.45_33c681cd.pck",
-    "pck_bytes": 19113748,
+    "pck_bytes": 19113748.0,
     "pck_sha256": "33c681cddae89f49b626a129c154f67022f9a4c63ff0c3e2ad4fe3061b4e092a",
-    "timestamp_unix": 1797936099,
+    "timestamp_unix": 1797936099.0,
     "version": "Beta 0.45"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.46_eeaf4c04.pck",
+    "changelog": "Whispering Valley Beta 0.46 (Friendly Field Guide, Signpost Tabs & Touch Presets): Rewrote both PC and Mobile Field Guides to feel warm, clear, and easy to scan with a 4-step Your First Day guide, cleaner controls, and cozy survival tips; added quick wooden signpost tabs (Start, Controls, Tips, Music, and All) so players can jump right to what they need; centered the Field Guide Back button; and added saved Touch Layout Presets (Exploring, Building, and Custom) inside the Touch Layout Editor!",
+    "content_hash": "0b06df971bd84284b05886d7bcc08c5516339095585e60b704e8b03816fc051e",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.46_eeaf4c04.pck",
+    "pck_bytes": 19125684.0,
+    "pck_sha256": "eeaf4c04a2cfbc37dd11fd1fe9573ab46f584caf86cac28ff412481b45c6fa75",
+    "timestamp_unix": 1798162437.0,
+    "version": "Beta 0.46"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.46_596fa80c.pck",
+    "changelog": "Whispering Valley Beta 0.46 (Friendly Field Guide, Signpost Tabs & Touch Presets): Rewrote both PC and Mobile Field Guides to feel warm, clear, and easy to scan with a 4-step Your First Day guide, cleaner controls, and cozy survival tips; added quick wooden signpost tabs (Start, Controls, Tips, Music, and All) so players can jump right to what they need; centered the Field Guide Back button; and added saved Touch Layout Presets (Exploring, Building, and Custom) inside the Touch Layout Editor!",
+    "content_hash": "55c7231b6f792a4d5f28bf6c633c253355faf8fe6f16e8ce718178a0d1514a95",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.46_596fa80c.pck",
+    "pck_bytes": 19125588,
+    "pck_sha256": "596fa80cadc82da313ee8af55e14ce7ed6118f00bb89352b24810c70a9a109ff",
+    "timestamp_unix": 1798162872,
+    "version": "Beta 0.46"
   }
 ]
