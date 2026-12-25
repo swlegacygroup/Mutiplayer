@@ -1421,9 +1421,19 @@
     "changelog": "Whispering Valley Beta 0.51 (Warm Night Firelight, Window & Prop Fixes, Mobile Touch Safety & Character Polish): Softened harsh campfire/lantern glare into cozy golden amber light and enabled nighttime firelight spill along shorelines; fixed wall-mounted lantern brackets & pillar trims being hidden (now aligned with their glow!), removed the stray yellow triangle blocking 4-pane glass windows, hid ghost soft shadows under roofs & recycled props, upgraded ground lore notes to crisp 32x32 parchment art, gave Golden Corn its own yellow-cob ripe sprite, added live comfort refresh for Oak Chair/Bookshelf/Potted Blossom/Stone Bench & blocked duplicate co-op outpost claims; fixed Quick Touch Preset Swap resetting joystick & button sizes to 100%, prevented Android keyboard/mouse auto-swap from hiding an open Touch Layout Editor, kept mobile arc buttons clamped to viewport-safe scale during combat/sprinting, reset Character Studio Pose/Zoom squash, layered Shadowed forehead underneath eyewear & bangs, and fixed asymmetric eyelashes!",
     "content_hash": "98e598b5e2184a765d0dbe2d5a2118b1dbe86f6ee3437b4ca059fbbb4640dda7",
     "github_archive_path": "patches/WhisperingValley_Beta_0.51_fdaaa1cb.pck",
-    "pck_bytes": 19959044,
+    "pck_bytes": 19959044.0,
     "pck_sha256": "fdaaa1cbed892c4df5b0199328a1b01d08da9bb91e97b6229e5bfb9d518a4a47",
-    "timestamp_unix": 1798215776,
+    "timestamp_unix": 1798215776.0,
     "version": "Beta 0.51"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.52_abb1898a.pck",
+    "changelog": "Whispering Valley Beta 0.52 (Patch Safety, Co-op Validation, Touch Safe Areas, Studio & Furniture Polish): Protected PC staged updates so pending patches never overwrite the working pack hash (plus friendlier update messages and accurate Android release-page copy); Host & Join now validate address & port before launching the space-flight transition, LAN discovery clears stale notices without erasing real errors, wraps long names & enlarges phone Join buttons; Touch Layout Editor unifies safe-area drag clamping & scrolls its bottom bar on narrow phones; Character Studio scales pedestal shadows, enlarges portrait/compact phone buttons & seals Dash/Skip side-view hip gaps; standalone glass windows use horizontal/vertical sprites, co-op outpost reclamation waits for host confirmation, roof scans prune solid wall centers, duplicate dark shadow strips were removed under 4 furniture pieces, and Inventory refreshes Quick-Move hints instantly!",
+    "content_hash": "a6bc4a63a25dfdfef5089f82300bd4b72ec9f78793ce34dda6952386335c450e",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.52_abb1898a.pck",
+    "pck_bytes": 19962180,
+    "pck_sha256": "abb1898ac88e70d838c9c6d42b556cfc3fd3838ef59c61b5570f574f96915085",
+    "timestamp_unix": 1798216492,
+    "version": "Beta 0.52"
   }
 ]
