@@ -1341,9 +1341,29 @@
     "changelog": "Whispering Valley Beta 0.46 (Friendly Field Guide, Signpost Tabs & Touch Presets): Rewrote both PC and Mobile Field Guides to feel warm, clear, and easy to scan with a 4-step Your First Day guide, cleaner controls, and cozy survival tips; added quick wooden signpost tabs (Start, Controls, Tips, Music, and All) so players can jump right to what they need; centered the Field Guide Back button; and added saved Touch Layout Presets (Exploring, Building, and Custom) inside the Touch Layout Editor!",
     "content_hash": "55c7231b6f792a4d5f28bf6c633c253355faf8fe6f16e8ce718178a0d1514a95",
     "github_archive_path": "patches/WhisperingValley_Beta_0.46_596fa80c.pck",
-    "pck_bytes": 19125588,
+    "pck_bytes": 19125588.0,
     "pck_sha256": "596fa80cadc82da313ee8af55e14ce7ed6118f00bb89352b24810c70a9a109ff",
-    "timestamp_unix": 1798162872,
+    "timestamp_unix": 1798162872.0,
     "version": "Beta 0.46"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.47_fd3790e0.pck",
+    "changelog": "Whispering Valley Beta 0.47 (Android Comfort UI & Smart Input): Fixed fresh Android installs starting in tiny desktop mode; added Android-only phone/tablet comfort magnification and real notch/gesture-bar safe margins plus an Auto/Large/Extra Large UI Size selector; auto-switched narrow-phone hotbars to 2 wide rows of 5 slots; enlarged touch targets across Character Studio (including 34px color dots), World Map, Worlds, Multiplayer, Field Guide, Crafting, and Touch Layout Editor; and added automatic Android keyboard/mouse switching without shrinking menus — while keeping PC completely unchanged!",
+    "content_hash": "e973733577e45a5df31f06ec4cebe1845031d63fffb2f71efb9109c93ac90dcb",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.47_fd3790e0.pck",
+    "pck_bytes": 19139828.0,
+    "pck_sha256": "fd3790e09f222fe4711fd568dd814cc8bd178f33b3af51e923d926da6b40e551",
+    "timestamp_unix": 1798165191.0,
+    "version": "Beta 0.47"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.47_114f04db.pck",
+    "changelog": "Whispering Valley Beta 0.47 (Android Comfort UI & Smart Input): Fixed fresh Android installs starting in tiny desktop mode; added Android-only phone/tablet comfort magnification and real notch/gesture-bar safe margins plus an Auto/Large/Extra Large UI Size selector; auto-switched narrow-phone hotbars to 2 wide rows of 5 slots; enlarged touch targets across Character Studio (including 34px color dots), World Map, Worlds, Multiplayer, Field Guide, Crafting, and Touch Layout Editor; and added automatic Android keyboard/mouse switching without shrinking menus — while keeping PC completely unchanged!",
+    "content_hash": "9a2aa304b4b62f615ad1a042c4d6902178c90ef4f07c47b2f8413518c541ed65",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.47_114f04db.pck",
+    "pck_bytes": 19141108,
+    "pck_sha256": "114f04dbbd32174dfc27e9d6cf2d4e6cfcea71a23250231e248d950dd3966cec",
+    "timestamp_unix": 1798168118,
+    "version": "Beta 0.47"
   }
 ]
