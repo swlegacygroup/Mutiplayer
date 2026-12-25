@@ -28,7 +28,7 @@
         <a href="#field-journal">Guide &amp; Kitchen</a>
         <a href="#gallery">Gallery</a>
         <a href="#changelog">Notes</a>
-        <a class="version-pill" href="#download" id="nav-version-pill">Beta 0.52</a>
+        <a class="version-pill" href="#download" id="nav-version-pill">Beta 0.53</a>
       </nav>
     </div>
   </header>
@@ -55,7 +55,7 @@
           <span class="orn-line"></span>
           <span class="orn-label">
             <span class="dot-live" aria-hidden="true"></span>
-            Phase 1 &bull; <strong id="hero-version-label">Beta 0.52</strong>
+            Phase 1 &bull; <strong id="hero-version-label">Beta 0.53</strong>
           </span>
           <span class="orn-line"></span>
         </div>
@@ -66,7 +66,7 @@
 
         <!-- Dual Packed Downloads -->
         <div class="download-grid" role="group" aria-label="Game downloads">
-          <a class="dl-card dl-windows" id="btn-dl-windows" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.52/Whispering.Valley.Windows.zip">
+          <a class="dl-card dl-windows" id="btn-dl-windows" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.53/Whispering.Valley.Windows.zip">
             <span class="dl-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3 5.5 10.6 4.4v7.1H3V5.5Zm8.6-1.3L21 2.8v8.7h-9.4V4.2ZM3 12.5h7.6v7.1L3 18.5v-6Zm8.6 0H21v8.7l-9.4-1.4v-7.3Z"/></svg>
             </span>
@@ -79,7 +79,7 @@
             </span>
           </a>
 
-          <a class="dl-card dl-android" id="btn-dl-android" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.52/Whispering.Valley.apk">
+          <a class="dl-card dl-android" id="btn-dl-android" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.53/Whispering.Valley.apk">
             <span class="dl-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.6 9.48 19.44 6.3a.5.5 0 0 0-.87-.5l-1.87 3.24a10.4 10.4 0 0 0-9.4 0L5.43 5.8a.5.5 0 0 0-.87.5l1.84 3.18A8.98 8.98 0 0 0 2 17h20a8.98 8.98 0 0 0-4.4-7.52ZM8.5 14a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
             </span>
@@ -482,24 +482,28 @@
         <div>
           <div class="section-head left">
             <p class="section-eyebrow">Release Notes</p>
-            <h2>What&rsquo;s new in <span id="changelog-version">Beta 0.52</span></h2>
+            <h2>What&rsquo;s new in <span id="changelog-version">Beta 0.53</span></h2>
             <p class="section-desc" id="changelog-status">Synced automatically with GitHub releases.</p>
           </div>
           <ul class="changelog-list" id="changelog-list">
-            <li>Protected staged PC updates from overwriting the working pack hash, with friendlier update errors and accurate Android release-page messaging.</li>
-            <li>Validated co-op Host/Join address &amp; port before the loading transition, cleared stale LAN notices without erasing errors, wrapped long room names &amp; enlarged phone Join buttons.</li>
-            <li>Unified notch/gesture-bar safe-area bounds in the Touch Layout Editor and made its bottom action bar horizontally scrollable on narrow phones.</li>
-            <li>Scaled Character Studio pedestal shadows, enlarged portrait/compact phone buttons, and sealed side-view Dash &amp; Skip hip gaps.</li>
-            <li>Fixed horizontal/vertical glass window sprites, server-confirmed co-op outpost reclamation, pruned roof scans, duplicate furniture shadows &amp; instant Quick-Move hints.</li>
+            <li>Fixed short-landscape phone clipping across the Singleplayer World Browser, two-pane crafting/inventory panels, and Character Studio turntable (with taller touch Name input).</li>
+            <li>Prevented the Wizard Hat spire from clipping at the top during bounce frames, and let rigid worn gear peek cleanly past long hair while soft capes stay behind.</li>
+            <li>Protected background autosaves with revision tracking so failed writes or mid-save changes never silently lose dirty progress, and removed wasted deep-copies on flat tables.</li>
+            <li>Removed per-tile shoreline ripple phase jumps across neighboring water tiles for smoother edges.</li>
+            <li>Throttled night siege wall checks per creature for steadier low-end frame rates and trimmed over 200 lines of retired legacy UI styling.</li>
           </ul>
         </div>
 
         <aside class="changelog-side" aria-label="Recent versions">
           <h3>Recent Releases</h3>
           <div class="release-history" id="release-history">
+            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.53" target="_blank" rel="noopener">
+              <span class="rel-name">Beta 0.53</span>
+              <span class="rel-tag current">Latest</span>
+            </a>
             <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.52" target="_blank" rel="noopener">
               <span class="rel-name">Beta 0.52</span>
-              <span class="rel-tag current">Latest</span>
+              <span class="rel-tag">Patch &amp; Co-op</span>
             </a>
             <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.51" target="_blank" rel="noopener">
               <span class="rel-name">Beta 0.51</span>
@@ -564,7 +568,7 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <img src="images/icon.png" alt="" width="24" height="24">
-        <span><strong>Whispering Valley</strong> &bull; <span id="footer-version">Beta 0.52</span></span>
+        <span><strong>Whispering Valley</strong> &bull; <span id="footer-version">Beta 0.53</span></span>
       </div>
       <div class="footer-meta">
         <span>Soundtracks: CC0 public domain (full credits inside the Field Guide)</span>
