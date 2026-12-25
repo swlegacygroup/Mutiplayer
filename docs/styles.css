@@ -560,7 +560,7 @@ body[data-weather="snow"] .hero-tint { background: linear-gradient(180deg, rgba(
 
 .atlas-info p { margin: 0 0 16px; color: #e2e8ea; font-size: 0.94rem; }
 
-.atlas-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px; }
+.atlas-tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
 .atlas-tags span {
   padding: 4px 11px;
   border-radius: 999px;
@@ -569,6 +569,33 @@ body[data-weather="snow"] .hero-tint { background: linear-gradient(180deg, rgba(
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.16);
 }
+
+.biome-prep-card {
+  margin-bottom: 14px;
+  padding: 12px 15px;
+  border-radius: 12px;
+  background: rgba(244, 202, 108, 0.08);
+  border: 1px solid rgba(244, 202, 108, 0.28);
+}
+.prep-label {
+  display: block;
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  margin-bottom: 6px;
+}
+.prep-list {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 4px;
+  font-size: 0.86rem;
+  line-height: 1.42;
+  color: #efe8d4;
+}
+.prep-list li::marker { color: var(--gold); }
 
 .atlas-track-box {
   padding: 16px 18px;

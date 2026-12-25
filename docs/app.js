@@ -9,6 +9,11 @@
       title: "Wildflower Meadow",
       desc: "Sun-warmed rolling grass, wild wheat patches, berry thickets, and gentle timberland where every new journey begins. Ideal terrain for building cabins, tilling gardens, and setting out your first campfire.",
       tags: ["Homestead Start", "Wildflower Grass", "Berry Bushes & Seeds", "Peaceful Homeland Ring"],
+      prep: [
+        "Starter axe & pickaxe for early timber and stone",
+        "Garden Hoe & wild seeds for your first plot",
+        "Walls, a door, a roof & a bed for safe nights"
+      ],
       track: "“Meadow Thoughts”",
       rawTrack: "Meadow Thoughts",
       artist: "by Écrivain • Public Domain",
@@ -22,6 +27,11 @@
       title: "Whispering Woods & Jungle",
       desc: "Shaded pine canopies and lush emerald clearings rich in sturdy timber, roaming wildlife, and overgrown abandoned buildings waiting far from your homestead clearing.",
       tags: ["Rich Timber", "Wild Herbs", "Abandoned Homesteads", "Wildlife Trails"],
+      prep: [
+        "Sturdy axe for dense forest and jungle timber",
+        "Trail rations or berry packs for long walks",
+        "Lit torch for shaded canopies and ruins"
+      ],
       track: "“Forest”",
       rawTrack: "Forest",
       artist: "by symphony • Public Domain",
@@ -35,6 +45,11 @@
       title: "Sakura Grove",
       desc: "A serene blossom sanctuary drifting with soft petals. Harvest tea leaves and rare curio finds while resting beneath quiet pink canopies far across the valley.",
       tags: ["Blossom Canopy", "Tea Leaves & Mochi", "Lore Sanctuaries", "Calm Refuge"],
+      prep: [
+        "Spare bag space for tea leaves and rare finds",
+        "Light snacks for the long trip from spawn",
+        "A rowboat or extra wood if crossing coves"
+      ],
       track: "“Hot Springs Town”",
       rawTrack: "Hot Springs Town",
       artist: "by Kistol • Public Domain",
@@ -48,6 +63,11 @@
       title: "Crystal Highlands",
       desc: "Windswept ridges, gleaming mineral outcrops, and Stonepeak Quarry ruins. Bring sturdy tools and hearty trail rations for long hauls back to your workshop.",
       tags: ["Stonepeak Quarry", "Ore & Crystal Veins", "Pioneer Mileposts", "Distant Crates"],
+      prep: [
+        "Upgraded pickaxe for richer stone and ore veins",
+        "Hearty stamina meals for upland treks",
+        "Extra wood for campfires and temporary chests"
+      ],
       track: "“Yoiyami Core Theme”",
       rawTrack: "Yoiyami Core Theme",
       artist: "by Yoiyami • Public Domain",
@@ -61,6 +81,11 @@
       title: "Azure Coast & Sea",
       desc: "Turquoise shallows, sandy coves, and wide sailing waters linking outer islands and faraway sea vaults. Cast a fishing line from shore or launch a wooden boat with friends.",
       tags: ["Fishing Coves", "Co-op Boating", "Coastal Ruins", "Sea Vaults"],
+      prep: [
+        "Wooden Rowboat to cross deep turquoise water",
+        "Fishing Pole for calm coves and open sea",
+        "Grilled fish or fresh rations for longer voyages"
+      ],
       track: "“Eyes of the Ocean”",
       rawTrack: "Eyes of the Ocean",
       artist: "by Tsorthan Grove • Public Domain",
@@ -74,6 +99,11 @@
       title: "Frostpeak Tundra",
       desc: "Snow-dusted timber, frozen lakes, drifting blizzards, and ancient snow shrines. Icy weather chills quickly — carry warm meals and build sheltered campfires as you push north.",
       tags: ["Cold Survival", "Snow Shrines", "Hearth Warmth", "Frostpeak Wildlife"],
+      prep: [
+        "Lit torch & spare wood for quick campfires",
+        "Warm spiced drinks and hearty campfire meals",
+        "Solid shelter blocks when blizzards roll in"
+      ],
       track: "“First Snow”",
       rawTrack: "First Snow",
       artist: "by Tsorthan Grove • Public Domain",
@@ -209,6 +239,10 @@
       set("biome-note", info.note);
       const tagsEl = document.getElementById("biome-tags");
       if (tagsEl) tagsEl.innerHTML = info.tags.map((tg) => `<span>${escapeHtml(tg)}</span>`).join("");
+      const prepEl = document.getElementById("biome-prep");
+      if (prepEl && Array.isArray(info.prep)) {
+        prepEl.innerHTML = info.prep.map((item) => `<li>${escapeHtml(item)}</li>`).join("");
+      }
 
       if (biomeImg) {
         biomeImg.style.opacity = "0.25";
