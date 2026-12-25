@@ -1391,9 +1391,29 @@
     "changelog": "Whispering Valley Beta 0.49 (Homestead Living, Seasonal Kitchen, Preserves & Co-op Polish): Added Ranch Bell (calls calm animals home while leaving Guard Wolves at posts, with golden echo waves synced in co-op), Oak Chair, Bookshelf, and Potted Blossom furniture (all boosting cozy room comfort & curio bonuses) plus 4 fair mid-game Mail Order items; added 3 new Campfire dishes (Hearth Bread, Tomato Flatbread, Pumpkin Soup), 6 charcoal crafting variants, and 3 new Preserves Jar recipes (Parsnip, Tomato & Mango jams); upgraded seamless meadows, organic pond glints, crisp parchment produce bubbles, smoothed low-graphics mountains/clouds & flickering campfire glow, stronger floating text outlines, and spacious phone Chest Rename layout; fixed co-op siege alerts, ruin-reclaim broadcasts, honest ranch fence protection, Recent world sorting, livestock adoption tracking, and safe-area mobile HUD margins!",
     "content_hash": "9f7fe292a54ccb81717d348b632b8efc501c90142988ccbbf11b4cb72dc3925a",
     "github_archive_path": "patches/WhisperingValley_Beta_0.49_439e708d.pck",
-    "pck_bytes": 19941540,
+    "pck_bytes": 19941540.0,
     "pck_sha256": "439e708dbdf05daf8b1a635bb6040443d0b4747cc5dbe6fe49fedfb9153da249",
-    "timestamp_unix": 1798213211,
+    "timestamp_unix": 1798213211.0,
     "version": "Beta 0.49"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.50_8ddb3872.pck",
+    "changelog": "Whispering Valley Beta 0.50 (Honest Economy, Co-op Safety, World Map Clarity, Stone Bench & Mobile Perf): Fixed inverted cooking & jam profits (Pumpkin Soup 62G, Sakura Tea 56G, Harvest Stew 32G, Artisan Jam 30G with 1 Parsnip -> 1 Jam, Starlight Melon aligned to 40G) and unified all 15 missing dishes into the shipping-value inspector; upgraded seed tooltips with growth duration, Regrows & Tundra snow rules, fixed Fresh Milk drink wording, added Sea Pearl tooltip & Mossy Stone Bench (4 Stone courtyard decor); upgraded World Map with biome discovery counter, Treasure/Diviner/Ping legend, distinct seafoam Harbor marker, roomy N/S/W/E compass & legible disabled/phone controls plus seasonal transition whispers; fixed co-op Chest Rename race (label-only update never overwrites items!), warm reload sync, rejoining boat captain broadcast, artisan idle-to-running live sync, secondary modals dismissing Pause cleanly, and Esc/Back & tap-outside overlay safety; plus major outdoor weather & Low-tier simulation throttling, smarter night predator checks, and eliminated redundant object cloning!",
+    "content_hash": "edd90dc61582b4782bea78a0f41c5f12433c3416e2244bca084f0b8a4e7496e7",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.50_8ddb3872.pck",
+    "pck_bytes": 19951140.0,
+    "pck_sha256": "8ddb3872228dcace426d69a3306de92ff3174f01dae2921a877e5296e8aa2837",
+    "timestamp_unix": 1798214757.0,
+    "version": "Beta 0.50"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.50_f60b37e8.pck",
+    "changelog": "Whispering Valley Beta 0.50 (Economy, Co-op Safety, Save Shield, Wildlife, World Map & Perf): Fixed inverted cooking & jam profits (Pumpkin Soup 62G, Sakura Tea 56G, Harvest Stew 32G, Artisan Jam 30G with 1 Parsnip -> 1 Jam, Starlight Melon 40G) and unified 15 dishes into the shipping-value inspector; added Mossy Stone Bench (4 Stone courtyard decor), seasonal arrival whispers, 12 missing Almanac entries, crisp outpost/lore SFX fanfares, consistent snow/sand footsteps & clearer seed/drink/relic tooltips; upgraded World Map with biome counts, Treasure/Diviner/Ping legend, distinct seafoam Harbor markers, spacious N/S/W/E compass & readable phone/disabled controls; fixed co-op Chest Rename race (label-only update!), warm reload & rejoining boat captain sync, live artisan updates, Pause/HUD/Back/tap-outside safety, fishing pause freeze, Guard Wolf leash & guest badges, wild wolf ground-feeding, sleeping pet breathing, mobile picky-diet hint, corrupt-save .bak protection & map backups; plus brighter night water, world-space Low-tier sway, no rain ripples in blizzards/dust squalls, earlier subtle frost warning, weather throttling & cleaner cloning!",
+    "content_hash": "8d24637a52924fda8423f6ebde504e9cded817de777a751ee17174e61542bd9c",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.50_f60b37e8.pck",
+    "pck_bytes": 19958436,
+    "pck_sha256": "f60b37e81e85783ff185e996a4c51184230584d511573ecb1538529797a969b5",
+    "timestamp_unix": 1798214980,
+    "version": "Beta 0.50"
   }
 ]
