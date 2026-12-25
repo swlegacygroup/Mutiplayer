@@ -1,15 +1,15 @@
 {
-    "version":  "Beta 0.54",
-    "version_code":  97,
+    "version":  "Beta 0.55",
+    "version_code":  98,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.54/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.54",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.55/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.55",
     "apk_bytes":  39706990,
-    "apk_sha256":  "c5434bb7eb34fdc410eeb415f848324cec473afc6f962b31250e0c20e9623324",
+    "apk_sha256":  "c5db8d669e39e518f79805d22e18fc16b7a1f7e653c572b834fdc5d12b94c7b6",
     "pck_url":  "https://raw.githubusercontent.com/swlegacygroup/Mutiplayer/main/LatestVersion.pck",
-    "pck_bytes":  19958212,
-    "pck_sha256":  "b6ec73b1a1de22130084c31e317a223ae82581a42dc8f5e567a13aba2d24c0a8",
-    "changelog":  "Whispering Valley Beta 0.54 (Fishing Bait Glows, Surge Alert, Natural Touch Prompts \u0026 Smooth Character Pan): All 5 fishing baits now show distinct bobber shimmer colors on the water (mint Glowworm, coral Magnet Hook, amber Honey-Berry, glacial Tundra Kelp \u0026 soft pearl Bait); fish surges now pulse a clear coral diamond above the tug gauge; furniture inspect hints read cleanly as \u0027Tap Use\u0027 on touch screens instead of awkward \u0027Inspect Use\u0027; and opening Character Select dismisses the floating update banner immediately before the campfire pan!",
+    "pck_bytes":  19958148,
+    "pck_sha256":  "28d66b0d5400185938f09a39d30a845f33804fab8783de6166daca5ee7cc3c6e",
+    "changelog":  "Whispering Valley Beta 0.55 (Critical Pause \u0026 Back Button Hotfix + Full 61-Suite Verification): Fixed a critical Beta 0.54 regression where pressing Esc on PC or Back on Android returned early instead of opening Pause or closing active menus during gameplay; updated campfire lighting and buildable/brew tests to match our cozy amber firelight and Beta 0.49–0.54 improvements; verified across 61 automated suites and live two-player co-op!",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
