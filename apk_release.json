@@ -1,15 +1,15 @@
 {
-    "version":  "Beta 0.50",
-    "version_code":  93,
+    "version":  "Beta 0.51",
+    "version_code":  94,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.50/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.50",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.51/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.51",
     "apk_bytes":  39702894,
-    "apk_sha256":  "aeb92feade3200ce88eb14546fb5dd5b10d4b9f4b964ca0f28e3f8d16664f148",
+    "apk_sha256":  "debb122d73d9d4a1f3b54479169a1d30a9487b42dacc5cc1925fd2cf021e2990",
     "pck_url":  "https://raw.githubusercontent.com/swlegacygroup/Mutiplayer/main/LatestVersion.pck",
-    "pck_bytes":  19958436,
-    "pck_sha256":  "f60b37e81e85783ff185e996a4c51184230584d511573ecb1538529797a969b5",
-    "changelog":  "Whispering Valley Beta 0.50 (Economy, Co-op Safety, Save Shield, Wildlife, World Map \u0026 Perf): Fixed inverted cooking \u0026 jam profits (Pumpkin Soup 62G, Sakura Tea 56G, Harvest Stew 32G, Artisan Jam 30G with 1 Parsnip -\u003e 1 Jam, Starlight Melon 40G) and unified 15 dishes into the shipping-value inspector; added Mossy Stone Bench (4 Stone courtyard decor), seasonal arrival whispers, 12 missing Almanac entries, crisp outpost/lore SFX fanfares, consistent snow/sand footsteps \u0026 clearer seed/drink/relic tooltips; upgraded World Map with biome counts, Treasure/Diviner/Ping legend, distinct seafoam Harbor markers, spacious N/S/W/E compass \u0026 readable phone/disabled controls; fixed co-op Chest Rename race (label-only update!), warm reload \u0026 rejoining boat captain sync, live artisan updates, Pause/HUD/Back/tap-outside safety, fishing pause freeze, Guard Wolf leash \u0026 guest badges, wild wolf ground-feeding, sleeping pet breathing, mobile picky-diet hint, corrupt-save .bak protection \u0026 map backups; plus brighter night water, world-space Low-tier sway, no rain ripples in blizzards/dust squalls, earlier subtle frost warning, weather throttling \u0026 cleaner cloning!",
+    "pck_bytes":  19959044,
+    "pck_sha256":  "fdaaa1cbed892c4df5b0199328a1b01d08da9bb91e97b6229e5bfb9d518a4a47",
+    "changelog":  "Whispering Valley Beta 0.51 (Warm Night Firelight, Window \u0026 Prop Fixes, Mobile Touch Safety \u0026 Character Polish): Softened harsh campfire/lantern glare into cozy golden amber light and enabled nighttime firelight spill along shorelines; fixed wall-mounted lantern brackets \u0026 pillar trims being hidden (now aligned with their glow!), removed the stray yellow triangle blocking 4-pane glass windows, hid ghost soft shadows under roofs \u0026 recycled props, upgraded ground lore notes to crisp 32x32 parchment art, gave Golden Corn its own yellow-cob ripe sprite, added live comfort refresh for Oak Chair/Bookshelf/Potted Blossom/Stone Bench \u0026 blocked duplicate co-op outpost claims; fixed Quick Touch Preset Swap resetting joystick \u0026 button sizes to 100%, prevented Android keyboard/mouse auto-swap from hiding an open Touch Layout Editor, kept mobile arc buttons clamped to viewport-safe scale during combat/sprinting, reset Character Studio Pose/Zoom squash, layered Shadowed forehead underneath eyewear \u0026 bangs, and fixed asymmetric eyelashes!",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
