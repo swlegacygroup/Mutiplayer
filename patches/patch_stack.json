@@ -1501,9 +1501,19 @@
     "changelog": "Whispering Valley Beta 0.57 (Complete 29-Creature Sprite & 16-Frame Animation Overhaul): Hand-crafted 4-state, 16-frame Cozy Storybook pixel art for all 29 wildlife, wolf, night monster, and sea creatures — articulated 6-frame walks/hops/gallops/wingbeats/swims, living desynced idle blinks & ear/tail micro-life, real grazing/pecking/tongue-flick/attack wind-up & strike poses, curled closed-eye cozy sleeping & hurt recoil sprites, zero grey waterline planks on ducks/otters/gators/serpents/corsairs, species-authentic physics (grounded cows/yaks/golems, parabolic hopping bunnies/frogs/slimes with height-reactive shadows), anti-jitter turn squash, crisp white-gold hit flashes, pre-attack wind-up gleams synced in co-op, and zero-allocation footstep dust & water splash puffs!",
     "content_hash": "f813b51e292437093816a0898895d7eeaae11e6c38bdc6c56a00f7f000fb320b",
     "github_archive_path": "patches/WhisperingValley_Beta_0.57_d66aa912.pck",
-    "pck_bytes": 20130124,
+    "pck_bytes": 20130124.0,
     "pck_sha256": "d66aa912e6c8975585b3aca6c59e17ff741278d881f9256740f489523c58a68a",
-    "timestamp_unix": 1798257267,
+    "timestamp_unix": 1798257267.0,
     "version": "Beta 0.57"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.58_cf0c2c7d.pck",
+    "changelog": "Whispering Valley Beta 0.58 (Living Creature & Object Audio, Organic Water FX & Real Growing Ducklings + Chicks): Species-accurate hurt, attack, alarm, and defeat voices for every animal and monster with distance falloff & live mob-vs-mob combat sounds; material-accurate foley for trees, bushes/crops, stone, crystal/ores, glass, metal, fabric, and timber; replaced stiff water circles on players, boats, and all swimming mobs with organic broken foam collars, refracted underwater shadows, curved foaming wakes, and fading expanding ripples; buoyant bobbing dropped items on water plus chunk-streamed pass-through Lily Pads, Lotus Blossoms, Sakura Petal Rafts, Driftwood, Sea Kelp, and Ice Floes with brushing ripples; real 16-frame growing Pond Ducklings and Valley Chicks that follow their mothers, grow over 3 days into full adults (boosted by daily feeding!), and weather-smart shelter-seeking ranch animals!",
+    "content_hash": "1adb23db0ad4dd52782f933d97b3a80af4291e990ded7c31913d93fad82bf4e0",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.58_cf0c2c7d.pck",
+    "pck_bytes": 20199796,
+    "pck_sha256": "cf0c2c7da3ff2c6bd64399b4e17f38815b356bd372192b357d4b6c0946bd0183",
+    "timestamp_unix": 1798263112,
+    "version": "Beta 0.58"
   }
 ]
