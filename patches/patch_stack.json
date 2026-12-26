@@ -1531,9 +1531,19 @@
     "changelog": "Whispering Valley Beta 0.59.1 (Frog Hit Crash Hotfix + All-31-Creature Safety Pass): Fixed a runtime error triggered when hitting a Mossback Toad on shore as it searched for nearby pond water to leap into; added windup-cancel safety when targets leave line of sight and safe seek-bounds protection on trimmed animal recordings; verified all 31 active Phase 1 creatures through exhaustive combat, flee, sound playback, and co-op sync testing with zero errors!",
     "content_hash": "9ee3cf02db3b91c23e0035ed3eee196f69228645f218e82c7da89ff54c9e5d8a",
     "github_archive_path": "patches/WhisperingValley_Beta_0.59.1_8da73f1d.pck",
-    "pck_bytes": 20247284,
+    "pck_bytes": 20247284.0,
     "pck_sha256": "8da73f1d3b557e8f8d64f0cc6c35eec8ae46c915d2bb58c15742de4dadc4169c",
-    "timestamp_unix": 1798268704,
+    "timestamp_unix": 1798268704.0,
     "version": "Beta 0.59.1"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.60_115d24e4.pck",
+    "changelog": "Whispering Valley Beta 0.60 (Character Studio Eyes & Props Polish + Seasonal Wildlife Moments): Minimally redesigned all 9 Character Studio eye styles so every look unmistakably matches its name (Classic, Bright, Calm, joyful ^ ^ Happy, inward V-brow Fierce, droopy Sleepy, sparkling Starry, winged Lashed, and clean Shadowed) with closer unobscured Eye slot thumbnails; upgraded pixel texture, shading, and silhouettes across all 13 back & neck props (curved gossamer Fairy Wings, pear-bodied Wooden Lute, crossguard Travel Blade, brass-and-aqua Spyglass Sling, woven Fishing Creel, sage-sprig Herb Satchel, draped Heroic Cape, glowing Lantern Pack, striped Bedroll Pack, layered Leaf Mantle, knitted Flowing Scarf, 3-arrow Quiver, and sculpted Backpack) with cleaner unclipped Studio slot framing; added cozy Phase 1 Seasonal Wildlife Moments (luminous unshaded Summer night firefly swarms around campfires and lanterns, migrating Autumn V-formation duck flocks with gentle distant quacks, and Winter Frostpeak Yaks shaking snow dust off their shaggy coats)!",
+    "content_hash": "17bc0fe7389e32bbdd407fdecfef6d9af84de400e7e709888c283eb2ce3a69e6",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.60_115d24e4.pck",
+    "pck_bytes": 20282100,
+    "pck_sha256": "115d24e4e335cb7668adaff6ed8ec23f561fa1857399c633bca67667e97638fc",
+    "timestamp_unix": 1798272968,
+    "version": "Beta 0.60"
   }
 ]
