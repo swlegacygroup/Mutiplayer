@@ -1,15 +1,15 @@
 {
-    "version":  "Beta 0.59",
-    "version_code":  102,
+    "version":  "Beta 0.59.1",
+    "version_code":  103,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.59/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.59",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.59.1/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.59.1",
     "apk_bytes":  39896492,
-    "apk_sha256":  "4b38789d343e8df78c97fa92732bb53633939eb04c6ae26a66b76646d46adf64",
+    "apk_sha256":  "059308b7a30efe70118fac1350ed7404ea9d723d84f6863a95b53f05effddd64",
     "pck_url":  "https://raw.githubusercontent.com/swlegacygroup/Mutiplayer/main/LatestVersion.pck",
-    "pck_bytes":  20247796,
-    "pck_sha256":  "dba1001eae660b6c9c2040ddc3a21de494be0e7b14eec87acc2cd450c2143c63",
-    "changelog":  "Whispering Valley Beta 0.59 (Zero-Delay Living Animal Audio \u0026 Full 31-Creature Behavior Overhaul): Instant-onset animal sound trimming \u0026 normalization (eliminating up to 1.15s hidden MP3 silence delays), crisp toad croaks, background world-entry SFX pre-loading, 14-channel priority mixing, and full situational voices (startled flee, grass grazing, aggro spotting, water plunges, bait treats, and co-op guest audibility); replaced Tide Jelly\u0027s unrealistic ranged blast with a glowing telegraphed close-range Bio-Electric Shock Pulse \u0026 jagged crackling lightning ring; upgraded all 31 sea, wildlife, and night creatures including Sea Turtle \u0026 Prism Beetle Shell-Tuck Defense, Marsh Snapper water ambush lunges, Abyssal Serpent coiling orbits, Reef Manta boat-gliding, River Otter dives, Corsair Skiff cutlass boarding, Crystal Golem flat-plane Ground-Slam Shockwaves, Hollow Marksman bow-draw pauses, Glacier Wraith chill drifts, Sandstalker Scorpion sidestep stings, Frog pond escapes, Bunny warning thumps, and gentle defensive pushback on provoked Cows, Yaks, and Stags.",
+    "pck_bytes":  20247284,
+    "pck_sha256":  "8da73f1d3b557e8f8d64f0cc6c35eec8ae46c915d2bb58c15742de4dadc4169c",
+    "changelog":  "Whispering Valley Beta 0.59.1 (Frog Hit Crash Hotfix + All-31-Creature Safety Pass): Fixed a runtime error triggered when hitting a Mossback Toad on shore as it looked for nearby pond water to leap into; cleanly resets creature attack windups if targets leave line of sight; added extra seek-bounds safety on trimmed animal recordings; verified all 31 active Phase 1 creatures through exhaustive combat, fleeing, live audio, and co-op sync stress testing with zero errors.",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
