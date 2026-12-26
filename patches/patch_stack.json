@@ -1491,9 +1491,19 @@
     "changelog": "Whispering Valley Beta 0.56 (Complete Cozy Storybook Graphics & 205-Item Art Overhaul — Low-End Friendly): Hand-crafted 32x32 pixel art for every single inventory item (205/205 with zero placeholders), ground-drop shadows & rare loot sparkles, zero-shader organic scalloped terrain borders across grass/trails/sand/snow on Low/Balanced/High, 4-variant biome ground micro-details, Warm Storybook Woodland palette & midday campfire/lantern glare fix, sculpted multi-cluster tree canopies, chiseled mossy boulders & gleaming ores, upgraded cabin walls/stations/furrows, seasonal Winter snow caps with icicles & thawed chimney rings on cabin roofs plus snow-trimmed benches & fences, top-lit wildlife shading, and golden-hour ambient fireflies & pollen!",
     "content_hash": "3155290e49885eb9ae413b5215129b451f3e67b618290bb842d9c8142e2b73e3",
     "github_archive_path": "patches/WhisperingValley_Beta_0.56_fbd9bb0d.pck",
-    "pck_bytes": 20049992,
+    "pck_bytes": 20049992.0,
     "pck_sha256": "fbd9bb0d02b58425b8a4a6137a77d7746fc38cb00868407f7823121901fa695f",
-    "timestamp_unix": 1798252529,
+    "timestamp_unix": 1798252529.0,
     "version": "Beta 0.56"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.57_d66aa912.pck",
+    "changelog": "Whispering Valley Beta 0.57 (Complete 29-Creature Sprite & 16-Frame Animation Overhaul): Hand-crafted 4-state, 16-frame Cozy Storybook pixel art for all 29 wildlife, wolf, night monster, and sea creatures — articulated 6-frame walks/hops/gallops/wingbeats/swims, living desynced idle blinks & ear/tail micro-life, real grazing/pecking/tongue-flick/attack wind-up & strike poses, curled closed-eye cozy sleeping & hurt recoil sprites, zero grey waterline planks on ducks/otters/gators/serpents/corsairs, species-authentic physics (grounded cows/yaks/golems, parabolic hopping bunnies/frogs/slimes with height-reactive shadows), anti-jitter turn squash, crisp white-gold hit flashes, pre-attack wind-up gleams synced in co-op, and zero-allocation footstep dust & water splash puffs!",
+    "content_hash": "f813b51e292437093816a0898895d7eeaae11e6c38bdc6c56a00f7f000fb320b",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.57_d66aa912.pck",
+    "pck_bytes": 20130124,
+    "pck_sha256": "d66aa912e6c8975585b3aca6c59e17ff741278d881f9256740f489523c58a68a",
+    "timestamp_unix": 1798257267,
+    "version": "Beta 0.57"
   }
 ]
