@@ -1471,9 +1471,29 @@
     "changelog": "Whispering Valley Beta 0.55 (Critical Pause & Back Button Hotfix + Full 59-Suite Verification): Fixed a critical Beta 0.54 regression where pressing Esc on PC or Back on Android returned early instead of opening Pause or closing active menus during gameplay; updated campfire lighting and buildable/brew tests to match our cozy amber firelight and Beta 0.49–0.54 improvements; verified across 59 automated suites and live two-player co-op!",
     "content_hash": "2c16d255f929faa277c53ab0c499455a0dc46e1f0f5b3c774179dbe1fb0d86ee",
     "github_archive_path": "patches/WhisperingValley_Beta_0.55_28d66b0d.pck",
-    "pck_bytes": 19958148,
+    "pck_bytes": 19958148.0,
     "pck_sha256": "28d66b0d5400185938f09a39d30a845f33804fab8783de6166daca5ee7cc3c6e",
-    "timestamp_unix": 1798219781,
+    "timestamp_unix": 1798219781.0,
     "version": "Beta 0.55"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.56_a64892a9.pck",
+    "changelog": "Whispering Valley Beta 0.56 (Complete Cozy Storybook Graphics & 205-Item Art Overhaul — Low-End Friendly): Hand-crafted 32x32 pixel art for every single inventory item (205/205 with zero placeholders), ground-drop shadows & rare loot sparkles, zero-shader organic scalloped terrain borders across grass/trails/sand/snow on Low/Balanced/High, 4-variant biome ground micro-details, Warm Storybook Woodland palette & midday campfire/lantern glare fix, sculpted multi-cluster tree canopies, chiseled mossy boulders & gleaming ores, upgraded cabin walls/stations/furrows, seasonal Winter snow caps with icicles & thawed chimney rings on cabin roofs plus snow-trimmed benches & fences, top-lit wildlife shading, and golden-hour ambient fireflies & pollen!",
+    "content_hash": "5e5545684d34ff38ad2753a404f8a2052ee441c83bb7ecb408d7c5796c67d1fc",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.56_a64892a9.pck",
+    "pck_bytes": 20049352.0,
+    "pck_sha256": "a64892a9bc7f39c384e1789ebe110c16c711d92b54e5f9238a12666d45b1a565",
+    "timestamp_unix": 1798252153.0,
+    "version": "Beta 0.56"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.56_fbd9bb0d.pck",
+    "changelog": "Whispering Valley Beta 0.56 (Complete Cozy Storybook Graphics & 205-Item Art Overhaul — Low-End Friendly): Hand-crafted 32x32 pixel art for every single inventory item (205/205 with zero placeholders), ground-drop shadows & rare loot sparkles, zero-shader organic scalloped terrain borders across grass/trails/sand/snow on Low/Balanced/High, 4-variant biome ground micro-details, Warm Storybook Woodland palette & midday campfire/lantern glare fix, sculpted multi-cluster tree canopies, chiseled mossy boulders & gleaming ores, upgraded cabin walls/stations/furrows, seasonal Winter snow caps with icicles & thawed chimney rings on cabin roofs plus snow-trimmed benches & fences, top-lit wildlife shading, and golden-hour ambient fireflies & pollen!",
+    "content_hash": "3155290e49885eb9ae413b5215129b451f3e67b618290bb842d9c8142e2b73e3",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.56_fbd9bb0d.pck",
+    "pck_bytes": 20049992,
+    "pck_sha256": "fbd9bb0d02b58425b8a4a6137a77d7746fc38cb00868407f7823121901fa695f",
+    "timestamp_unix": 1798252529,
+    "version": "Beta 0.56"
   }
 ]
