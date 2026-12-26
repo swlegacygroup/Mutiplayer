@@ -1541,9 +1541,29 @@
     "changelog": "Whispering Valley Beta 0.60 (Character Studio Eyes & Props Polish + Seasonal Wildlife Moments): Minimally redesigned all 9 Character Studio eye styles so every look unmistakably matches its name (Classic, Bright, Calm, joyful ^ ^ Happy, inward V-brow Fierce, droopy Sleepy, sparkling Starry, winged Lashed, and clean Shadowed) with closer unobscured Eye slot thumbnails; upgraded pixel texture, shading, and silhouettes across all 13 back & neck props (curved gossamer Fairy Wings, pear-bodied Wooden Lute, crossguard Travel Blade, brass-and-aqua Spyglass Sling, woven Fishing Creel, sage-sprig Herb Satchel, draped Heroic Cape, glowing Lantern Pack, striped Bedroll Pack, layered Leaf Mantle, knitted Flowing Scarf, 3-arrow Quiver, and sculpted Backpack) with cleaner unclipped Studio slot framing; added cozy Phase 1 Seasonal Wildlife Moments (luminous unshaded Summer night firefly swarms around campfires and lanterns, migrating Autumn V-formation duck flocks with gentle distant quacks, and Winter Frostpeak Yaks shaking snow dust off their shaggy coats)!",
     "content_hash": "17bc0fe7389e32bbdd407fdecfef6d9af84de400e7e709888c283eb2ce3a69e6",
     "github_archive_path": "patches/WhisperingValley_Beta_0.60_115d24e4.pck",
-    "pck_bytes": 20282100,
+    "pck_bytes": 20282100.0,
     "pck_sha256": "115d24e4e335cb7668adaff6ed8ec23f561fa1857399c633bca67667e97638fc",
-    "timestamp_unix": 1798272968,
+    "timestamp_unix": 1798272968.0,
     "version": "Beta 0.60"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.61_0b3600d4.pck",
+    "changelog": "Whispering Valley Beta 0.61 (Expressive Action Animations, Character-Aligned Petting, Grab & Carry With Creature Reactions + Android Top Typing Bar): Added 5 classic 32x32 player action poses (two-stage overhead chop/mine with directional tree canopy shake and falling leaf bursts, alternating forehand/backhand combat slash combos with glowing swing arcs, reach-forward use/build animations, character-driven petting, and raised-arms carry) synced across co-op; completely overhauled petting so your character steps smoothly beside the pet and strokes them directly with their own hand while the pet turns to face and nuzzle into you; added full Grab & Carry ([R] on PC or contextual tap button on Mobile) for both portable homestead objects (Storage Crates keep all items and labels safely inside with zero-loss protection!) and creatures with living temperament reactions (babies and tamed pets love cozy rides, wild critters squirm and wriggle free, heavy cows refuse gently, wild yaks shove back, jellyfish zap, and scorpions prick!); plus an always-on-top Android floating typing bar so chat and rename inputs are never hidden behind mobile keyboards!",
+    "content_hash": "2a954ce1200a324e6b5fe21a17f822aebb4fb90a42dc019e7cc5ca5b418105d6",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.61_0b3600d4.pck",
+    "pck_bytes": 20367416.0,
+    "pck_sha256": "0b3600d457f32f84017c4d7b4fed896df1542638a2aac47d1d14f0c6b4721c89",
+    "timestamp_unix": 1798277123.0,
+    "version": "Beta 0.61"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.61_2af2e314.pck",
+    "changelog": "Whispering Valley Beta 0.61 (Expressive Action Animations, Character-Aligned Petting, Grab & Carry With Creature Reactions + Android Top Typing Bar): Added 5 classic 32x32 player action poses (two-stage overhead chop/mine with directional tree canopy shake and falling leaf bursts, alternating forehand/backhand combat slash combos with glowing swing arcs, reach-forward use/build animations, character-driven petting, and raised-arms carry) synced across co-op; completely overhauled petting so your character steps smoothly beside the pet and strokes them directly with their own hand while the pet turns to face and nuzzle into you; added full Grab & Carry ([R] on PC or contextual tap button on Mobile) for both portable homestead objects (Storage Crates keep all items and labels safely inside with zero-loss protection!) and creatures with living temperament reactions (babies and tamed pets love cozy rides, wild critters squirm and wriggle free, heavy cows refuse gently, wild yaks shove back, jellyfish zap, and scorpions prick!); plus an always-on-top Android floating typing bar so chat and rename inputs are never hidden behind mobile keyboards!",
+    "content_hash": "1f6c1e184f9e2ae38b3a7470b6efef63df7990fa681590b417c1f9f102bf5513",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.61_2af2e314.pck",
+    "pck_bytes": 20367576,
+    "pck_sha256": "2af2e314496671a477684b854710897ef5b50d7fdb0f257bde852d078a4eee4b",
+    "timestamp_unix": 1798277394,
+    "version": "Beta 0.61"
   }
 ]
