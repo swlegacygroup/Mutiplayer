@@ -4,9 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Whispering Valley — Official Game Site &amp; Downloads</title>
-  <meta name="description" content="Whispering Valley is a cozy co-op survival, homestead-building, and exploration game for Windows PC and Android. Explore biomes, cook artisan dishes, customize your traveler, and download direct from GitHub.">
-  <meta property="og:title" content="Whispering Valley">
-  <meta property="og:description" content="Build a cozy homestead, weather shifting seasons, uncover faraway ruins, and play side by side in co-op.">
+  <meta name="description" content="Whispering Valley is a cozy co-op survival, homestead-building, and exploration game for Windows PC and Android. Download Beta 0.63 directly from GitHub.">
+  <meta name="theme-color" content="#0b141e">
+  <meta property="og:title" content="Whispering Valley — Beta 0.63">
+  <meta property="og:description" content="Build a lantern-lit cabin, master tactical combat, explore towering six-tier forests, cook artisan meals, and adventure together in co-op.">
   <meta property="og:image" content="images/hero.jpg">
   <link rel="icon" type="image/png" href="images/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,78 +15,134 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body data-weather="clear">
-  <!-- Minimal floating header -->
+<body data-weather="clear" data-time="day" data-perf="full">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Lightweight Sticky Header -->
   <header class="topbar" id="topbar">
     <div class="container topbar-inner">
       <a class="brand" href="#top" aria-label="Whispering Valley home">
-        <img class="brand-icon" src="images/icon.png" alt="Whispering Valley icon" width="32" height="32">
+        <img class="brand-icon" src="images/icon.png" alt="Whispering Valley icon" width="32" height="32" decoding="async">
         <span class="brand-name">Whispering Valley</span>
       </a>
+
       <nav class="nav-links" aria-label="Page sections">
-        <a href="#features">Pillars</a>
+        <a href="#spotlight">New in 0.63</a>
+        <a href="#combat-lab">Combat Lab</a>
         <a href="#atlas">Biomes</a>
-        <a href="#field-journal">Guide &amp; Kitchen</a>
+        <a href="#field-journal">Field Guide</a>
         <a href="#gallery">Gallery</a>
         <a href="#changelog">Notes</a>
-        <a class="version-pill" href="#download" id="nav-version-pill">Beta 0.61</a>
       </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="perf-toggle" id="perf-toggle" aria-pressed="false" title="Toggle Lite Mode for ultra-fast browsing on low-end devices">
+          <span class="perf-dot" aria-hidden="true"></span>
+          <span id="perf-toggle-label">Full FX</span>
+        </button>
+        <a class="version-pill" href="#download" id="nav-version-pill">Beta 0.63</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Scenic Living Hero -->
-    <section class="hero" id="download">
+  <!-- Mobile Slide-Out Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer-panel" role="dialog" aria-label="Mobile navigation">
+      <div class="drawer-head">
+        <span class="drawer-title">Explore the Valley</span>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="drawer-nav">
+        <a href="#download">Download Game</a>
+        <a href="#spotlight">What&rsquo;s New in Beta 0.63</a>
+        <a href="#combat-lab">Weapon Timing Lab</a>
+        <a href="#features">Core Pillars</a>
+        <a href="#atlas">Biome Atlas &amp; Music</a>
+        <a href="#field-journal">Field Guide &amp; Kitchen</a>
+        <a href="#gallery">Screenshot Gallery</a>
+        <a href="#changelog">Release Notes</a>
+        <a href="#roadmap">Roadmap</a>
+      </nav>
+      <div class="drawer-foot">
+        <button type="button" class="perf-toggle wide" id="drawer-perf-toggle" aria-pressed="false">
+          <span class="perf-dot" aria-hidden="true"></span>
+          <span id="drawer-perf-label">Visuals: Full FX (Tap for Lite)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- Scenic Living Hero with Time-of-Day + Weather Studio -->
+    <section class="hero" id="top">
       <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-time-tint" aria-hidden="true"></div>
       <div class="hero-tint" aria-hidden="true"></div>
       <div class="hero-vignette" aria-hidden="true"></div>
       <canvas id="weather-canvas" class="weather-canvas" aria-hidden="true"></canvas>
 
-      <!-- Subtle interactive weather preview matching the game's living backdrop -->
-      <div class="weather-switcher" role="group" aria-label="Preview sky weather">
-        <button type="button" class="weather-btn active" data-weather-pick="clear">Clear</button>
-        <button type="button" class="weather-btn" data-weather-pick="rain">Rain</button>
-        <button type="button" class="weather-btn" data-weather-pick="snow">Snow</button>
+      <!-- Atmosphere Controls: Time of Day + Weather -->
+      <div class="atmosphere-bar" aria-label="Preview valley atmosphere">
+        <div class="atmo-group" role="group" aria-label="Time of day">
+          <button type="button" class="atmo-btn" data-time-pick="dawn">Dawn</button>
+          <button type="button" class="atmo-btn active" data-time-pick="day">Day</button>
+          <button type="button" class="atmo-btn" data-time-pick="dusk">Dusk</button>
+          <button type="button" class="atmo-btn" data-time-pick="night">Night</button>
+        </div>
+        <div class="atmo-group" role="group" aria-label="Sky weather">
+          <button type="button" class="weather-btn active" data-weather-pick="clear">Clear</button>
+          <button type="button" class="weather-btn" data-weather-pick="rain">Rain</button>
+          <button type="button" class="weather-btn" data-weather-pick="snow">Snow</button>
+        </div>
       </div>
 
-      <div class="container hero-content">
+      <div class="container hero-content" id="download">
+        <div class="hero-kicker-badge">
+          <span class="dot-live" aria-hidden="true"></span>
+          <span>Free Indie Co-op Sandbox &bull; Windows &amp; Android</span>
+        </div>
+
         <h1 class="hero-title">Whispering Valley</h1>
 
         <div class="ornament-divider" aria-label="Current version">
           <span class="orn-line"></span>
           <span class="orn-label">
-            <span class="dot-live" aria-hidden="true"></span>
-            Phase 1 &bull; <strong id="hero-version-label">Beta 0.61</strong>
+            Phase 1 Checkpoint &bull; <strong id="hero-version-label">Beta 0.63</strong>
           </span>
           <span class="orn-line"></span>
         </div>
 
         <p class="hero-subtitle">
-          Build a lantern-lit cabin by the shore, cook from the harvest, wander distant ruins beneath shifting skies, and share the valley in co-op.
+          Raise a lantern-lit cabin by the lake, master weight-driven combat, wander towering six-tier forests beneath drifting clouds, and share the valley in co-op.
         </p>
 
-        <!-- Dual Packed Downloads -->
+        <!-- Platform-Aware Dual Downloads -->
         <div class="download-grid" role="group" aria-label="Game downloads">
-          <a class="dl-card dl-windows" id="btn-dl-windows" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.61/Whispering.Valley.Windows.zip">
+          <a class="dl-card dl-windows" id="btn-dl-windows" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.63/Whispering.Valley.Windows.zip">
+            <span class="dl-rec-badge" id="rec-windows" hidden>For Your PC</span>
             <span class="dl-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M3 5.5 10.6 4.4v7.1H3V5.5Zm8.6-1.3L21 2.8v8.7h-9.4V4.2ZM3 12.5h7.6v7.1L3 18.5v-6Zm8.6 0H21v8.7l-9.4-1.4v-7.3Z"/></svg>
             </span>
             <span class="dl-meta">
               <span class="dl-title">Download for Windows</span>
-              <span class="dl-sub" id="win-meta-text">Full PC Package (.zip) &bull; 46.7 MB</span>
+              <span class="dl-sub" id="win-meta-text">Full PC Package (.zip) &bull; Beta 0.63</span>
             </span>
             <span class="dl-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
             </span>
           </a>
 
-          <a class="dl-card dl-android" id="btn-dl-android" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.61/Whispering.Valley.apk">
+          <a class="dl-card dl-android" id="btn-dl-android" href="https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.63/Whispering.Valley.apk">
+            <span class="dl-rec-badge" id="rec-android" hidden>For Your Phone</span>
             <span class="dl-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.6 9.48 19.44 6.3a.5.5 0 0 0-.87-.5l-1.87 3.24a10.4 10.4 0 0 0-9.4 0L5.43 5.8a.5.5 0 0 0-.87.5l1.84 3.18A8.98 8.98 0 0 0 2 17h20a8.98 8.98 0 0 0-4.4-7.52ZM8.5 14a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm7 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
             </span>
             <span class="dl-meta">
               <span class="dl-title">Download for Android</span>
-              <span class="dl-sub" id="apk-meta-text">Direct Installer (.apk) &bull; 37.9 MB</span>
+              <span class="dl-sub" id="apk-meta-text">Direct Installer (.apk) &bull; Beta 0.63</span>
             </span>
             <span class="dl-arrow" aria-hidden="true">
               <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14"/></svg>
@@ -96,16 +153,18 @@
         <div class="hero-secondary-links">
           <a id="link-pc-patch" href="https://raw.githubusercontent.com/swlegacygroup/Mutiplayer/main/LatestVersion.pck">Existing PC Player? Update Pack (.pck)</a>
           <span class="sep">&bull;</span>
-          <a id="link-releases" href="https://github.com/swlegacygroup/Mutiplayer/releases/latest" target="_blank" rel="noopener">All GitHub Releases</a>
+          <a id="link-releases" href="https://github.com/swlegacygroup/Mutiplayer/releases/latest" target="_blank" rel="noopener">GitHub Releases</a>
+          <span class="sep">&bull;</span>
+          <a href="#combat-lab">Try Weapon Timing Lab &darr;</a>
         </div>
 
         <details class="install-tips">
-          <summary>First-time install tips &amp; verification codes</summary>
+          <summary>First-time install guide &amp; file verification codes</summary>
           <div class="install-tips-body">
-            <p><strong>Windows (PC):</strong> Extract the full <code>.zip</code> folder, then open <em>Whispering Valley.exe</em>. If Windows SmartScreen appears for an independent release, choose <em>More info &rarr; Run anyway</em>. Future updates arrive automatically inside the game.</p>
-            <p><strong>Android:</strong> Tap the downloaded <code>.apk</code> to install (allow <em>Install unknown apps</em> if prompted). Installing newer releases upgrades in place and keeps all worlds and characters.</p>
+            <p><strong>Windows (PC):</strong> Extract the full <code>.zip</code> folder and launch <em>Whispering Valley.exe</em>. If Windows SmartScreen asks on an indie build, pick <em>More info &rarr; Run anyway</em>. Future PC updates install right inside the game.</p>
+            <p><strong>Android:</strong> Tap the downloaded <code>.apk</code> to install (allow <em>Install unknown apps</em> if prompted). Installing newer APKs upgrades in place and preserves every saved world, chest, and custom traveler.</p>
             <div class="checksum-row">
-              <span><strong>Android update code:</strong> <span id="build-code-text">Code 90</span></span>
+              <span><strong>Android update code:</strong> <span id="build-code-text">Code 107</span></span>
               <button type="button" class="copy-btn" id="copy-apk-sha" data-copy="" hidden>Copy Android SHA-256</button>
               <button type="button" class="copy-btn" id="copy-pck-sha" data-copy="" hidden>Copy Update Pack SHA-256</button>
             </div>
@@ -113,25 +172,173 @@
         </details>
 
         <div class="stats-strip" aria-label="At a glance">
-          <div class="stat-item"><span class="stat-num">13</span><span class="stat-lbl">Public-Domain Tracks</span></div>
-          <div class="stat-item"><span class="stat-num">8</span><span class="stat-lbl">Unique Cooked Dishes</span></div>
-          <div class="stat-item"><span class="stat-num">6+</span><span class="stat-lbl">Surface Biomes</span></div>
+          <div class="stat-item"><span class="stat-num">88+</span><span class="stat-lbl">Real Studio Foley Clips</span></div>
+          <div class="stat-item"><span class="stat-num">6 Tiers</span><span class="stat-lbl">Towering Tree Heights</span></div>
+          <div class="stat-item"><span class="stat-num">31</span><span class="stat-lbl">Living Creatures</span></div>
           <div class="stat-item"><span class="stat-num">Co-op</span><span class="stat-lbl">LAN &amp; Online Play</span></div>
         </div>
       </div>
 
-      <div class="hero-scroll-hint" aria-hidden="true">Scroll to explore the valley &darr;</div>
+      <div class="hero-scroll-hint" aria-hidden="true">Scroll to explore Beta 0.63 &darr;</div>
     </section>
 
-    <!-- Core Pillars with Custom Storybook SVG Emblems -->
-    <section class="section" id="features">
+    <!-- NEW: Beta 0.63 Interactive Visual Spotlight -->
+    <section class="section section-alt" id="spotlight">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Checkpoint Showcase</p>
+          <h2>What makes Beta 0.63 feel alive</h2>
+          <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+          <p class="section-desc">Eight focused rounds of craft — from hand-locked pixel gear and towering six-tier forests to grounded root-locked grass and tactical combat pacing.</p>
+        </div>
+
+        <div class="spotlight-shell">
+          <div class="spotlight-tabs" role="tablist" aria-label="Beta 0.63 highlights">
+            <button type="button" class="spot-tab active" role="tab" aria-selected="true" data-spot="weapons">
+              <span class="spot-num">01</span>
+              <span>
+                <strong>Tactical Combat &amp; Clean Numbers</strong>
+                <small>Weight-driven cooldowns, flying arrows &amp; crisp damage digits</small>
+              </span>
+            </button>
+            <button type="button" class="spot-tab" role="tab" aria-selected="false" data-spot="trees">
+              <span class="spot-num">02</span>
+              <span>
+                <strong>6-Tier Towering Trees &amp; Depth</strong>
+                <small>Short saplings to Colossal Elders with seamless walk-behind fade</small>
+              </span>
+            </button>
+            <button type="button" class="spot-tab" role="tab" aria-selected="false" data-spot="tools">
+              <span class="spot-num">03</span>
+              <span>
+                <strong>4-Way Hand-Locked Tools &amp; Arms</strong>
+                <small>Dedicated single-hand grips &amp; spark impacts in every direction</small>
+              </span>
+            </button>
+            <button type="button" class="spot-tab" role="tab" aria-selected="false" data-spot="items">
+              <span class="spot-num">04</span>
+              <span>
+                <strong>Bespoke Held Items &amp; Living World</strong>
+                <small>Unique held food/furniture sprites, root-locked grass &amp; coastal breeze</small>
+              </span>
+            </button>
+          </div>
+
+          <div class="spotlight-stage">
+            <button type="button" class="spotlight-frame" id="spotlight-zoom-btn" data-full="images/showcase-weapons.jpg" data-caption="Beta 0.63 directional weapons, glowing arcs, and hand-locked grips in all four directions.">
+              <img id="spotlight-img" src="images/showcase-weapons.jpg" alt="Beta 0.63 weapons and combat swings" width="1152" height="648" loading="lazy" decoding="async">
+              <span class="postcard-badge">Captured In-Game &bull; Zoom</span>
+            </button>
+            <div class="spotlight-copy">
+              <span class="spot-kicker" id="spot-kicker">Combat &amp; Feel Overhaul</span>
+              <h3 id="spot-title">Weight-Driven Combat &amp; Crisp Feedback</h3>
+              <p id="spot-desc">Every weapon now carries its own authentic swing rhythm — swift katanas recover in under half a second while heavy claymores reward deliberate full-power timing. Arrows fly true before dealing damage, and clean numeric popups keep the screen clutter-free.</p>
+              <ul class="spot-bullets" id="spot-bullets">
+                <li>Disappearing pixel recovery bar under your feet &amp; mobile Attack recharge fill</li>
+                <li>Spamming swings early deals scaled weak hits with reduced knockback</li>
+                <li>Weapon-matched real studio foley for bare hands, blades, spears &amp; heavy tools</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW: Interactive Weapon Cadence Sandbox (Pure Lightweight JS) -->
+    <section class="section" id="combat-lab">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Interactive Preview</p>
+          <h2>Test the Beta 0.63 Weapon Timing</h2>
+          <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
+          <p class="section-desc">Try our new combat cadence right in your browser. Spam early for a glancing hit, or wait for the golden charge bar to land a crisp full-power strike.</p>
+        </div>
+
+        <div class="lab-card">
+          <div class="lab-weapons" role="radiogroup" aria-label="Choose a weapon to test">
+            <button type="button" class="weapon-chip active" data-weapon="katana" aria-checked="true" role="radio">
+              <strong>Amethyst Katana</strong>
+              <span>0.46s &bull; Swift</span>
+            </button>
+            <button type="button" class="weapon-chip" data-weapon="sword" aria-checked="false" role="radio">
+              <strong>Iron Sword</strong>
+              <span>0.58s &bull; Balanced</span>
+            </button>
+            <button type="button" class="weapon-chip" data-weapon="spear" aria-checked="false" role="radio">
+              <strong>Hunter Spear</strong>
+              <span>0.68s &bull; Reach</span>
+            </button>
+            <button type="button" class="weapon-chip" data-weapon="pickaxe" aria-checked="false" role="radio">
+              <strong>Iron Pickaxe</strong>
+              <span>0.78s &bull; Tool</span>
+            </button>
+            <button type="button" class="weapon-chip" data-weapon="axe" aria-checked="false" role="radio">
+              <strong>Lumber Axe</strong>
+              <span>0.86s &bull; Heavy</span>
+            </button>
+            <button type="button" class="weapon-chip" data-weapon="claymore" aria-checked="false" role="radio">
+              <strong>Crystal Claymore</strong>
+              <span>0.98s &bull; Crushing</span>
+            </button>
+          </div>
+
+          <div class="lab-arena">
+            <div class="lab-dummy-wrap">
+              <div class="lab-pop-layer" id="lab-pop-layer" aria-live="polite"></div>
+              <button type="button" class="lab-strike-btn" id="lab-strike-btn">
+                <span class="dummy-emblem" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="24" cy="14" r="6"/>
+                    <path d="M12 25h24M24 20v20M17 40h14"/>
+                    <path d="M17 22l-3 7M31 22l3 7"/>
+                  </svg>
+                </span>
+                <span class="strike-cta">Tap or Click to Strike</span>
+                <span class="strike-sub" id="lab-weapon-readout">Amethyst Katana &bull; Base 28 dmg &bull; 0.46s recovery</span>
+              </button>
+
+              <div class="cooldown-hud" aria-label="Weapon recovery bar">
+                <div class="cooldown-track">
+                  <div class="cooldown-fill ready" id="lab-cooldown-fill"></div>
+                </div>
+                <span class="cooldown-status" id="lab-cooldown-status">Ready &mdash; 100% Power</span>
+              </div>
+            </div>
+
+            <div class="lab-stats">
+              <div class="lab-stat-box">
+                <span class="lab-stat-lbl">Last Hit</span>
+                <strong class="lab-stat-val" id="lab-last-dmg">&mdash;</strong>
+                <small id="lab-last-quality">Click the dummy to test</small>
+              </div>
+              <div class="lab-stat-box">
+                <span class="lab-stat-lbl">Swing Charge</span>
+                <strong class="lab-stat-val" id="lab-last-charge">100%</strong>
+                <small>Quadratic weak-hit curve</small>
+              </div>
+              <div class="lab-stat-box">
+                <span class="lab-stat-lbl">Gathering Speed</span>
+                <strong class="lab-stat-val good">Unaffected</strong>
+                <small>Chopping &amp; mining stay brisk</small>
+              </div>
+              <p class="lab-tip">
+                <strong>Why it feels great:</strong> Every weapon has real personality in co-op fights while keeping timber chopping, mining, and digging just as snappy as ever.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Pillars -->
+    <section class="section section-alt" id="features">
       <div class="container">
         <div class="section-head">
           <p class="section-eyebrow">Core Pillars</p>
           <h2>A cozy world built with care</h2>
           <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
           <p class="section-desc">
-            Every system in Phase 1 focuses on building a living home, crossing wide untamed lands, and sharing the journey comfortably on both desktop and touch devices.
+            Every system in Phase 1 focuses on building a living home, crossing wide untamed lands, and playing smoothly on both desktop and low-spec mobile devices.
           </p>
         </div>
 
@@ -140,16 +347,16 @@
             <div class="emblem" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/><path d="M16.5 6.5V4h2v4"/></svg>
             </div>
-            <h3>Homestead &amp; Farming</h3>
-            <p>Raise warm cabins with roofs, chests, beds, and workshops. Till meadow or tundra soil, sow seasonal crops, and let steady rain help your garden grow.</p>
+            <h3>Homestead &amp; Portable Living</h3>
+            <p>Raise warm cabins with roofs, chests, beds, and workshops. Pick up Storage Crates (items safely inside!), lamps, benches, or tamed pets to rearrange home anytime.</p>
           </article>
 
           <article class="feature-card">
             <div class="emblem" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.1 5-4.9 2 2.1-5 4.9-2Z"/><circle cx="12" cy="12" r="0.8" fill="currentColor"/></svg>
             </div>
-            <h3>Faraway Lore Journeys</h3>
-            <p>Abandoned ruins and stone shrines sit far beyond spawn in newly generated worlds. Follow alternating Pioneer Mileposts for leads to rare biomes and uncharted sites.</p>
+            <h3>Ecology &amp; Faraway Ruins</h3>
+            <p>Biome-smart terrain places trees, coastal reeds, dune grass, and stone naturally while faraway lore ruins and Pioneer Mileposts reward real overland journeys.</p>
           </article>
 
           <article class="feature-card">
@@ -157,44 +364,44 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20h8"/><path d="M12 16v4"/><path d="M9 5h6l1.5 5a4.5 4.5 0 1 1-9 0L9 5Z"/><path d="M12 10.5c1 1.2 1 2.5 0 3.2-1-.7-1-2 0-3.2Z"/></svg>
             </div>
             <h3>Co-op Around the Fire</h3>
-            <p>Host a saved valley in one click or join nearby rooms over Wi-Fi and hotspot LAN. Share building, boating, campfires, weather, and synced sleep with saved traveler profiles.</p>
+            <p>Host a saved valley in one tap or join nearby rooms over Wi-Fi and hotspot LAN. Share building, sailing, campfires, emotes, Guard Wolves, and synced morning sleep.</p>
           </article>
 
           <article class="feature-card">
             <div class="emblem" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>
             </div>
-            <h3>Soundtracks &amp; Weather</h3>
-            <p>13 calm public-domain tracks follow your biome, weather, and nightfall with gentle crossfades. Craft a Cabin Music Box to pick any song while rain and wind swell smoothly.</p>
+            <h3>Real Studio Foley &amp; Music</h3>
+            <p>88+ verified public-domain studio recordings give every wood chop, pickaxe strike, crystal shatter, and splash genuine texture alongside 13 calm biome soundtracks.</p>
           </article>
 
           <article class="feature-card">
             <div class="emblem" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/><path d="M18 4l.8 2.2L21 7l-2.2.8L18 10l-.8-2.2L15 7l2.2-.8L18 4Z"/></svg>
             </div>
-            <h3>Character Studio</h3>
-            <p>Build custom traveler slots with combined hair styles, shadowed eyes, outfits, boots, gear props, and unique animation styles — pure expression with equal stats for all.</p>
+            <h3>Character Studio &amp; Emotes</h3>
+            <p>Create custom traveler slots with hair, eyes, hats, outfits, boots, gear props, and animation styles — plus a one-tap Quick Emote Slot for Wave, Cheer, Sit, and Help.</p>
           </article>
 
           <article class="feature-card">
             <div class="emblem" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="13" height="10" rx="2"/><path d="M7 18h5M9.5 14v4"/><rect x="16.5" y="9" width="4.5" height="10" rx="1.2"/><circle cx="18.75" cy="16.5" r="0.5" fill="currentColor"/></svg>
             </div>
-            <h3>PC &amp; Touch Harmony</h3>
-            <p>Tighter default camera framing, clean tabbed windows, a larger right-side Touch Character panel, and a drag-and-drop Touch Layout Editor with snapping and instant reset.</p>
+            <h3>PC &amp; Low-End Mobile Ready</h3>
+            <p>Automatic graphics auto-tuning, root-locked Low/Balanced/High wind shaders, a drag-and-drop Touch Layout Editor, and an always-on-top Android typing bar.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Biome Atlas -->
-    <section class="section section-alt" id="atlas">
+    <!-- Interactive Biome Atlas & Music Sampler -->
+    <section class="section" id="atlas">
       <div class="container">
         <div class="section-head">
           <p class="section-eyebrow">Atlas of the Valley</p>
-          <h2>Explore every horizon</h2>
+          <h2>Explore every horizon &amp; soundtrack</h2>
           <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
-          <p class="section-desc">Select a region bookmark to preview its mood, what you'll discover, and the soundtrack that accompanies your walk.</p>
+          <p class="section-desc">Choose a region bookmark to inspect its wildlife, packing list, and real public-domain biome music.</p>
         </div>
 
         <div class="atlas-tabs" role="tablist" aria-label="Surface biomes">
@@ -207,12 +414,11 @@
         </div>
 
         <article class="atlas-card" id="atlas-card" data-tone="meadow">
-          <div class="atlas-glow" aria-hidden="true"></div>
           <div class="atlas-body">
             <div class="atlas-visual">
               <button class="postcard-frame" id="biome-postcard-btn" type="button" data-full="images/biomes/meadow.jpg" data-caption="Wildflower Meadow — sunlit plains where your homestead begins.">
-                <img id="biome-img" src="images/biomes/meadow.jpg" alt="Wildflower Meadow in-game view" loading="lazy">
-                <span class="postcard-badge" id="biome-postcard-tag">In-Game Postcard &bull; Zoom</span>
+                <img id="biome-img" src="images/biomes/meadow.jpg" alt="Wildflower Meadow in-game view" width="960" height="540" loading="lazy" decoding="async">
+                <span class="postcard-badge">In-Game Postcard &bull; Zoom</span>
               </button>
             </div>
 
@@ -249,7 +455,7 @@
                   </button>
                 </div>
                 <div class="track-progress" aria-hidden="true"><span id="track-progress-fill"></span></div>
-                <div class="track-note" id="biome-note">Also shifts softly to &ldquo;Restful Meadow&rdquo; at sunrise and &ldquo;Moonlit Lullaby for the Lost&rdquo; after dark.</div>
+                <div class="track-note" id="biome-note">Shifts gently to &ldquo;Restful Meadow&rdquo; at sunrise and &ldquo;Moonlit Lullaby for the Lost&rdquo; after dark.</div>
               </div>
             </div>
           </div>
@@ -257,32 +463,31 @@
       </div>
     </section>
 
-    <!-- Field Journal: Artisan Campfire Kitchen + Carved Timber Field Guide Signpost -->
-    <section class="section" id="field-journal">
+    <!-- Field Journal: Searchable Kitchen + Tabbed Signpost Guide -->
+    <section class="section section-alt" id="field-journal">
       <div class="container">
         <div class="section-head">
           <p class="section-eyebrow">Field Journal</p>
           <h2>Easy guide for your first journey</h2>
           <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
-          <p class="section-desc">Everything you need to feel right at home—from your first shelter and campfire meal to controls, warmth, and animal friends.</p>
+          <p class="section-desc">Everything you need to settle in — from campfire recipes and creature temperaments to PC and Mobile controls.</p>
         </div>
 
-        <!-- Friendly 4-Step First Day Strip -->
         <div class="first-day-grid" aria-label="Your first day in four simple steps">
           <article class="step-card">
             <span class="step-num">1</span>
             <h3>Gather &amp; Craft</h3>
-            <p>Chop trees, clear tall grass for seeds, and gather stone to make starter tools and your first campfire.</p>
+            <p>Chop towering timber, clear grass for seeds, and gather stone to make starter tools and your first campfire.</p>
           </article>
           <article class="step-card">
             <span class="step-num">2</span>
             <h3>Build a Cozy Roof</h3>
-            <p>Close in a room with walls, a door, a roof, and a warm light so you can rest safely and skip to morning.</p>
+            <p>Close in a room with walls, a door, a roof, and a warm lantern so you can rest safely and skip to morning.</p>
           </article>
           <article class="step-card">
             <span class="step-num">3</span>
             <h3>Farm &amp; Cook</h3>
-            <p>Till grassy or snowy soil with a Garden Hoe, plant seeds, let rain or watering help them grow, and cook real recipes.</p>
+            <p>Till grassy or snowy soil with a Garden Hoe, plant seeds, let rain or watering help them grow, and cook real dishes.</p>
           </article>
           <article class="step-card">
             <span class="step-num">4</span>
@@ -292,26 +497,41 @@
         </div>
 
         <div class="journal-grid">
-          <!-- Parchment-Trimmed Kitchen Ledger -->
+          <!-- Filterable Campfire Kitchen -->
           <div class="parchment-card">
             <div class="parchment-head">
               <h3>Campfire Kitchen</h3>
               <span class="badge-gold">8 Unique Dishes</span>
             </div>
-            <p class="parchment-sub">Every dish uses real ingredients you farm, forage, fish, or raise. Light snacks keep you moving; fuller meals add lasting helpful boosts.</p>
-            <ul class="dish-list">
-              <li><span class="dish-dot" style="--c:#e6bd70"></span><div><strong>Field Trail Ration</strong><span class="dish-meta">1 Wheat &bull; Quick Pocket Craft</span><small>Light bite &mdash; +30 Health, +34 Energy</small></div></li>
-              <li><span class="dish-dot" style="--c:#eb578f"></span><div><strong>Wild Berry Pack</strong><span class="dish-meta">2 Berries &bull; Quick Pocket Craft</span><small>Fresh trail snack &mdash; +28 Health, +40 Energy</small></div></li>
-              <li><span class="dish-dot" style="--c:#f08f47"></span><div><strong>Hearth Crop Stew</strong><span class="dish-meta">1 Wheat &bull; Campfire</span><small>Warm everyday bowl &mdash; +44 Health, +48 Energy</small></div></li>
-              <li><span class="dish-dot" style="--c:#fab357"></span><div><strong>Fire-Grilled Fish</strong><span class="dish-meta">1 Fish &bull; Campfire (Makes 2)</span><small>Hearty shore meal &mdash; +46 Health, +52 Energy</small></div></li>
-              <li><span class="dish-dot" style="--c:#ffb842"></span><div><strong>Glazed Mango Platter</strong><span class="dish-meta">1 Mango + 1 Berry &bull; Makes 2</span><small>Faster steps (75s) &mdash; +46 Health, +58 Energy</small></div></li>
-              <li><span class="dish-dot" style="--c:#f5bd47"></span><div><strong>Golden Harvest Stew</strong><span class="dish-meta">2 Seasonal Crops &bull; Makes 2</span><small>Tougher defense (75s) &mdash; +56 Health, +64 Energy</small></div></li>
-              <li><span class="dish-dot" style="--c:#ffcc5c"></span><div><strong>Valley Explorer&rsquo;s Feast</strong><span class="dish-meta">2 Wheat + 1 Fish &bull; Makes 3</span><small>Longer energy (90s) &mdash; +64 Health, +72 Energy</small></div></li>
-              <li><span class="dish-dot" style="--c:#ffe057"></span><div><strong>Farmhouse Cheese Omelet</strong><span class="dish-meta">1 Egg + Cheese or Milk &bull; Makes 2</span><small>Stronger hits (75s) &mdash; +62 Health, +76 Energy</small></div></li>
+            <p class="parchment-sub">Cook with real farmed, foraged, fished, and ranch ingredients. Filter by station or meal bonus:</p>
+
+            <div class="kitchen-controls">
+              <div class="filter-pills" role="group" aria-label="Filter dishes">
+                <button type="button" class="pill-btn active" data-dish-filter="all">All (8)</button>
+                <button type="button" class="pill-btn" data-dish-filter="pocket">Pocket</button>
+                <button type="button" class="pill-btn" data-dish-filter="campfire">Campfire</button>
+                <button type="button" class="pill-btn" data-dish-filter="buff">Buff Meals</button>
+              </div>
+              <label class="search-wrap">
+                <span class="sr-only">Search dishes</span>
+                <input type="search" id="dish-search" class="dish-search" placeholder="Search fish, wheat, berry..." autocomplete="off">
+              </label>
+            </div>
+
+            <ul class="dish-list" id="dish-list">
+              <li data-cat="pocket" data-search="field trail ration wheat pocket snack"><span class="dish-dot" style="--c:#e6bd70"></span><div><strong>Field Trail Ration</strong><span class="dish-meta">1 Wheat &bull; Quick Pocket Craft</span><small>Light bite &mdash; +30 Health, +34 Energy</small></div></li>
+              <li data-cat="pocket" data-search="wild berry pack berries pocket snack"><span class="dish-dot" style="--c:#eb578f"></span><div><strong>Wild Berry Pack</strong><span class="dish-meta">2 Berries &bull; Quick Pocket Craft</span><small>Fresh trail snack &mdash; +28 Health, +40 Energy</small></div></li>
+              <li data-cat="campfire" data-search="hearth crop stew wheat campfire bowl"><span class="dish-dot" style="--c:#f08f47"></span><div><strong>Hearth Crop Stew</strong><span class="dish-meta">1 Wheat &bull; Campfire</span><small>Warm everyday bowl &mdash; +44 Health, +48 Energy</small></div></li>
+              <li data-cat="campfire" data-search="fire-grilled fish shore campfire"><span class="dish-dot" style="--c:#fab357"></span><div><strong>Fire-Grilled Fish</strong><span class="dish-meta">1 Fish &bull; Campfire (Makes 2)</span><small>Hearty shore meal &mdash; +46 Health, +52 Energy</small></div></li>
+              <li data-cat="campfire buff" data-search="glazed mango platter berry speed buff campfire"><span class="dish-dot" style="--c:#ffb842"></span><div><strong>Glazed Mango Platter</strong><span class="dish-meta">1 Mango + 1 Berry &bull; Makes 2</span><small>Faster steps (75s) &mdash; +46 Health, +58 Energy</small></div></li>
+              <li data-cat="campfire buff" data-search="golden harvest stew seasonal crops defense buff campfire"><span class="dish-dot" style="--c:#f5bd47"></span><div><strong>Golden Harvest Stew</strong><span class="dish-meta">2 Seasonal Crops &bull; Makes 2</span><small>Tougher defense (75s) &mdash; +56 Health, +64 Energy</small></div></li>
+              <li data-cat="campfire buff" data-search="valley explorer feast wheat fish energy stamina buff campfire"><span class="dish-dot" style="--c:#ffcc5c"></span><div><strong>Valley Explorer&rsquo;s Feast</strong><span class="dish-meta">2 Wheat + 1 Fish &bull; Makes 3</span><small>Longer energy (90s) &mdash; +64 Health, +72 Energy</small></div></li>
+              <li data-cat="campfire buff" data-search="farmhouse cheese omelet egg milk attack strength buff campfire"><span class="dish-dot" style="--c:#ffe057"></span><div><strong>Farmhouse Cheese Omelet</strong><span class="dish-meta">1 Egg + Cheese or Milk &bull; Makes 2</span><small>Stronger hits (75s) &mdash; +62 Health, +76 Energy</small></div></li>
             </ul>
+            <p class="empty-msg" id="dish-empty" hidden>No dishes matched that search.</p>
           </div>
 
-          <!-- Timber Signpost Field Guide (friendly tabbed handbook matching in-game signpost!) -->
+          <!-- Timber Signpost Field Guide -->
           <div class="signpost-wrap">
             <div class="signpost-roof" aria-hidden="true"></div>
             <div class="signpost-board">
@@ -319,11 +539,12 @@
                 <h3>Field Guide</h3>
                 <div class="guide-tabs" role="tablist" aria-label="Field Guide topics">
                   <button type="button" class="guide-tab active" role="tab" aria-selected="true" data-guide-tab="controls">Controls</button>
+                  <button type="button" class="guide-tab" role="tab" aria-selected="false" data-guide-tab="wildlife">Wildlife</button>
                   <button type="button" class="guide-tab" role="tab" aria-selected="false" data-guide-tab="tips">Cozy Tips</button>
                 </div>
               </div>
 
-              <!-- Controls Pane with strict PC vs Mobile switcher -->
+              <!-- Controls Pane -->
               <div class="guide-pane active" id="guide-pane-controls">
                 <div class="ctrl-bar">
                   <span class="ctrl-bar-lbl">Pick your device:</span>
@@ -340,11 +561,11 @@
                     <li><span>Attack, chop, mine &amp; farm</span><kbd>Left-Click / Space</kbd></li>
                     <li><span>Place block &amp; line-build</span><kbd>Right-Click + Shift</kbd></li>
                     <li><span>Use doors, beds, boats &amp; cast</span><kbd>E</kbd></li>
-                    <li><span>Quick-eat your best meal</span><kbd>F</kbd></li>
+                    <li><span>Grab &amp; carry pet or furniture</span><kbd>R</kbd></li>
+                    <li><span>Quick emote / quick-eat meal</span><kbd>K &bull; F</kbd></li>
                     <li><span>Craft, Bag, Map &amp; Collection</span><kbd>C &bull; B &bull; M &bull; J</kbd></li>
                     <li><span>Drop 1 / whole stack</span><kbd>T &bull; Shift + T</kbd></li>
-                    <li><span>Chat &amp; co-op commands</span><kbd>Enter</kbd></li>
-                    <li><span>Camera zoom / hide interface</span><kbd>Z &bull; F9</kbd></li>
+                    <li><span>Chat &amp; camera zoom</span><kbd>Enter &bull; Z</kbd></li>
                   </ul>
                 </div>
 
@@ -352,16 +573,38 @@
                   <ul class="guide-rows">
                     <li><span>Walk, swim &amp; steer boats</span><kbd>Left Thumbstick</kbd></li>
                     <li><span>Sprint / dodge away</span><kbd>Run / Dash Buttons</kbd></li>
-                    <li><span>Attack nearby foes</span><kbd>Attack Button</kbd></li>
+                    <li><span>Attack (shows cooldown fill)</span><kbd>Attack Button</kbd></li>
                     <li><span>Mine, chop &amp; clear grass</span><kbd>Break Button</kbd></li>
                     <li><span>Open doors, boats &amp; fish</span><kbd>Use Button</kbd></li>
                     <li><span>Build, till soil &amp; plant</span><kbd>Place Button</kbd></li>
-                    <li><span>Eat best meal / drop items</span><kbd>Quick Action Pills</kbd></li>
-                    <li><span>Move &amp; resize any button</span><kbd>+ Drawer &rarr; Layout Editor</kbd></li>
-                    <li><span>Co-op, emotes, zoom &amp; hide HUD</span><kbd>+ Quick Drawer</kbd></li>
-                    <li><span>Customize your traveler</span><kbd>Right-Side Touch Panel</kbd></li>
+                    <li><span>Grab &amp; carry pet or crate</span><kbd>Grab Pill</kbd></li>
+                    <li><span>Instant Wave, Cheer, Sit, Help</span><kbd>Quick Emote Slot</kbd></li>
+                    <li><span>Move &amp; resize every button</span><kbd>+ Drawer &rarr; Layout Editor</kbd></li>
+                    <li><span>Top-of-screen keyboard bar</span><kbd>Automatic on Android</kbd></li>
                   </ul>
                 </div>
+              </div>
+
+              <!-- Wildlife & Grab Guide Pane -->
+              <div class="guide-pane" id="guide-pane-wildlife" hidden>
+                <ul class="tips-list">
+                  <li>
+                    <strong>Happy to Be Carried</strong>
+                    <span>Tamed pets, growing Valley Chicks, and Pond Ducklings happily ride overhead while you walk around your homestead &mdash; press <strong>R</strong> (PC) or tap the <strong>Grab Pill</strong> (Mobile).</span>
+                  </li>
+                  <li>
+                    <strong>Wild Critters &amp; Reactions</strong>
+                    <span>Wild bunnies, frogs, and squirrels squirm free after a moment. Cows politely stand firm, Frostpeak Yaks shove back, slimes slip through your fingers, scorpions prick, and jellyfish zap!</span>
+                  </li>
+                  <li>
+                    <strong>Loyal Guard Wolves</strong>
+                    <span>Feed wild Timber Wolves fish or hearty meals to earn a companion who swims alongside boats, switches between Guard and Follow, and now helps finish foes you strike while sparing all tamed friends.</span>
+                  </li>
+                  <li>
+                    <strong>Character-Aligned Petting</strong>
+                    <span>Step beside any tame animal to gently stroke it with your own hand &mdash; watch it turn, close its eyes, and nuzzle in with warm hearts.</span>
+                  </li>
+                </ul>
               </div>
 
               <!-- Cozy Tips Pane -->
@@ -369,19 +612,15 @@
                 <ul class="tips-list">
                   <li>
                     <strong>Fishing Made Simple</strong>
-                    <span>Stand beside water with a Fishing Pole, cast, and reel in as soon as the <em>!</em> pops up. Prefer relaxed fishing? Switch on <em>Simple Fishing</em> in Settings &rarr; Game.</span>
+                    <span>Stand beside water with a Fishing Pole, cast, and reel in when the <em>!</em> pops up. Prefer relaxed fishing? Enable <em>Simple Fishing</em> in Settings &rarr; Game.</span>
                   </li>
                   <li>
                     <strong>Staying Warm in Frostpeak</strong>
                     <span>Snow, blizzards, and icy water chill you fast. Carry a lit torch, warm spiced drinks, or step beside a campfire, furnace, or sheltered room to thaw out.</span>
                   </li>
                   <li>
-                    <strong>Animal Friends &amp; Guard Wolves</strong>
-                    <span>Offer gentle wildlife favorite foods (parsnips, berries, mangoes, or frost roots) for morning gifts. Drop fish or meals for wild Timber Wolves to gain a loyal Guard Wolf that swims beside boats and switches between Guard and Follow.</span>
-                  </li>
-                  <li>
-                    <strong>Music Box &amp; Gold Coins</strong>
-                    <span>Craft a Cabin Music Box to pick any soundtrack at home, and place a Shipping Bin to turn extra crops, jam, honey, cheese, and cloth into gold coins.</span>
+                    <strong>Portable Crates &amp; Furniture</strong>
+                    <span>Need to remodel? Pick up Storage Crates with every stored item and custom label safely preserved inside, then set them right down in your new cabin.</span>
                   </li>
                   <li>
                     <strong>Playing With Friends</strong>
@@ -391,7 +630,7 @@
               </div>
 
               <p class="signpost-tip">
-                <strong>Friendly reminder:</strong> The in-game Field Guide also lists every song credit and adapts automatically to PC or Mobile wording.
+                <strong>Friendly reminder:</strong> The in-game Field Guide also lists every song and foley credit and automatically matches PC or Mobile controls.
               </p>
             </div>
           </div>
@@ -414,99 +653,115 @@
               <p>Never. Windows updates smoothly inside the game, and newer Android APKs install right over the old one while keeping every world, chest, and custom traveler safe.</p>
             </details>
             <details class="faq-item">
-              <summary>Where are caves, bosses, and town villagers?</summary>
-              <p>They&rsquo;re temporarily tucked away while we make Phase 1 (homes, biomes, exploration, cooking, and performance) shine first. See the roadmap below for what comes next.</p>
+              <summary>Does it run well on older phones &amp; laptops?</summary>
+              <p>Yes! Whispering Valley includes automatic first-launch graphics tuning (Low / Balanced / High), lightweight title backdrops for older Android devices, and bounded world streaming.</p>
             </details>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Balanced 3x3 Screenshot Gallery -->
-    <section class="section section-alt" id="gallery">
+    <!-- Filterable Screenshot Gallery -->
+    <section class="section" id="gallery">
       <div class="container">
         <div class="section-head">
           <p class="section-eyebrow">Gallery</p>
           <h2>Captured straight from the game</h2>
           <div class="section-orn"><span class="orn-line"></span><span class="orn-diamond"></span><span class="orn-line"></span></div>
-          <p class="section-desc">Click or tap any scene to open it full-screen.</p>
+          <p class="section-desc">Filter by category and tap any scene to open it full-screen (supports arrow keys &amp; touch swipe).</p>
         </div>
 
-        <div class="gallery-grid">
-          <button class="gallery-item gallery-wide" type="button" data-full="images/hero.jpg" data-caption="Clean lakeside cabin backdrop with glowing windows, campfire, dock lantern, rowboat, and shimmering reflections.">
-            <img src="images/hero.jpg" alt="Whispering Valley lakeside cabin backdrop" loading="lazy">
+        <div class="gallery-filters" role="group" aria-label="Filter gallery screenshots">
+          <button type="button" class="pill-btn active" data-gal-filter="all">All Scenes</button>
+          <button type="button" class="pill-btn" data-gal-filter="new">Beta 0.63 New</button>
+          <button type="button" class="pill-btn" data-gal-filter="world">World &amp; Biomes</button>
+          <button type="button" class="pill-btn" data-gal-filter="ui">Menus &amp; Mobile</button>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <button class="gallery-item gallery-wide" type="button" data-gcat="world" data-full="images/hero.jpg" data-caption="Lakeside cabin backdrop with glowing windows, campfire, dock lantern, rowboat, and shimmering reflections.">
+            <img src="images/hero.jpg" alt="Whispering Valley lakeside cabin backdrop" width="1280" height="720" loading="lazy" decoding="async">
             <span class="gallery-cap">Lakeside Homestead</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/gameplay.jpg" data-caption="Tighter Beta 0.44 camera framing across Wildflower Meadow with crisp translucent HUD pods.">
-            <img src="images/gameplay.jpg" alt="Wildflower Meadow gameplay view" loading="lazy">
+          <button class="gallery-item" type="button" data-gcat="new world" data-full="images/showcase-trees.jpg" data-caption="Beta 0.63 six-tier tree skyline — Short saplings through Colossal Elders with unified behind-tree fade.">
+            <img src="images/showcase-trees.jpg" alt="Six-tier towering tree heights skyline" width="1152" height="648" loading="lazy" decoding="async">
+            <span class="gallery-cap">6-Tier Towering Trees</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-gcat="new" data-full="images/showcase-weapons.jpg" data-caption="Beta 0.63 directional weapons, glowing arcs, spear thrusts, and watering can in upward and downward views.">
+            <img src="images/showcase-weapons.jpg" alt="Upward and downward weapon swings" width="1152" height="648" loading="lazy" decoding="async">
+            <span class="gallery-cap">Tactical Weapons &amp; Arcs</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-gcat="new" data-full="images/showcase-tools.jpg" data-caption="Beta 0.63 hand-locked pickaxe, axe, and shovel swings with single-arm grip alignment and hit sparks.">
+            <img src="images/showcase-tools.jpg" alt="Hand-locked pickaxe, axe, and shovel swings" width="1152" height="648" loading="lazy" decoding="async">
+            <span class="gallery-cap">Hand-Locked Tool Rigs</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-gcat="new" data-full="images/showcase-items.jpg" data-caption="Beta 0.63 bespoke held pixel art for crops, campfire meals, torches, chests, and homestead furniture.">
+            <img src="images/showcase-items.jpg" alt="Bespoke held crops, dishes, and furniture sprites" width="1152" height="648" loading="lazy" decoding="async">
+            <span class="gallery-cap">Bespoke Held Sprites</span>
+          </button>
+
+          <button class="gallery-item" type="button" data-gcat="world" data-full="images/gameplay.jpg" data-caption="Crisp camera framing across Wildflower Meadow with clean translucent HUD pods.">
+            <img src="images/gameplay.jpg" alt="Wildflower Meadow gameplay view" width="1280" height="720" loading="lazy" decoding="async">
             <span class="gallery-cap">Wildflower Meadow</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/studio.jpg" data-caption="Character Studio beside snowy reflections — customize hair, outfits, boots, colors, and back gear.">
-            <img src="images/studio.jpg" alt="Character Studio during snowfall" loading="lazy">
+          <button class="gallery-item" type="button" data-gcat="ui" data-full="images/studio.jpg" data-caption="Character Studio beside snowy reflections — customize hair, eyes, hats, outfits, boots, and back gear.">
+            <img src="images/studio.jpg" alt="Character Studio during snowfall" width="1280" height="720" loading="lazy" decoding="async">
             <span class="gallery-cap">Character Studio</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/touch-chars.jpg" data-caption="Larger right-side Touch Character Selection keeps the campfire hero clearly visible on the left.">
-            <img src="images/touch-chars.jpg" alt="Touch mode right-side character selection" loading="lazy">
-            <span class="gallery-cap">Touch Character Select</span>
-          </button>
-
-          <button class="gallery-item" type="button" data-full="images/touch-layout.jpg" data-caption="Drag-and-drop Touch Controls Layout Editor with optional snap grid, resize, reset, cancel, and save.">
-            <img src="images/touch-layout.jpg" alt="Touch Controls Layout Editor" loading="lazy">
+          <button class="gallery-item" type="button" data-gcat="ui" data-full="images/touch-layout.jpg" data-caption="Drag-and-drop Touch Controls Layout Editor with snap grid, scaling, presets, and instant reset.">
+            <img src="images/touch-layout.jpg" alt="Touch Controls Layout Editor" width="1280" height="720" loading="lazy" decoding="async">
             <span class="gallery-cap">Touch Layout Editor</span>
           </button>
 
-          <button class="gallery-item" type="button" data-full="images/singleplayer.jpg" data-caption="Redesigned Singleplayer Worlds window with valley name shuffle, optional seed, and live world search.">
-            <img src="images/singleplayer.jpg" alt="Singleplayer Worlds browser" loading="lazy">
-            <span class="gallery-cap">Singleplayer Worlds</span>
-          </button>
-
-          <button class="gallery-item" type="button" data-full="images/multiplayer.jpg" data-caption="Tab-organized Multiplayer observatory for joining, hosting, and discovering nearby Wi-Fi/LAN rooms.">
-            <img src="images/multiplayer.jpg" alt="Multiplayer observatory menu" loading="lazy">
+          <button class="gallery-item" type="button" data-gcat="ui" data-full="images/multiplayer.jpg" data-caption="Tab-organized Multiplayer observatory for hosting, joining, and discovering nearby Wi-Fi/LAN rooms.">
+            <img src="images/multiplayer.jpg" alt="Multiplayer observatory menu" width="1280" height="720" loading="lazy" decoding="async">
             <span class="gallery-cap">Multiplayer Observatory</span>
-          </button>
-
-          <button class="gallery-item" type="button" data-full="images/title.jpg" data-caption="The living Beta 0.44 title screen with shifting weather moods, drifting sunbeams, and campfire glow.">
-            <img src="images/title.jpg" alt="Whispering Valley Beta 0.44 title screen" loading="lazy">
-            <span class="gallery-cap">Living Title Screen</span>
           </button>
         </div>
       </div>
     </section>
 
     <!-- Live Changelog & Recent Releases -->
-    <section class="section" id="changelog">
+    <section class="section section-alt" id="changelog">
       <div class="container changelog-layout">
         <div>
           <div class="section-head left">
             <p class="section-eyebrow">Release Notes</p>
-            <h2>What&rsquo;s new in <span id="changelog-version">Beta 0.61</span></h2>
+            <h2>What&rsquo;s new in <span id="changelog-version">Beta 0.63</span></h2>
             <p class="section-desc" id="changelog-status">Synced automatically with GitHub releases.</p>
           </div>
           <ul class="changelog-list" id="changelog-list">
-            <li><strong>Expressive Action Animations (Classic Style!):</strong> Two-stage overhead chopping &amp; mining with directional tree canopy sway and falling leaf bursts, alternating forehand/backhand combat combos with glowing swing arcs, and natural build/use animations synced live across co-op!</li>
-            <li><strong>Character-Aligned Petting:</strong> Your character now steps smoothly right beside companions and gently strokes them directly with their own hand while the pet turns to face you, closes its eyes happily, and nuzzles in with warm sparkles and hearts!</li>
-            <li><strong>Grab &amp; Carry Creatures &amp; Homestead Objects:</strong> Press <strong>[R]</strong> on PC (or tap the contextual pill on Mobile) to carry babies and tamed pets overhead, or relocate Storage Crates (with all items &amp; labels kept safely inside!), lamps, benches, and crafting stations &mdash; with species-accurate reactions when wild critters squirm free, cows refuse gently, yaks shove back, slimes slip out, scorpions prick, and jellyfish zap!</li>
-            <li><strong>Android Always-On-Top Typing Bar:</strong> Chat, chest renaming, world naming, and character naming now mirror cleanly at the top of Android screens so the mobile keyboard never covers what you type!</li>
+            <li><strong>Tactical Weapon Cooldowns &amp; Clean Numbers:</strong> Weight-matched recovery timers (fast katanas vs heavy axes &amp; claymores) with a crisp disappearing recovery bar, scaled weak hits when spamming early, real flying arrow hitboxes, fair fist knockback, and minimal numeric damage popups.</li>
+            <li><strong>6-Tier Towering Tree Heights &amp; Behind-Tree Depth:</strong> All five tree species now grow from Short saplings up to Colossal Elders with scaled timber drops, true behind-tree layering, and unified canopy-and-trunk fading when walking behind trunks.</li>
+            <li><strong>Hand-Locked Tools, Weapons &amp; Bespoke Held Art:</strong> Rebuilt upward, downward, and sideways arm rigs for tools, weapons, bows, and fishing rods, synced sprint hand tracking, crafted unique held sprites for crops/food/furniture, and upgraded expressive emotes.</li>
+            <li><strong>Root-Locked Grass, Lively Coastal Foliage &amp; Smarter Ecology:</strong> Anchored tall grass and new beach dune grass firmly at their roots across Low, Balanced, and High graphics while tips sway gently, upgraded Guard Wolf AI &amp; visuals, replaced water splashes with crisp natural recordings, and kept HUD buttons clear of crafting menus.</li>
           </ul>
         </div>
 
         <aside class="changelog-side" aria-label="Recent versions">
           <h3>Recent Releases</h3>
           <div class="release-history" id="release-history">
+            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.63" target="_blank" rel="noopener">
+              <span class="rel-name">Beta 0.63</span>
+              <span class="rel-tag current">Latest</span>
+            </a>
+            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.62" target="_blank" rel="noopener">
+              <span class="rel-name">Beta 0.62</span>
+              <span class="rel-tag">Foley &amp; Sky Clouds</span>
+            </a>
             <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.61" target="_blank" rel="noopener">
               <span class="rel-name">Beta 0.61</span>
-              <span class="rel-tag current">Latest</span>
+              <span class="rel-tag">Grab, Pet &amp; Anims</span>
             </a>
             <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.60" target="_blank" rel="noopener">
               <span class="rel-name">Beta 0.60</span>
               <span class="rel-tag">Studio &amp; Seasons</span>
-            </a>
-            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.59.1" target="_blank" rel="noopener">
-              <span class="rel-name">Beta 0.59.1</span>
-              <span class="rel-tag">Frog Safety Fix</span>
             </a>
             <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.59" target="_blank" rel="noopener">
               <span class="rel-name">Beta 0.59</span>
@@ -516,42 +771,6 @@
               <span class="rel-name">Beta 0.58</span>
               <span class="rel-tag">Water FX &amp; Babies</span>
             </a>
-            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.57" target="_blank" rel="noopener">
-              <span class="rel-name">Beta 0.57</span>
-              <span class="rel-tag">29-Mob 16f Art</span>
-            </a>
-            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.56" target="_blank" rel="noopener">
-              <span class="rel-name">Beta 0.56</span>
-              <span class="rel-tag">Storybook Art &amp; 205 Icons</span>
-            </a>
-            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.55" target="_blank" rel="noopener">
-              <span class="rel-name">Beta 0.55</span>
-              <span class="rel-tag">Pause &amp; Back Fix</span>
-            </a>
-            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.54" target="_blank" rel="noopener">
-              <span class="rel-name">Beta 0.54</span>
-              <span class="rel-tag">Fishing &amp; Prompts</span>
-            </a>
-            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.53" target="_blank" rel="noopener">
-              <span class="rel-name">Beta 0.53</span>
-              <span class="rel-tag">Menus &amp; Save Safety</span>
-            </a>
-            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.52" target="_blank" rel="noopener">
-              <span class="rel-name">Beta 0.52</span>
-              <span class="rel-tag">Patch &amp; Co-op</span>
-            </a>
-            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.51" target="_blank" rel="noopener">
-              <span class="rel-name">Beta 0.51</span>
-              <span class="rel-tag">Firelight &amp; Touch</span>
-            </a>
-            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.50" target="_blank" rel="noopener">
-              <span class="rel-name">Beta 0.50</span>
-              <span class="rel-tag">Economy &amp; Safety</span>
-            </a>
-            <a class="release-row" href="https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.49" target="_blank" rel="noopener">
-              <span class="rel-name">Beta 0.49</span>
-              <span class="rel-tag">Homestead</span>
-            </a>
           </div>
           <a class="side-link" href="https://github.com/swlegacygroup/Mutiplayer/releases" target="_blank" rel="noopener">Browse full release archive &rarr;</a>
         </aside>
@@ -559,7 +778,7 @@
     </section>
 
     <!-- Honest 5-Phase Roadmap -->
-    <section class="section section-alt" id="roadmap">
+    <section class="section" id="roadmap">
       <div class="container">
         <div class="section-head">
           <p class="section-eyebrow">Development Roadmap</p>
@@ -572,7 +791,7 @@
           <div class="roadmap-step active">
             <span class="phase-badge">Phase 1 &bull; Active</span>
             <h3>Homestead, Biomes &amp; Exploration</h3>
-            <p>Houses, future multi-floor plans, farming, artisan cooking, soundtracks, wildlife, seasonal weather, and faraway lore ruins.</p>
+            <p>Houses, farming, artisan cooking, soundtracks, wildlife, seasonal weather, tactical surface combat, and faraway lore ruins.</p>
           </div>
           <div class="roadmap-step">
             <span class="phase-badge">Phase 2 &bull; Up Next</span>
@@ -602,23 +821,31 @@
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <img src="images/icon.png" alt="" width="24" height="24">
-        <span><strong>Whispering Valley</strong> &bull; <span id="footer-version">Beta 0.61</span></span>
+        <img src="images/icon.png" alt="" width="24" height="24" loading="lazy" decoding="async">
+        <span><strong>Whispering Valley</strong> &bull; <span id="footer-version">Beta 0.63</span></span>
       </div>
       <div class="footer-meta">
-        <span>Soundtracks: CC0 public domain (full credits inside the Field Guide)</span>
+        <span>Soundtracks &amp; foley: CC0 public domain</span>
         <span class="sep">&bull;</span>
         <a href="https://github.com/swlegacygroup/Mutiplayer/releases" target="_blank" rel="noopener">GitHub Releases</a>
         <span class="sep">&bull;</span>
-        <span>Built with care in Godot</span>
+        <button type="button" class="footer-perf-link" id="footer-perf-btn">Switch Performance Mode</button>
       </div>
     </div>
   </footer>
 
-  <!-- Subtle floating mini-player shown only while listening to a soundtrack preview -->
+  <!-- Mobile Quick Download Dock (appears cleanly on phones after scrolling past hero) -->
+  <div class="mobile-dock" id="mobile-dock" hidden>
+    <a class="dock-dl" id="dock-dl-link" href="#download">Download <span id="dock-version">Beta 0.63</span></a>
+    <button type="button" class="dock-dismiss" id="dock-dismiss" aria-label="Hide download bar">&times;</button>
+  </div>
+
+  <!-- Floating Mini Soundtrack Player (shown only while listening) -->
   <div class="mini-player" id="mini-player" hidden>
     <span class="eq-bars playing" aria-hidden="true"><i></i><i></i><i></i></span>
     <span class="mini-track" id="mini-track-name">Meadow Thoughts</span>
+    <button type="button" class="mini-btn" id="mini-prev-btn" aria-label="Previous biome track">&lsaquo;</button>
+    <button type="button" class="mini-btn" id="mini-next-btn" aria-label="Next biome track">&rsaquo;</button>
     <button type="button" class="mini-stop" id="mini-stop-btn" aria-label="Pause music preview">Pause</button>
   </div>
 
@@ -633,6 +860,6 @@
     <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next screenshot">&rsaquo;</button>
   </div>
 
-  <script src="app.js"></script>
+  <script src="app.js" defer></script>
 </body>
 </html>
