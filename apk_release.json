@@ -1,15 +1,15 @@
 {
-    "version":  "Beta 0.64",
-    "version_code":  108,
+    "version":  "Beta 0.65",
+    "version_code":  109,
     "apk_filename":  "Whispering.Valley.apk",
-    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.64/Whispering.Valley.apk",
-    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.64",
+    "apk_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/download/beta-0.65/Whispering.Valley.apk",
+    "release_url":  "https://github.com/swlegacygroup/Mutiplayer/releases/tag/beta-0.65",
     "apk_bytes":  41223368,
-    "apk_sha256":  "79ff17dea584f05bf7034f4dd9c456d211a937b6f191bd3b75c122bf5096d9aa",
+    "apk_sha256":  "a7636618738939ed75f93102abd69a8bfcbdbe862a679d1e78cd905957098027",
     "pck_url":  "https://raw.githubusercontent.com/swlegacygroup/Mutiplayer/main/LatestVersion.pck",
-    "pck_bytes":  22957176,
-    "pck_sha256":  "1fe7d5a6c277d63ceace1ace5f81b22d13a786ad09285f65a46bf1407a55a893",
-    "changelog":  "Whispering Valley Beta 0.64 (Living Homestead, Full-Block Farms \u0026 Storybook Crops, Interactive Floor Laying, 4-Way Furniture \u0026 Sitting, Shovel Trails, Unified Right-Handed Gear \u0026 Roof Reliability): Added interactive cancellable floor laying (character walks beside the tile, works grass into foundation earth, and sets planks — halting instantly without item loss if you move or tap away), fixed house roofs \u0026 interiors vanishing after exploring afar and returning, stopped indoor furniture edits from re-animating floors, upgraded hoed soil to full-block connected rows with hand-sculpted rounded Storybook pixel art for all 9 crops, simplified crops to hands-off Minecraft-style growth with sweeping ripe harvests, added 4-way rotatable interactive furniture (sit on chairs/benches for rest stamina, plate food on tables, browse bookshelves), Shovel-carved +12% Dirt Trails, biome-aware regrowing earth scars, living meadow butterflies/bees/dew, unified right-handed sword \u0026 tool grips across all 4 directions, conflict-free Q furniture rotation, and pop-free sky clouds!",
+    "pck_bytes":  22955544,
+    "pck_sha256":  "6b9e4d0a0a77419242ea5fc5c5d8cf005907dd7b242a846485e602fc87daf893",
+    "changelog":  "Whispering Valley Beta 0.65 (All-Item Upward \u0026 4-Way Hand-Clasp Polish): Rebuilt upward and 4-way item holding across every weapon, tool, torch, lantern, bow, fishing rod, food, crop, and block miniature so the character\u0027s right fist visibly clasps each handle cleanly outside the shoulder with zero head/hat clipping, plus upright downward torches and crisp forward-clear bows!",
     "public_server_address":  "127.0.0.1",
     "public_server_port":  7777
 }
