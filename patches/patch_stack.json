@@ -1591,9 +1591,19 @@
     "changelog": "Whispering Valley Beta 0.64 (Living Homestead, Full-Block Farms & Storybook Crops, Interactive Floor Laying, 4-Way Furniture & Sitting, Shovel Trails, Unified Right-Handed Gear & Roof Reliability): Added interactive cancellable floor laying (character walks beside the tile, works grass into foundation earth, and sets planks — halting instantly without item loss if you move or tap away), fixed house roofs & interiors vanishing after exploring afar and returning, stopped indoor furniture edits from re-animating floors, upgraded hoed soil to full-block connected rows with hand-sculpted rounded Storybook pixel art for all 9 crops, simplified crops to hands-off Minecraft-style growth with sweeping ripe harvests, added 4-way rotatable interactive furniture (sit on chairs/benches for rest stamina, plate food on tables, browse bookshelves), Shovel-carved +12% Dirt Trails, biome-aware regrowing earth scars, living meadow butterflies/bees/dew, unified right-handed sword & tool grips across all 4 directions, conflict-free Q furniture rotation, and pop-free sky clouds!",
     "content_hash": "749a717cc7a6ad40dea829bd93bc30d63623e451027d64a78665d40cdabb481a",
     "github_archive_path": "patches/WhisperingValley_Beta_0.64_1fe7d5a6.pck",
-    "pck_bytes": 22957176,
+    "pck_bytes": 22957176.0,
     "pck_sha256": "1fe7d5a6c277d63ceace1ace5f81b22d13a786ad09285f65a46bf1407a55a893",
-    "timestamp_unix": 1798469504,
+    "timestamp_unix": 1798469504.0,
     "version": "Beta 0.64"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.65_6b9e4d0a.pck",
+    "changelog": "Whispering Valley Beta 0.65 (All-Item Upward & 4-Way Hand-Clasp Polish): Rebuilt upward and 4-way item holding across every weapon, tool, torch, lantern, bow, fishing rod, food, crop, and block miniature so the character's right fist visibly clasps each handle cleanly outside the shoulder with zero head/hat clipping, plus upright downward torches and crisp forward-clear bows!",
+    "content_hash": "c51faf0221411b0d03d8b9a32ad234a686b91ab3ef702c9b1aaeb38ace039201",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.65_6b9e4d0a.pck",
+    "pck_bytes": 22955544,
+    "pck_sha256": "6b9e4d0a0a77419242ea5fc5c5d8cf005907dd7b242a846485e602fc87daf893",
+    "timestamp_unix": 1798470654,
+    "version": "Beta 0.65"
   }
 ]
