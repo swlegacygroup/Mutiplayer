@@ -1571,9 +1571,19 @@
     "changelog": "Whispering Valley Beta 0.62 (Real Studio CC0 Foley For Every Object, Minecraft-Style Drifting Sky Clouds, Organic Tree Roots, Held-Item Hand Alignment, Quick Emote Slot & Character Studio Polish): Replaced synthesized object sound effects with 65 real studio-recorded CC0 foley clips (88 real recordings total!) across multi-variant anti-repeat pools for every wood chop, tree fall, pickaxe strike, stone crumble, glass/crystal shatter, anvil clang, door, chest, water splash, crunch, footstep, and UI click — plus locked in a permanent anti-slop audio rule; added detailed Minecraft-inspired 3D pixel-art sky clouds with 8 wildly distinct shapes, extreme random size variety (tiny puffs to colossal multi-window sky-continents!), natural altitude parallax, smooth gust inertia, matching ground shadows, and automatic player clear-view translucency; rebuilt all 5 tree species with smooth organic 3-root bases and removed the behind-tree double-canopy ball glitch; aligned sideways held items right into your character's hand; fixed Happy eyes & Character Studio preview/hat/cosmetic bugs; and added a one-tap Quick Emote Slot ([K] on PC / HUD tap slot on Mobile) for instant Wave, Cheer, Sit, and Help!",
     "content_hash": "cf8f21797d492e8615cbe45a2089710844352fdfd705999c0af959829c252c13",
     "github_archive_path": "patches/WhisperingValley_Beta_0.62_5e2045a0.pck",
-    "pck_bytes": 22090616,
+    "pck_bytes": 22090616.0,
     "pck_sha256": "5e2045a0b72813b25e046a093ca8b1f043226d53b09903c239c22eba87df54b7",
-    "timestamp_unix": 1798290788,
+    "timestamp_unix": 1798290788.0,
     "version": "Beta 0.62"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.63_d5ccb808.pck",
+    "changelog": "Whispering Valley Beta 0.63 (Tactical Weapon Cooldowns, 6-Tier Towering Trees, Hand-Locked Tools & Unique Held Sprites, Root-Locked Grass, Lively Coastal Foliage, Smarter AI & Co-op Polish): Added Minecraft-style weight-matched weapon recovery timers with a disappearing meter and weak-hit scaling, accurate flying arrow/projectile hitboxes, balanced melee knockback, and clean numeric damage popups; expanded all 5 tree species to 6 natural heights (Short through Colossal Elder) with seamless behind-tree depth and unified canopy-and-trunk fading; rebuilt upward, downward, and sideways tool/weapon arm animations, bow & fishing rod rigs, sprint hand tracking, bespoke handheld pixel art for weapons/food/furniture, and expressive emotes; anchored tall grass & coastal dune grass roots cleanly across all graphics tiers with lively beach reed sway and biome-accurate world ecology; upgraded Guard Wolf target tracking & visuals, replaced water splashes with crisp natural recordings, harmonized consistent breaking foley, prevented HUD/menu overlap, and shipped deep performance & multiplayer stability polish!",
+    "content_hash": "323d19a525c373203d444c2604b7966ea850bdb814ec670f0b628b4c66c17b46",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.63_d5ccb808.pck",
+    "pck_bytes": 22859000,
+    "pck_sha256": "d5ccb80865fd31185e7c88d37cdde99246e65a9c4e69c1e66e1242a4f234b9ce",
+    "timestamp_unix": 1798457849,
+    "version": "Beta 0.63"
   }
 ]
