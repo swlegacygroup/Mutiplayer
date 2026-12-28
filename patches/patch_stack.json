@@ -1581,9 +1581,19 @@
     "changelog": "Whispering Valley Beta 0.63 (Tactical Weapon Cooldowns, 6-Tier Towering Trees, Hand-Locked Tools & Unique Held Sprites, Root-Locked Grass, Lively Coastal Foliage, Smarter AI & Co-op Polish): Added Minecraft-style weight-matched weapon recovery timers with a disappearing meter and weak-hit scaling, accurate flying arrow/projectile hitboxes, balanced melee knockback, and clean numeric damage popups; expanded all 5 tree species to 6 natural heights (Short through Colossal Elder) with seamless behind-tree depth and unified canopy-and-trunk fading; rebuilt upward, downward, and sideways tool/weapon arm animations, bow & fishing rod rigs, sprint hand tracking, bespoke handheld pixel art for weapons/food/furniture, and expressive emotes; anchored tall grass & coastal dune grass roots cleanly across all graphics tiers with lively beach reed sway and biome-accurate world ecology; upgraded Guard Wolf target tracking & visuals, replaced water splashes with crisp natural recordings, harmonized consistent breaking foley, prevented HUD/menu overlap, and shipped deep performance & multiplayer stability polish!",
     "content_hash": "323d19a525c373203d444c2604b7966ea850bdb814ec670f0b628b4c66c17b46",
     "github_archive_path": "patches/WhisperingValley_Beta_0.63_d5ccb808.pck",
-    "pck_bytes": 22859000,
+    "pck_bytes": 22859000.0,
     "pck_sha256": "d5ccb80865fd31185e7c88d37cdde99246e65a9c4e69c1e66e1242a4f234b9ce",
-    "timestamp_unix": 1798457849,
+    "timestamp_unix": 1798457849.0,
     "version": "Beta 0.63"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.64_1fe7d5a6.pck",
+    "changelog": "Whispering Valley Beta 0.64 (Living Homestead, Full-Block Farms & Storybook Crops, Interactive Floor Laying, 4-Way Furniture & Sitting, Shovel Trails, Unified Right-Handed Gear & Roof Reliability): Added interactive cancellable floor laying (character walks beside the tile, works grass into foundation earth, and sets planks — halting instantly without item loss if you move or tap away), fixed house roofs & interiors vanishing after exploring afar and returning, stopped indoor furniture edits from re-animating floors, upgraded hoed soil to full-block connected rows with hand-sculpted rounded Storybook pixel art for all 9 crops, simplified crops to hands-off Minecraft-style growth with sweeping ripe harvests, added 4-way rotatable interactive furniture (sit on chairs/benches for rest stamina, plate food on tables, browse bookshelves), Shovel-carved +12% Dirt Trails, biome-aware regrowing earth scars, living meadow butterflies/bees/dew, unified right-handed sword & tool grips across all 4 directions, conflict-free Q furniture rotation, and pop-free sky clouds!",
+    "content_hash": "749a717cc7a6ad40dea829bd93bc30d63623e451027d64a78665d40cdabb481a",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.64_1fe7d5a6.pck",
+    "pck_bytes": 22957176,
+    "pck_sha256": "1fe7d5a6c277d63ceace1ace5f81b22d13a786ad09285f65a46bf1407a55a893",
+    "timestamp_unix": 1798469504,
+    "version": "Beta 0.64"
   }
 ]
