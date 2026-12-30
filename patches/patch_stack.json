@@ -1601,9 +1601,29 @@
     "changelog": "Whispering Valley Beta 0.65 (All-Item Upward & 4-Way Hand-Clasp Polish): Rebuilt upward and 4-way item holding across every weapon, tool, torch, lantern, bow, fishing rod, food, crop, and block miniature so the character's right fist visibly clasps each handle cleanly outside the shoulder with zero head/hat clipping, plus upright downward torches and crisp forward-clear bows!",
     "content_hash": "c51faf0221411b0d03d8b9a32ad234a686b91ab3ef702c9b1aaeb38ace039201",
     "github_archive_path": "patches/WhisperingValley_Beta_0.65_6b9e4d0a.pck",
-    "pck_bytes": 22955544,
+    "pck_bytes": 22955544.0,
     "pck_sha256": "6b9e4d0a0a77419242ea5fc5c5d8cf005907dd7b242a846485e602fc87daf893",
-    "timestamp_unix": 1798470654,
+    "timestamp_unix": 1798470654.0,
     "version": "Beta 0.65"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.66_67d20cc7.pck",
+    "changelog": "Whispering Valley Beta 0.66 (Checkpoint — Real-Time Sun/Moon Shadows, Menu Polish & Mobile HUD Fix): Real-time Sun & 4-phase Moonlight shadows with High-only wind-swaying tree shadows, natural 4-stage grass-to-dirt and strip-by-strip floor laying, wildfire & campfire burn mechanics, animated 6-8 fps wildlife & sleeping sprites, storybook glass Main Menu / Singleplayer / Multiplayer / Settings / Loading overhaul, and fixed mobile Drop/Eat pills overlapping the top-right HUD plus joystick-safe item banners!",
+    "content_hash": "3b016b458a8f055e9575b2d80c76a0d81907b721ba2203b237ee43b3e263a2a7",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.66_67d20cc7.pck",
+    "pck_bytes": 23221220.0,
+    "pck_sha256": "67d20cc7f36583b7e8cd0dd5c3657417d8563e21e79825816efcc742da58ed4d",
+    "timestamp_unix": 1798555071.0,
+    "version": "Beta 0.66"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.66_30b26099.pck",
+    "changelog": "Whispering Valley Beta 0.66 (Checkpoint — Open-Horizon Menu Remake, Atlas Stamps & Pins, Title Audio Mute, Co-op Pulse & Mobile HUD Fix): Ground-up Open-Horizon & Warm Parchment menu remake with Dawn Trail walking splash, upper-left masthead, bottom Continue Valley command dock, 2-column Skybound Valley Atlas with seasonal landscape stamps & default-on favorite pins, 2-mode Starlit Observatory multiplayer with live pulsing Co-op player count, Deep-Lake two-pane Settings with 1-tap pickers & sliding switches, one-tap title audio mute pill, lower-third frameless loading ribbons, plus real-time Sun/Moon shadows, natural floor laying, wildfires, 6-8 fps mob animations, and fixed mobile Drop/Eat HUD overlaps!",
+    "content_hash": "a2d7d2bfbac36a14667a67f8ddf196be033c98d715b70f25fc7709933ba50161",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.66_30b26099.pck",
+    "pck_bytes": 23283588,
+    "pck_sha256": "30b2609950a61b120d689ef01645ce65df9f73ef7e41772ee183b602e2b0bbca",
+    "timestamp_unix": 1798617316,
+    "version": "Beta 0.66"
   }
 ]
