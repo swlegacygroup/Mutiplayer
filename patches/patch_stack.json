@@ -1631,9 +1631,19 @@
     "changelog": "Whispering Valley Beta 0.67 (Stability, Deep Optimization & Organic Grass Fire Overhaul): Fixed sudden crashes & closing bugs (audio thread safety, dynamic sharpness scaler, mobile shader & background pause/save safety, startup cabin render, pooled display item crash, and seated respawn safety); huge speed, memory & battery optimizations across menus, map, portraits, and co-op sync; full GTA V-style organic grass burning with expanding blazing ember rings, feathered merged ash scars, softened wind-driven flame plumes, biome-specific scorch & marsh steam, live tree charring, Charcoal drops, Shovel smothering, and Fertile Ash Soil (+40% next harvest speed); plus a new Device Health readout inside Settings!",
     "content_hash": "ace0bbf88605496926054ae916cd4751047cf7f50cbfdcaf426daea4cb6d7229",
     "github_archive_path": "patches/WhisperingValley_Beta_0.67_0f902637.pck",
-    "pck_bytes": 23354500,
+    "pck_bytes": 23354500.0,
     "pck_sha256": "0f90263749c64975ddcd9765e8e30fe1e414043c5239b597df3115387d66a12c",
-    "timestamp_unix": 1798714735,
+    "timestamp_unix": 1798714735.0,
     "version": "Beta 0.67"
+  },
+  {
+    "archive_filename": "WhisperingValley_Beta_0.68_2f6ae267.pck",
+    "changelog": "Whispering Valley Beta 0.68 (Mobile Submenu Fix & Repositionable HUD Customizer): Permanently fixed mobile touch controls staying visible over Crafting, Bag, Chests, Field Guide, Pause, and Settings submenus (including after customizing controls); touch controls now lock safely underneath menus and cancel held presses when any menu opens; extended the Controls & HUD Layout Editor so all 16 touch controls and gameplay HUD panels (including Place, Break, Tap Mode, Drop/Eat/Line, Emote, Grab/Carry, Health & Stamina, Clock & Menu, Hotbar, Bag, and Item Banner) are visible and draggable on both mobile and PC, with a slim top/bottom flipping toolbar, Reset One, Reset All, and touch-friendly wording!",
+    "content_hash": "2d0eef920c12fcb0d960863c6db58f69fd10fdba4ee9ae056407ebc566fd729d",
+    "github_archive_path": "patches/WhisperingValley_Beta_0.68_2f6ae267.pck",
+    "pck_bytes": 23375684,
+    "pck_sha256": "2f6ae2671f7145de6641c981333bcbc355351dbe717bcf9550865271a956a5dd",
+    "timestamp_unix": 1798717259,
+    "version": "Beta 0.68"
   }
 ]
